@@ -1,517 +1,534 @@
-# 应届生简历怎么写：没有工作经验，如何让人愿意面试你？
+# 1-5 年经验的简历怎么写：从"我做了什么"到"我做成了什么"
 
-> 这是「用 AI 构建你的简历」系列课程的第三节。前两节我们讲了招聘流程和筛选机制，这一节进入实操：应届生简历到底怎么写？
+> 这是「用 AI 构建你的简历」系列课程的第四节。上一节我们讲了应届生简历，这一节讲有工作经验的职场人士——特别是 1-5 年经验的人——简历怎么写。
 
 ## 课程导读
 
-欢迎来到第三节。
+欢迎来到第四节。
 
-前两节我们做了很多铺垫。你现在知道了简历会给谁看——Recruiter、Hiring Manager，以及不同场景下的不同读者。你也知道了 ATS 是怎么回事——它是个数据库，不是裁判，真正筛你的是真人。
+如果你已经有了一些工作经验，正在考虑跳槽或者换方向，这节课就是为你准备的。
 
-现在，终于到了实操的部分：怎么写一份能拿到面试的简历？
+有工作经验之后，简历的游戏规则发生了根本性变化。
 
-这一节专门针对应届生。如果你是还没毕业或刚毕业不久、没有全职工作经验的人，这节课就是为你准备的。
+应届生的挑战是"没有经验，怎么证明我能做事"。你的挑战不一样。你有经验，你做过事，问题是：**怎么让人看出你做成了什么？**
 
-应届生写简历有一个核心困境：你没有工作经验，但简历就是要展示你能做什么。怎么办？
+很多有经验的人写简历，还是停留在列 Job Duties 的阶段。"负责 XX 系统的开发和维护"、"参与 XX 项目的设计和实现"——这些描述告诉读者你做了什么工作，但没有告诉他们你做得怎么样、产生了什么结果。
 
-在开始之前，有一点很重要：这是一篇中文教程，但我们教的是如何写**北美求职的英文简历**。所以后面所有简历上的描述、Bullet Points、Summary 示例，都会是英文的。这是你实际要写在简历上的内容。
+这一节，我们要解决这个问题。
+
+同样，这是一篇中文教程，但我们教的是如何写**北美求职的英文简历**。所有简历上的描述、Bullet Points、Summary 示例，都会是英文的。
 
 ---
 
 ## 学习目标
 
-先回顾一下第一节讲过的内容。应届生找工作，主要面对两种场景。
+先回顾一下第一节讲过的内容。有经验的人找工作，走的是社招流程。
 
-第一种是大公司校园招聘。Google、Meta、Amazon 这些公司有专门的 University Recruiting 团队，会去学校办 Career Fair、Info Session，批量收简历、批量筛选、批量面试、批量发 Offer。这种模式下，你的简历会和成千上万份简历放在一起，经过标准化筛选。硬指标权重很高：学校、GPA、专业、关键词匹配。
+Hiring Manager 有具体的招人需求——缺某个技能、补某个位置、解决某个问题。Recruiter 发布职位、主动 sourcing，简历大量涌入。热门岗位可能收到 1000+ 份申请。Recruiter 筛选到 20-30 份交给 Hiring Manager，Hiring Manager 挑人进面试流程。
 
-第二种是中小公司岗位招聘。初创公司、中型科技公司，它们没有专门的校招流程。Hiring Manager 缺人了，发个 JD，简历就开始涌进来。问题是——你的简历会和有 2-3 年经验的人放在同一个池子里。这是很多应届生没有意识到的：你不是在和其他应届生竞争，你是在和职场老兵竞争。
+在这个流程里，Hiring Manager 想看到的是什么？
 
-这两种场景对简历的要求不太一样，但核心问题是相同的：没有工作经验，怎么让人觉得你值得面试？
+**你能解决他的问题。**
 
-学完这节课，你会知道应届生简历应该有什么结构，要不要写 Summary，项目经历怎么体现"我做了什么"，以及最常见的错误是什么。
+不是"你很厉害"，不是"你学过很多技术"，而是"你能帮我解决 X 问题"。
 
----
+你的简历要展示的是：你有相关经验，你能上手解决问题，你做过类似的事情并且做成了。
 
-## 一个关键认知：你可能需要不止一份简历
-
-在讲简历结构之前，我想先说一个很多应届生没有意识到的事情。
-
-你可能需要不止一份简历。
-
-为什么？因为即使是同一个岗位名称，实际工作内容可能完全不同。
-
-拿 "AI Developer" 这个头衔来说。不同公司招的 AI Developer 可能侧重点完全不同：有的公司需要偏 SDE 方向的，主要写 Production Code、做系统集成；有的需要偏 AI/ML 方向的，主要做模型训练和优化；有的需要偏 Data 方向的，主要做数据处理和 Pipeline。
-
-如果你用同一份简历去申请这三种岗位，你的简历对每一种都不够聚焦。
-
-更进一步，如果你的技能允许你申请多个不同的 Job Family——比如 Software Engineer、Data Engineer、Machine Learning Engineer——那你应该准备多个版本的简历，每个版本针对一个方向优化。
-
-这意味着什么？你的 Summary 不同，你突出的技能不同，你强调的项目不同，甚至你 Bullet Points 的措辞都不同。
-
-我们后面会详细讲怎么做这种 Tailoring。现在先记住这个核心认知：一份简历打天下的时代过去了。
+学完这节课，你会知道有经验者简历的结构应该是什么样的，怎么写工作经历才能展示 Impact，怎么针对不同岗位做 Tailoring，以及最常见的错误是什么。
 
 ---
 
-## 应届生简历的核心结构
+## 有经验者简历 vs 应届生简历：什么变了？
 
-让我们先搞清楚一份应届生简历应该包含哪些模块，以及它们的顺序。
+在讲具体怎么写之前，先搞清楚有经验之后，简历的重点发生了什么变化。
 
-对于应届生来说，推荐的顺序是这样的：
+### Work Experience 成为核心
+
+对于应届生，Projects 是简历的核心——因为没有工作经验，项目是唯一能证明能力的地方。
+
+但对于有经验的人，**Work Experience 成为核心**。你的工作经历本身就是证明。你不再需要用 Side Projects 来填充简历——你的全职工作就是最有说服力的内容。
+
+这不是说 Projects 完全不重要了。如果你有特别出色的 Side Project、Open Source Contribution、或者和你申请方向高度相关的个人项目，依然可以列出来。但它不再是必需的了。
+
+### Education 权重下降
+
+对于应届生，Education 放在简历最上面，因为那是你最有说服力的资质。
+
+但对于有 3-4 年工作经验的人，**Education 应该挪到简历底部**。你的工作经历比你的学历更能说明问题。Hiring Manager 更关心你在 Google 做了什么，而不是你从哪个学校毕业。
+
+当然，如果你是 MIT、Stanford 这种顶级学校，Education 可以考虑保持在较高位置。但即使这样，Work Experience 的权重也远超 Education。
+
+### 可以用更高级的动词了
+
+在应届生那一节，我说过要避免使用 "Spearheaded"、"Architected" 这些"大词"，因为应届生独立做课程项目，用这些词会显得不真实。
+
+但如果你真的有 2-3 年工作经验，真的带过团队、真的做过架构设计，你完全可以用这些词。
+
+关键是：**用词要匹配你的实际经历**。
+
+如果你是一个 IC（Individual Contributor），主要是执行别人设计好的任务，就不要写 "Led a team of 5 engineers"。但如果你确实主导过项目、带过人、做过技术决策，就应该清晰地展示出来。
+
+### 更需要量化 Impact
+
+应届生的项目 Impact 有时候难以量化——毕竟很多是个人项目或学校项目，没有真实的业务数据。
+
+但你有工作经验，你应该有真实的业务数据。
+
+"将 API 响应时间从 500ms 降到 200ms。"
+"重构的系统减少了 40% 的 Bug 报告。"
+"负责的功能上线后 DAU 增长了 25%。"
+
+这些数字是你最有力的武器。后面我们会详细讲怎么找到这些数字、怎么在简历上呈现。
+
+---
+
+## 有经验者简历的结构
+
+让我们先搞清楚一份有经验者简历应该包含哪些模块，以及它们的顺序。
+
+推荐的顺序是这样的：
 
 1. Contact Information（联系方式）
-2. Summary（个人简介）— 如果你有多个方向，这个放最上面
-3. Education（教育背景）
-4. Skills（技能）
-5. Projects（项目经历）
-6. Work Experience（实习经历，如果有的话）
+2. Summary（个人简介）— 定位你是谁、你能做什么
+3. Skills（技能）— 放在前面，让读者快速确认匹配度
+4. Work Experience（工作经历）— 核心部分
+5. Projects（项目经历）— 可选，如果有特别相关的
+6. Education（教育背景）— 放在底部
 
-注意这个顺序。如果你有明确的求职方向、需要用 Summary 来定位自己，Summary 应该放在最上面，比 Education 还高。因为它是告诉读者"我是谁、我能做什么"的第一句话。
+和应届生简历最大的区别是：Work Experience 成为最重要的部分，Education 退到最后。
 
 下面我们一个一个来讲。
 
 ---
 
-## Contact Information（联系方式）
+## Summary：告诉读者你是谁
 
-这部分看起来最简单，但很多人偏偏在这里出问题。
+对于有经验的人，Summary 几乎是必需的。
 
-你需要包含：姓名、Email、电话号码、所在城市。如果你有 LinkedIn 和 GitHub，也可以放上去——但前提是它们看起来像样。
+为什么？因为你有了职业定位。你不再是一个"什么都学过一点"的应届生，你是一个有具体专业方向的职场人士。Summary 的作用是在简历最开头就告诉读者：这个人是 Backend Engineer、是 Data Engineer、是 ML Engineer，有 X 年经验，擅长 Y 和 Z。
 
-关于 GitHub，这是一个很容易减分的地方。永远不要链接一个空荡荡的 GitHub。如果你的 GitHub 上只有几个空 Repository，或者最后一次 Commit 是两年前，那就别放了。一个挂掉的 Heroku Deployment、一个写了一半的项目，这些只会减分。要么整理好再放，要么就不放。
+一个好的 Summary 应该包含三个要素：
 
-还有一点很多人忽略：保持所有信息视觉上的一致性。URL 没对齐、行间距不统一、LinkedIn 链接本可以放在同一行却另起一行——这些小细节会让一个自称"注重细节"的人显得自相矛盾。
+1. 你的职业身份和年限
+2. 你的核心技能或专业方向
+3. 你最突出的成就（可选，但加分）
 
----
+### 不同岗位的 Summary 示例
 
-## Summary（个人简介）：什么时候需要，怎么写
+**Senior Software Engineer（后端方向）：**
 
-这是一个经常被问到的问题：应届生简历要不要在开头写一个 Summary？
+> *Backend Engineer with 4 years of experience building scalable distributed systems. Proficient in Java, Go, and AWS. Led the migration of a monolithic application to microservices, reducing deployment time by 60% and improving system reliability to 99.9% uptime.*
 
-我的建议是：**如果你有明确的求职方向，并且需要告诉读者"我是谁"，就写。如果你不打算针对每个申请定制 Summary，那就不写。**
+这个 Summary 传递的信息：4 年经验、后端方向、分布式系统、有具体的成就数字。
 
-一个不痛不痒的 Summary 只会浪费你宝贵的简历空间。比如这种：
+**Senior Software Engineer（全栈方向）：**
 
-> *Passionate developer seeking challenging opportunities to grow and contribute to innovative teams.*
+> *Full-Stack Engineer with 3 years of experience shipping user-facing products. Proficient in React, Node.js, and PostgreSQL. Built and launched 5 features that collectively serve 500K+ monthly active users.*
 
-这种句子毫无信息量。每个人都可以写这句话。它没有告诉读者任何关于你的具体信息。
+**Data Engineer：**
 
-但如果你有明确的方向，Summary 可以非常有效。它可以在几秒钟内告诉读者：你是谁，你能做什么，你适合什么岗位。
+> *Data Engineer with 4 years of experience building and optimizing data pipelines at scale. Expert in Python, Spark, and Airflow. Architected a real-time data pipeline processing 10M+ events daily with 99.9% reliability.*
 
-### Summary 应该放在什么位置？
+**Machine Learning Engineer：**
 
-如果你写 Summary，它应该放在简历最上面，比 Education 还高。
-
-为什么？因为 Summary 的作用是"定位"。在 Recruiter 开始扫读你的简历之前，Summary 先告诉他们：这个人是 Front-End Engineer、是 Data Scientist、还是 Machine Learning Engineer。这个定位会影响他们如何理解后面所有的内容。
-
-### 多个方向 = 多个 Summary = 多份简历
-
-这里就回到了我们前面说的：如果你想申请多个方向，你需要准备多份简历，每份有不同的 Summary。
-
-让我用几个例子来说明。假设你是一个 CS 应届生，做过一些 Web 开发、一些数据分析、一些机器学习项目。你想申请 SDE、Data Engineer、Machine Learning Engineer 三个方向。
-
-**针对 Software Engineer (SDE) 岗位的 Summary：**
-
-> *Computer Science new grad with hands-on experience building full-stack web applications. Proficient in Python, JavaScript, React, and Node.js. Developed and deployed 3 production-ready projects with 500+ users.*
-
-这个 Summary 强调的是：Full-Stack 开发能力、Web 技术栈、有 Production 经验。
-
-**针对 Data Engineer 岗位的 Summary：**
-
-> *Computer Science new grad with strong foundation in data systems and ETL pipelines. Experienced with Python, SQL, Spark, and AWS. Built automated data pipelines processing 100K+ records daily in academic projects.*
-
-这个 Summary 强调的是：数据系统、Pipeline 构建、大数据处理能力。
-
-**针对 Machine Learning Engineer 岗位的 Summary：**
-
-> *Computer Science new grad specializing in machine learning and deep learning. Proficient in Python, PyTorch, and TensorFlow. Implemented and trained CNN models achieving 94% accuracy on image classification tasks.*
-
-这个 Summary 强调的是：ML/DL 能力、模型训练经验、有具体的 Metrics。
-
-看出区别了吗？同一个人，三个完全不同的定位。
-
-### 更多岗位方向的 Summary 示例
-
-让我再给你一些不同岗位方向的 Summary 示例，帮你理解怎么针对不同方向做定位。
-
-**AI Developer（偏应用开发）：**
-
-> *Computer Science new grad focused on building AI-powered applications. Experienced with Python, LangChain, and OpenAI APIs. Developed a RAG-based chatbot handling 1000+ queries in production environment.*
-
-**AI Engineer（偏模型和系统）：**
-
-> *Computer Science new grad with expertise in deploying ML models at scale. Proficient in Python, PyTorch, Docker, and Kubernetes. Built end-to-end ML pipelines from training to inference serving.*
-
-**Data Analyst：**
-
-> *Statistics and Computer Science new grad with strong analytical skills. Proficient in Python, SQL, Tableau, and Excel. Conducted data analysis projects uncovering insights that informed business decisions.*
+> *Machine Learning Engineer with 3 years of experience deploying ML models in production. Proficient in Python, PyTorch, and MLOps tools. Built recommendation systems serving 1M+ daily predictions with <100ms latency.*
 
 **Data Scientist：**
 
-> *Computer Science new grad with a focus on statistical modeling and machine learning. Experienced with Python, R, scikit-learn, and Pandas. Built predictive models with 85%+ accuracy on real-world datasets.*
+> *Data Scientist with 4 years of experience in predictive modeling and experimentation. Expert in Python, SQL, and statistical analysis. Led A/B testing initiatives that drove $2M+ in incremental annual revenue.*
 
-**Cloud Engineer：**
+**Cloud Engineer / DevOps Engineer：**
 
-> *Computer Science new grad with hands-on experience in cloud infrastructure. Proficient in AWS (EC2, S3, Lambda), Terraform, and Docker. Deployed and managed cloud-based applications with 99.9% uptime.*
+> *Cloud Engineer with 3 years of experience managing production infrastructure on AWS. Expert in Terraform, Kubernetes, and CI/CD pipelines. Reduced infrastructure costs by 30% while improving deployment frequency by 5x.*
 
-**Solution Architect（应届生较少见，但有些公司招）：**
+**AI Engineer：**
 
-> *Computer Science new grad with broad technical foundation across cloud, data, and application development. AWS Certified. Designed system architectures for 3 academic capstone projects involving microservices and distributed systems.*
+> *AI Engineer with 3 years of experience building LLM-powered applications. Proficient in Python, LangChain, and vector databases. Developed a RAG system that reduced customer support ticket volume by 35%.*
 
-**Financial Engineer / Quantitative Developer（金融科技方向）：**
+**Solutions Architect：**
 
-> *Mathematics and Computer Science new grad with strong foundation in quantitative analysis. Proficient in Python, C++, and statistical modeling. Developed trading strategy backtesting framework processing 1M+ historical data points.*
+> *Solutions Architect with 5 years of experience designing enterprise cloud architectures. AWS Certified Solutions Architect Professional. Led cloud migration projects totaling $10M+ in infrastructure, achieving 40% cost reduction.*
 
-你会注意到，每个 Summary 都有相同的结构：
+**Financial Engineer / Quant Developer：**
 
-1. 你是谁（专业背景）
-2. 你的核心技能是什么
-3. 你做过什么（有具体的成果）
+> *Quantitative Developer with 4 years of experience in trading systems and risk analytics. Proficient in Python, C++, and SQL. Built low-latency trading infrastructure processing 50K+ orders per second.*
 
-但强调的技能和经验完全不同。
+你会注意到，每个 Summary 都有相同的结构，但强调的内容完全不同。这就是 Tailoring 的意义。
 
----
+### Summary 要放在最上面
 
-## Education（教育背景）
+和应届生一样，如果你写 Summary，它应该放在简历最上面，比 Skills 和 Work Experience 都高。
 
-对于应届生来说，Education 是你最有说服力的资质之一。如果你没有写 Summary，Education 就放在最上面；如果有 Summary，Education 紧随其后。
-
-Education 部分应该包含什么？学校名称、学位、专业、毕业时间（或预计毕业时间）。如果 GPA 亮眼（比如 3.5 以上），写上。如果不高，就省略——没人会追问你为什么没写。
-
-你可以列出 Relevant Coursework，尤其是和目标岗位相关的课程。但要针对你申请的方向来选择列出哪些课程。
-
-申请 Machine Learning Engineer？列出：
-
-> *Relevant Coursework: Machine Learning, Deep Learning, Statistical Learning, Linear Algebra, Probability and Statistics*
-
-申请 Software Engineer？列出：
-
-> *Relevant Coursework: Data Structures and Algorithms, Operating Systems, Database Systems, Software Engineering, Computer Networks*
-
-申请 Data Engineer？列出：
-
-> *Relevant Coursework: Database Systems, Distributed Systems, Data Mining, Cloud Computing, Big Data Analytics*
-
-还有一点：如果你在学校有值得一提的成就——比如在 Hackathon 获奖、领导编程社团、担任课程 TA——也可以写在 Education 部分。这些能展示你不只是一个被动上课的学生。
+因为 Summary 的作用是"定位"。在 Recruiter 开始扫读你的简历之前，Summary 先告诉他们：这个人是什么方向、什么级别、有什么核心能力。这个定位会影响他们如何理解后面所有的内容。
 
 ---
 
-## Skills（技能）
+## Skills：精准、有针对性
 
-Skills 部分要精准、有针对性。
+Skills 部分的原则和应届生一样：**精准、有针对性、只列你能自信谈论的内容**。
 
-这里最常见的错误是：把你接触过的每一项技术都列上去。Python、Java、C++、JavaScript、TypeScript、React、Vue、Angular、Node.js、Django、Flask、Spring、TensorFlow、PyTorch、AWS、GCP、Azure……
+但有经验者的 Skills 部分有一个额外的考虑：你应该能用工作经历来证明这些技能。
 
-如果你列了 15 种编程语言和 20 个 Framework，它传递的信号不是"这个人很厉害"，而是"这个人可能哪种都不精通"。
+如果你在 Skills 里列了 Kubernetes，读者会期待在你的 Work Experience 里看到你实际使用 Kubernetes 的经历。如果你只是在一个 Tutorial 里跟着做过一遍，从没在真实工作中用过，就不要列。
 
-Hiring Manager 要的是 Specialist，不是 Generalist。
+### 针对不同方向的 Skills 示例
 
-Skills 部分也需要根据你申请的方向来调整。同一个人，针对不同岗位，Skills 部分可以完全不同。
+**Backend Engineer：**
 
-**SDE 岗位的 Skills：**
+> *Languages: Java, Go, Python*
+> *Frameworks: Spring Boot, gRPC, GraphQL*
+> *Infrastructure: AWS (EC2, RDS, SQS), Docker, Kubernetes*
+> *Databases: PostgreSQL, Redis, DynamoDB*
 
-> *Languages: Python, JavaScript, TypeScript, Java*
-> *Frameworks: React, Node.js, Express, Django*
-> *Tools: Git, Docker, PostgreSQL, Redis*
+**Full-Stack Engineer：**
 
-**Data Engineer 岗位的 Skills：**
+> *Frontend: React, TypeScript, Next.js*
+> *Backend: Node.js, Python, Django*
+> *Databases: PostgreSQL, MongoDB, Redis*
+> *Cloud: AWS, Vercel, Docker*
+
+**Data Engineer：**
 
 > *Languages: Python, SQL, Scala*
 > *Data Tools: Spark, Airflow, dbt, Kafka*
-> *Cloud: AWS (S3, Redshift, Glue), Snowflake*
+> *Cloud: AWS (S3, Redshift, Glue, EMR), Snowflake*
+> *Databases: PostgreSQL, BigQuery, Delta Lake*
 
-**Machine Learning Engineer 岗位的 Skills：**
+**Machine Learning Engineer：**
 
 > *Languages: Python, C++*
 > *ML Frameworks: PyTorch, TensorFlow, scikit-learn*
-> *Tools: Docker, MLflow, Weights & Biases, Jupyter*
+> *MLOps: MLflow, Kubeflow, Weights & Biases*
+> *Infrastructure: Docker, Kubernetes, AWS SageMaker*
 
-**Cloud Engineer 岗位的 Skills：**
+**Cloud Engineer / DevOps：**
 
-> *Cloud Platforms: AWS (EC2, S3, Lambda, RDS), GCP*
-> *Infrastructure: Terraform, Docker, Kubernetes*
-> *Languages: Python, Bash, YAML*
+> *Cloud Platforms: AWS (certified), GCP*
+> *Infrastructure as Code: Terraform, CloudFormation, Pulumi*
+> *Orchestration: Kubernetes, ECS, Docker*
+> *CI/CD: GitHub Actions, Jenkins, ArgoCD*
 
-看到规律了吗？每个版本都只列出和目标岗位最相关的技能，而且按照逻辑分组。
-
-一个实用的检验方法：只列出你在面试中能自信谈论的内容。如果面试官问你"你用 Kubernetes 做过什么"，你能回答吗？如果不能，就不要列。
+Skills 部分应该放在 Summary 之后、Work Experience 之前。它的作用是让读者快速确认：这个人的技术栈是否和我们的需求匹配？如果匹配，他们会继续看 Work Experience 的细节。
 
 ---
 
-## Projects（项目经历）：应届生简历的核心
+## Work Experience：简历的核心
 
-这是应届生简历最重要的部分。
+这是有经验者简历最重要的部分。
 
-没有工作经验，你的项目就是你的经验。Projects 部分证明你不只是上课、做作业，你在课堂之外也在写代码、解决真实问题。
+你的工作经历是你最有力的证明。问题是：怎么写才能让人看出你的价值？
 
-### Personal Project vs Homework
+### 核心公式：Action + Technical Detail + Measurable Impact
 
-这里有一个关键区别：**Personal Project 和 Homework 不是一回事。**
+和应届生项目描述一样，工作经历的 Bullet Points 也应该遵循这个公式：
 
-如果你班上所有人都写了同一个 Blackjack CLI 游戏，那不是 Personal Project，那是 Homework。把它列出来不仅不加分，反而暴露了你缺乏独立主动性。这是一个 Red Flag。
+**Action（做了什么）+ Technical Detail（技术细节）+ Measurable Impact（可量化的影响）**
 
-雇主在寻找的是什么？那些出于真正好奇心、在课堂和工作之外主动 Build Things 的人。热爱工作的人会做得更多，也会进步得更快。
+但有经验者可以做得更深入。
 
-什么样的项目值得列？一个解决真实问题的项目，一个展示技术深度的项目，一个探索有意义的技术问题的项目。
+**Action：建立 Ownership**
 
-### 项目描述怎么写：Action + Technical Detail + Impact
-
-很多应届生的项目描述是这样的：
-
-> *Built a To-Do List app using React and Node.js.*
-
-这句话有什么问题？它只说了你用了什么技术，没有说你做了什么、解决了什么问题、产生了什么结果。
-
-一个好的项目描述应该遵循这个公式：**Action + Technical Detail + Impact**。
-
-**Action（做了什么）**
-
-用具体的动词开头，描述你做了什么。
-
-但这里有一个重要提醒：**应届生要避免使用一些"大词"**。
-
-什么是大词？比如 "Spearheaded"、"Architected"、"Pioneered"、"Orchestrated"。这些词暗示的是领导角色、架构师级别的工作。如果你是一个应届生，独立做一个课程项目，用这些词会显得不真实。
-
-什么词适合应届生用？
-
-- Built — 构建了
-- Developed — 开发了
-- Implemented — 实现了
-- Designed — 设计了
-- Created — 创建了
-- Optimized — 优化了
-- Automated — 自动化了
-- Integrated — 集成了
-
-这些词足够有力，又不会让人觉得你在夸大。
-
-**Technical Detail（技术细节）**
-
-说明你用了什么技术、怎么实现的。但不要只是堆砌技术名词，要让人看出你真正用这些技术做了什么。
+作为有经验的人，你应该能展示更高级别的 Ownership。
 
 不好的写法：
 
-> *Used React, Node.js, MongoDB, Express.*
+> *Worked on the payment system.*
 
 好的写法：
 
-> *Built responsive frontend with React and TypeScript, RESTful API with Node.js/Express, and MongoDB for data persistence.*
+> *Led the redesign of the payment processing system, coordinating with 3 cross-functional teams.*
 
-第二种写法让人看出你理解每个技术在系统中的角色。
+"Led"、"Owned"、"Drove"、"Architected"——这些词传递的是你不只是执行者，你是决策者、推动者。
 
-**Impact（影响/结果）**
+但同样的原则：**要真实**。如果你只是团队中的一员，没有主导项目，就用 "Contributed to"、"Collaborated on" 这样的词。夸大你的角色只会在面试中露馅。
 
-这是最容易被忽略的部分，也是需要最谨慎的部分。
+**Technical Detail：展示深度**
 
-关于写 Impact 的数字，有一个重要原则：**如果你不能经得起追问，就不要写。**
-
-什么意思？如果你写"将页面加载时间降低了 50%"，面试官可能会问：
-
-- 你怎么测量的？
-- 之前是多少，之后是多少？
-- 你用什么工具测量？
-- 你做了什么优化导致了这个改进？
-
-如果你回答不上来，这个数字就会变成一个 Red Flag，让人怀疑你简历上其他内容的真实性。
-
-那怎么办？在写 Impact 之前，先做好功课。你可以问自己这些问题：
-
-- 这个数字在业内的合理范围是多少？
-- 我是怎么衡量的？用的什么方法、什么工具？
-- 如果被追问，我能解释清楚吗？
-
-你甚至可以在写简历之前，和 AI 讨论一下你的 Impact 数字是否合理。比如：
-
-> "我做了一个 Web 应用，优化了图片加载，页面加载时间从 3 秒降到 1.5 秒。这个数字在业内是否合理？我用 Chrome DevTools 的 Lighthouse 测量的，这个方法对吗？"
-
-把思想实验做清楚，再写到简历上。
-
-如果实在没有可靠的数字，你可以描述项目解决了什么问题，或者它的潜在应用场景。没有数字的 Impact 也是 Impact。
-
-> *A Chrome extension that helps fitness enthusiasts match Spotify songs by BPM for workout playlists, eliminating manual playlist curation.*
-
-这句话没有数字，但让人看出：这个项目解决了一个真实问题。
-
-### 不同方向的项目描述示例
-
-让我给你一些不同岗位方向的项目描述示例，帮你理解怎么针对不同方向写 Bullet Points。
-
-**SDE / Full-Stack 方向：**
-
-项目：一个 Task Management Web App
-
-> *Developed a full-stack task management application with user authentication, real-time updates, and team collaboration features.*
->
-> *Built frontend with React and TypeScript, implemented RESTful API with Node.js/Express, used PostgreSQL for data storage and Redis for session management.*
->
-> *Deployed on AWS EC2 with Docker, set up CI/CD pipeline using GitHub Actions. Currently serves 200+ registered users.*
-
-**Data Engineer 方向：**
-
-项目：一个数据 Pipeline 项目
-
-> *Built an automated ETL pipeline to collect, transform, and load social media data for sentiment analysis.*
->
-> *Used Python and Apache Airflow for orchestration, processed 50K+ tweets daily, stored results in PostgreSQL and visualized trends in Grafana.*
->
-> *Reduced manual data collection time from 4 hours to 15 minutes through automation.*
-
-**Machine Learning Engineer 方向：**
-
-项目：一个图像分类模型
-
-> *Implemented a CNN-based image classification model to identify plant diseases from leaf images.*
->
-> *Built data pipeline with Python and OpenCV, trained model using PyTorch on 10K+ labeled images, achieved 92% validation accuracy.*
->
-> *Deployed model as a REST API using FastAPI and Docker, enabling real-time inference.*
-
-**Data Scientist 方向：**
-
-项目：一个预测模型
-
-> *Developed a predictive model to forecast customer churn for a simulated e-commerce dataset.*
->
-> *Performed exploratory data analysis and feature engineering using Pandas and scikit-learn, built and compared Random Forest, XGBoost, and Logistic Regression models.*
->
-> *Final model achieved 87% AUC-ROC, identified top 5 features driving customer churn.*
-
-**AI Developer 方向：**
-
-项目：一个 RAG Chatbot
-
-> *Built a RAG-based chatbot that answers questions about university course catalogs using natural language.*
->
-> *Implemented document ingestion with LangChain, vector storage with Pinecone, and query interface with OpenAI GPT-4 API.*
->
-> *Handles 100+ queries daily with 85% user satisfaction rate based on feedback collection.*
-
-**Cloud Engineer 方向：**
-
-项目：一个云部署项目
-
-> *Designed and deployed a microservices-based web application on AWS using infrastructure as code.*
->
-> *Used Terraform to provision EC2, RDS, and S3 resources, Docker for containerization, and ECS for orchestration.*
->
-> *Achieved 99.5% uptime over 3-month monitoring period with automated scaling and health checks.*
-
-**Financial Engineering / Quant 方向：**
-
-项目：一个量化策略回测项目
-
-> *Developed a backtesting framework for evaluating momentum-based trading strategies on historical stock data.*
->
-> *Built data pipeline ingesting 5 years of daily price data from Yahoo Finance API, implemented strategy logic in Python with NumPy and Pandas.*
->
-> *Backtested strategy achieved 12% annualized return with Sharpe ratio of 1.3 on S&P 500 constituents.*
-
----
-
-## Work Experience（实习经历）
-
-如果你有实习经历，这部分非常有价值。
-
-即使只是一个暑期实习，它也是"有人付钱让你做事"的证明。这和课堂项目有本质区别。
-
-实习经历的写法和项目类似，但有一些额外要点。
-
-### 建立 Ownership
-
-在描述中展示这是"你的"工作，不只是"你参与的"工作。
+技术细节要展示你的专业深度，而不是堆砌技术名词。
 
 不好的写法：
 
-> *Participated in the team's data analysis project.*
+> *Used Java, Spring Boot, AWS, Kubernetes, Docker, Redis.*
 
 好的写法：
 
-> *Owned the data cleaning and preprocessing module, processing 100K+ customer records daily.*
+> *Built a microservices architecture using Spring Boot and gRPC, deployed on Kubernetes with automated scaling based on traffic patterns.*
 
-"Owned"、"Led"、"Responsible for"这些词传递的是你有 Ownership，不是一个只会执行指令的实习生。
+第二种写法让人看出你理解这些技术是如何配合工作的，而不只是在简历上堆名词。
 
-但再次提醒：要真实。如果你只是参与了一小部分，不要写得像你主导了整个项目。
+**Measurable Impact：用数字说话**
 
-### 量化 Impact（但要谨慎）
+这是有经验者最大的优势：你有真实的业务数据。
 
-实习的好处是你可能有真实的业务数据。但同样的原则适用：**如果不能经得起追问，就不要写。**
+不好的写法：
 
-一些合理的 Impact 描述：
+> *Improved system performance significantly.*
 
-> *Reduced report generation time from 2 hours to 15 minutes through automation.*
->
-> *Improved model inference speed by 30% through code optimization and caching.*
->
-> *Contributed to a feature that was shipped to 10K+ users.*
+好的写法：
 
-注意这些描述都是可验证的：你知道之前要 2 小时，你知道你优化后是 15 分钟，你有方法解释你怎么测量的。
+> *Reduced API latency from 500ms to 150ms (70% improvement), resulting in 15% increase in user engagement.*
 
-### 关于数据保密
+具体数字比模糊的"显著改进"有力得多。
 
-这里有一个提醒：始终假设内部数据是机密的。在简历上使用具体 Metrics 之前，最好征求许可，或者用百分比、倍数来模糊化，而不是使用原始数字。
+### 怎么找到你的 Impact 数字
 
-比如，你不能说"公司的 DAU 从 100 万增长到 150 万"，但你可以说"DAU increased by 50%"。
+很多人说"我不知道我的工作有什么 Impact"。其实 Impact 是存在的，只是你没有主动去收集和记录。
 
----
+这里有一些找 Impact 数字的方法。
 
-## 应届生简历的常见错误
+**内部来源：**
 
-让我讲一些我见过最多的应届生简历错误。
+你的日常工作中其实有很多数据来源。和你的 Manager 聊聊，问问你负责的项目对业务有什么影响。和 Product Manager 聊聊，他们通常有功能上线后的数据。看看团队的 Analytics Dashboard——DAU、转化率、错误率这些指标。回顾 All-Hands Meeting 或 Quarterly Review 的内容，经常会提到各个项目的 Impact。查看你参与的 A/B 测试结果。
 
-### 错误一：列太多技术
+**外部来源：**
 
-你列了 15 种编程语言和 20 个 Framework，传递的信号是你可能哪种都不精通。聚焦在你真正擅长的技术上。针对你申请的方向，列出最相关的 3-5 项核心技能。
+有些数据可以从公开渠道获取。公司的 Press Release 或 Blog 文章。面向公众的产品数据（App Store 下载量、用户评价等）。上市公司的 Quarterly Earnings Call 和 10-K Filing。同事的 LinkedIn Profile——看看他们怎么描述类似项目的 Impact。
 
-### 错误二：把课堂作业当 Personal Project
+**关于数据保密**
 
-如果你班上所有人都做了同一个项目，那就是 Homework，不是 Personal Project。你需要有至少一两个真正独立完成、出于个人兴趣或解决真实问题的项目。
+这里有一个重要提醒：始终假设内部数据是机密的。
 
-### 错误三：只列技术、不说做了什么
+在简历上使用具体数字之前，最好征求 Manager 的许可。如果不方便，可以用百分比或倍数来模糊化，而不是原始数字。
 
-> *Built an app using React, Node.js, MongoDB.*
+比如：
 
-这句话没有告诉读者你做了什么。你解决了什么问题？有什么功能？产生了什么结果？
+- 不能说 "Increased DAU from 1M to 1.5M"
+- 可以说 "Increased DAU by 50%"
 
-### 错误四：用无法证实的夸张数字
+- 不能说 "Reduced infrastructure costs from $100K/month to $70K/month"
+- 可以说 "Reduced infrastructure costs by 30%"
 
-> *Improved performance by 500%.*
+**如果真的没有数字怎么办**
 
-如果面试官问你怎么测量的、之前是多少、之后是多少、你做了什么导致这个改进，你能回答吗？如果不能，不要写。
+有时候确实很难量化 Impact——比如你做的是基础设施工作，或者你参与的项目还没有上线。
 
-### 错误五：使用应届生不该用的"大词"
+在这种情况下，你可以描述项目的规模和复杂度，或者描述你解决的问题的重要性。
 
-"Spearheaded"、"Architected"、"Pioneered"——这些词暗示的是领导角色、架构师级别的工作。如果你只是一个独立完成课程项目的学生，用这些词会显得不真实。用 "Built"、"Developed"、"Implemented" 这些词足够了。
+> *Architected a new authentication system supporting 10M+ user accounts and 50+ microservices.*
 
-### 错误六：GitHub 链接指向空 Repository
+> *Built the core data pipeline powering the company's primary analytics platform, processing 5TB of data daily.*
 
-放了 GitHub 链接，点进去一看——空的，或者最后一次 Commit 是两年前。要么整理好再放，要么就不放。
-
-### 错误七：简历超过一页
-
-如果你是应届生，你不需要两页简历。如果你觉得一页装不下，说明你还不够精炼。Recruiter 在一份简历上平均只花大约六秒钟。如果他们需要翻页，你基本已经出局了。
-
-### 错误八：一份简历投所有岗位
-
-你用同一份简历投 SDE、Data Engineer、ML Engineer，每个方向都不够聚焦。针对不同方向准备不同版本，会显著提升你的面试转化率。
+这些描述虽然没有"提升了 X%"这样的结果数字，但展示了项目的规模和你的贡献。
 
 ---
 
-## 两种场景下的策略差异
+## 工作经历的完整示例
 
-回到开头说的两种场景。应届生面对大公司校招和中小公司直投，策略上有什么区别？
+让我给你一些不同岗位的完整工作经历示例，帮你理解怎么写有 Impact 的 Bullet Points。
 
-### 大公司校招
+### Backend Engineer 示例
 
-大公司校招是批量筛选。你的简历会和成千上万份放在一起，经过 Recruiter 快速扫读。
+**Company Name | Senior Backend Engineer | Jan 2022 – Present | San Francisco, CA**
 
-在这种场景下，你需要确保通过标准化筛选。学校、GPA、关键词匹配——这些硬指标很重要。确保你的简历能让 Recruiter 快速打勾。你需要展示"符合标准"。大公司校招看的是你是否"合格"，而不是你有多独特。确保基本要素都有：相关专业、相关技能、相关项目。技术栈匹配也很重要。如果 JD 要求 Java 和 Spring，确保你的 Skills 和 Projects 里有这些。
+> *Led the migration of a monolithic Java application to microservices architecture, reducing deployment time from 4 hours to 15 minutes and enabling independent scaling of critical services.*
+>
+> *Designed and implemented a real-time event processing system using Kafka and Go, handling 100K+ events per second with 99.99% reliability.*
+>
+> *Optimized database queries and implemented caching strategies, reducing average API latency from 500ms to 120ms and improving P99 latency by 60%.*
+>
+> *Mentored 2 junior engineers, conducting code reviews and leading weekly technical discussions on system design best practices.*
 
-### 中小公司直投
+### Full-Stack Engineer 示例
 
-中小公司没有专门的校招流程，你的简历会和有经验的人放在同一个池子里。
+**Company Name | Software Engineer | Mar 2021 – Dec 2023 | Remote**
 
-在这种场景下，你需要脱颖而出。你在和工作了 2-3 年的人竞争。"符合标准"不够，你需要让 Hiring Manager 觉得"这个人值得一试"。你需要展示潜力。你没有工作经验，但你可以展示学习能力、主动性、解决问题的能力。你的 Personal Projects 在这里特别重要。你需要讲一个故事。为什么你虽然没有经验，但值得被录用？你的项目、你的技术深度、你解决问题的方式——这些能讲出一个让人信服的故事。
+> *Built and shipped the user dashboard feature from scratch, serving 200K+ monthly active users and increasing user engagement by 25%.*
+>
+> *Developed a real-time collaboration feature using WebSockets and React, enabling multiple users to edit documents simultaneously with <100ms sync latency.*
+>
+> *Led the frontend migration from JavaScript to TypeScript, improving code quality and reducing production bugs by 40%.*
+>
+> *Implemented comprehensive E2E testing using Cypress, achieving 85% test coverage and reducing QA cycle time by 50%.*
 
-两种场景的共同点是：清晰度、Impact、可扫读性依然是核心。只是侧重点有所不同。
+### Data Engineer 示例
+
+**Company Name | Data Engineer | Jun 2020 – Present | New York, NY**
+
+> *Architected and built a real-time data pipeline processing 10M+ events daily from 15+ data sources, using Spark, Airflow, and Kafka.*
+>
+> *Designed a data quality monitoring system that automatically detects anomalies and data drift, reducing data incidents by 70%.*
+>
+> *Optimized Spark jobs through partitioning strategies and query optimization, reducing daily ETL runtime from 6 hours to 45 minutes.*
+>
+> *Led the migration from on-premise Hadoop cluster to AWS EMR and S3, resulting in 40% cost reduction and improved scalability.*
+
+### Machine Learning Engineer 示例
+
+**Company Name | Machine Learning Engineer | Aug 2021 – Present | Seattle, WA**
+
+> *Built and deployed a recommendation system serving 5M+ daily predictions with <50ms latency, increasing click-through rate by 18%.*
+>
+> *Developed an automated model retraining pipeline using Kubeflow, reducing model deployment time from 2 weeks to 2 days.*
+>
+> *Implemented A/B testing framework for ML models, enabling rapid experimentation and data-driven model selection.*
+>
+> *Optimized model inference by implementing batching and quantization, reducing serving costs by 45% while maintaining accuracy.*
+
+### Data Scientist 示例
+
+**Company Name | Data Scientist | Jan 2020 – Present | Boston, MA**
+
+> *Built predictive models for customer churn, achieving 85% AUC-ROC and enabling targeted retention campaigns that reduced churn by 12%.*
+>
+> *Designed and analyzed 50+ A/B experiments, providing actionable insights that drove $3M+ in incremental annual revenue.*
+>
+> *Developed automated reporting dashboards using Python and Tableau, reducing weekly reporting time from 8 hours to 30 minutes.*
+>
+> *Led cross-functional collaboration with Product and Engineering teams to implement ML-driven features, impacting 500K+ users.*
+
+### Cloud Engineer / DevOps 示例
+
+**Company Name | Cloud Engineer | Apr 2021 – Present | Austin, TX**
+
+> *Led the migration of 50+ services from EC2 to Kubernetes, improving deployment frequency from weekly to multiple times per day.*
+>
+> *Implemented infrastructure as code using Terraform, managing 200+ AWS resources across 3 environments with version-controlled configurations.*
+>
+> *Built CI/CD pipelines using GitHub Actions and ArgoCD, reducing deployment time from 2 hours to 15 minutes with automated rollback capabilities.*
+>
+> *Designed and implemented monitoring and alerting system using Prometheus and Grafana, reducing mean time to detection (MTTD) by 60%.*
+
+### AI Engineer 示例
+
+**Company Name | AI Engineer | Sep 2022 – Present | San Francisco, CA**
+
+> *Built a RAG-based customer support chatbot using LangChain and GPT-4, handling 10K+ daily queries and reducing support ticket volume by 35%.*
+>
+> *Designed and implemented a vector search system using Pinecone, enabling semantic search across 1M+ documents with sub-second latency.*
+>
+> *Developed prompt engineering best practices and evaluation frameworks, improving model response quality by 40% based on human evaluation.*
+>
+> *Led the integration of LLM capabilities into existing products, collaborating with 4 product teams to ship 3 AI-powered features.*
+
+---
+
+## 职业成长轨迹：怎么展示晋升和成长
+
+如果你在同一家公司有过晋升，或者你的职责范围明显扩大，这是一个很好的展示机会。
+
+### 同一公司的晋升
+
+如果你在同一家公司从 Junior 晋升到 Senior，可以这样写：
+
+**Company Name | San Francisco, CA**
+
+**Senior Software Engineer | Jan 2023 – Present**
+> *Promoted to Senior Engineer after demonstrating technical leadership and impact.*
+>
+> *Led the redesign of the core API layer, improving throughput by 3x and reducing error rate by 80%.*
+>
+> *Mentored 3 junior engineers, helping 2 of them get promoted within 18 months.*
+
+**Software Engineer | Jun 2021 – Dec 2022**
+> *Built and shipped the user notification system, serving 1M+ daily notifications with 99.9% delivery rate.*
+>
+> *Developed automated testing infrastructure, increasing code coverage from 45% to 85%.*
+
+这种写法展示了你的职业成长轨迹——你不只是在同一个级别做同样的事，你在成长、在承担更多责任。
+
+### 展示 Scope 的扩大
+
+即使没有正式晋升，如果你的职责范围扩大了，也可以展示：
+
+> *Started as the sole engineer on a 3-person team; grew the team to 8 engineers while maintaining technical leadership of the core platform.*
+
+> *Expanded scope from individual contributor to technical lead, owning architecture decisions for a system serving 10M+ users.*
+
+---
+
+## Tailoring：针对不同岗位调整简历
+
+和应届生一样，有经验的人也需要针对不同岗位准备不同版本的简历。
+
+但有经验者的 Tailoring 可以做得更精细，因为你有更多的素材可以选择和重新组织。
+
+### 同一份经历，不同的侧重点
+
+假设你在一家公司同时做过后端开发、数据处理、和一些 ML 相关的工作。针对不同岗位，你可以强调不同的 Bullet Points。
+
+**申请 Backend Engineer 岗位时强调：**
+
+> *Led the migration of a monolithic application to microservices, reducing deployment time by 60%.*
+>
+> *Designed and implemented high-throughput API endpoints handling 10K+ requests per second.*
+>
+> *Optimized database queries, reducing average response time by 70%.*
+
+**申请 Data Engineer 岗位时强调：**
+
+> *Built real-time data pipelines using Kafka and Spark, processing 5M+ events daily.*
+>
+> *Designed data models and ETL workflows for analytics platform used by 50+ internal users.*
+>
+> *Implemented data quality monitoring, reducing data incidents by 60%.*
+
+**申请 ML Engineer 岗位时强调：**
+
+> *Built and deployed ML models for user behavior prediction, serving 1M+ daily inferences.*
+>
+> *Developed feature engineering pipelines processing large-scale user data.*
+>
+> *Implemented A/B testing framework for model evaluation and iteration.*
+
+同一段工作经历，三个完全不同的侧重点。
+
+### Summary 和 Skills 也要调整
+
+当然，Summary 和 Skills 也要相应调整。申请 Backend 岗位就用 Backend 相关的 Summary，突出后端技术栈。申请 Data Engineer 岗位就换成 Data 相关的 Summary，突出数据工具。
+
+这就是为什么我说你可能需要不止一份简历。每个方向一个版本，每个版本针对那个方向优化。
+
+---
+
+## 常见错误
+
+让我讲一些有经验者简历最常见的错误。
+
+### 错误一：写 Job Duties 而不是 Impact
+
+> *Responsible for maintaining the payment system.*
+>
+> *Participated in code reviews and team meetings.*
+>
+> *Worked on various bug fixes and feature requests.*
+
+这些描述告诉读者你做了什么工作，但没有告诉他们你做得怎么样。每个在这个岗位工作的人都会做这些事。关键是：你做了之后，结果是什么？
+
+### 错误二：没有量化 Impact
+
+> *Improved system performance significantly.*
+>
+> *Reduced bugs and improved code quality.*
+>
+> *Increased user engagement.*
+
+"显著改进"、"提高了质量"、"增加了参与度"——这些模糊的描述没有说服力。用具体数字：改进了多少？从什么到什么？怎么测量的？
+
+### 错误三：技术堆砌
+
+> *Proficient in Java, Python, Go, JavaScript, TypeScript, C++, Ruby, Scala, Kotlin, Swift, Rust, and 15 other programming languages.*
+
+如果你列了这么多语言，读者会怀疑你是否真的精通其中任何一个。聚焦在你真正擅长的、和目标岗位相关的技术上。
+
+### 错误四：Education 放在最上面
+
+如果你有 3-4 年工作经验，还把 Education 放在简历最上面，传递的信号是：你的工作经历不够有说服力，只能靠学历撑场面。
+
+把 Education 放到底部。你的工作经历才是主角。
+
+### 错误五：简历超过一页
+
+除非你有 10 年以上经验，否则一页就够了。
+
+很多人觉得自己做了很多事，一页装不下。但 Recruiter 在一份简历上平均只花 6 秒钟。你的目标不是列出所有做过的事，而是列出最相关、最有 Impact 的事。
+
+精炼你的内容。每一条 Bullet Point 都应该能回答"为什么我们应该面试这个人"。如果不能，就删掉。
+
+### 错误六：一份简历投所有岗位
+
+你用同一份简历投 Backend、Data、ML 三个方向，每个方向都不够聚焦。
+
+花时间准备不同版本。Tailoring 会显著提升你的面试转化率。
 
 ---
 
@@ -519,50 +536,68 @@ Skills 部分也需要根据你申请的方向来调整。同一个人，针对�
 
 让我总结一下这节课的核心要点。
 
-第一，你可能需要不止一份简历。针对不同岗位方向，准备不同版本，每个版本有不同的 Summary、不同的 Skills 强调、不同的项目顺序。
+第一，有经验之后，Work Experience 成为简历的核心。你不再需要用 Projects 来证明自己——你的工作经历本身就是证明。
 
-第二，Summary 如果写，就放在最上面。它的作用是定位你是谁、你能做什么。
+第二，Education 权重下降，应该挪到简历底部。你的工作经历比你的学历更能说明问题。
 
-第三，Projects 是应届生简历最重要的部分。它证明你不只是上课，你在课堂之外也在解决真实问题。
+第三，写 Impact，不是 Job Duties。不要描述你的职责是什么，要描述你做了之后产生了什么结果。
 
-第四，项目描述要遵循 Action + Technical Detail + Impact 的公式。用真实的、可验证的动词和数字，不要用大词，不要写无法证实的夸张数字。
+第四，用数字说话。你有真实的业务数据——用它们。"减少了 70% 的延迟"比"显著改进了性能"有力得多。
 
-第五，关于 Impact 的数字：如果不能经得起追问，就不要写。写之前先想清楚怎么测量、怎么解释。
+第五，主动收集你的 Impact 数字。和 Manager、PM 聊，看 Dashboard，记录你参与的项目的结果。在你需要写简历之前就做这件事。
 
-第六，Skills 要精准，针对你申请的方向来调整。不要列一长串所有接触过的技术。
+第六，针对不同岗位准备不同版本的简历。同一段经历可以有不同的侧重点。Tailoring 很重要。
 
 ---
 
 ## 导师寄语
 
-我见过很多应届生，技术能力其实很强，但简历看起来像是花了 15 分钟草草拼凑的。
+我见过很多有经验的工程师，做的事情其实很有价值，但简历看起来平平无奇。
 
-他们列了一堆技术名词，但没有展示自己做过什么。他们把所有课堂项目都列上去，但没有一个真正独立完成的作品。他们的 Impact 数字看起来很漂亮，但经不起追问。
+问题出在哪里？他们不知道怎么把自己的 Impact 展示出来。
 
-这不是能力问题，是表达问题。
+他们写的是 Job Duties——"负责 XX 系统的开发"、"参与 XX 项目"。这些描述告诉读者他们在做什么工作，但没有告诉读者他们做得怎么样。
+
+更常见的问题是：他们根本没有记录自己的 Impact。项目上线了，他们继续做下一个项目。几年后写简历的时候，已经想不起来当时的具体数字了。
+
+这是我最想强调的一点：**从现在开始记录你的 Impact**。
+
+每次项目上线，记录一下结果数字。每次做优化，记录一下之前是多少、之后是多少。每次 All-Hands 提到你参与的项目，截个图。
+
+这些记录会成为你写简历时最宝贵的素材。
+
+还有一点：不要低估 Tailoring 的重要性。我知道准备多份简历很麻烦。但想想看：你可能要投几十个岗位才能拿到几个面试。如果 Tailoring 能让你的面试率从 5% 提升到 15%，那是 3 倍的差距。花几个小时准备不同版本的简历，绝对值得。
 
 你的简历是在回答一个问题：为什么我们应该面试这个人？
 
-对于应届生来说，答案不是"因为我学过很多技术"。答案是"因为我能做事"。
-
-怎么证明你能做事？用你做过的事来证明。
-
-这就是为什么 Personal Projects 如此重要。它们是你唯一能展示"我不只是学了，我做了"的地方。
-
-如果你觉得自己目前的项目还不足以撑起一份有力的简历，那就是一个信号：去 Build More。
-
-找一个你真正感兴趣的问题，用你学过的技术去解决它。把它做完、部署上线、让真人用起来。这个过程本身就是最好的学习，而你会得到一个能写在简历上的真实成果。
-
-在写 Impact 数字之前，先想清楚你怎么测量、你能怎么解释。可以和 AI 讨论，可以自己写代码做实验，可以查行业基准。把功课做在前面，简历上的每一个字都经得起追问。
-
-热爱工作的人会做得更多，也会进步得更快。让你的简历展示这一点。
+对于有经验的人，答案是：因为我做过类似的事，而且做成了。让你的简历展示这一点。
 
 ---
 
-## 下一节预告
+## 关于 10 年以上经验
 
-这一节我们讲了应届生简历。下一节，我们讲 1-5 年经验的职场人士简历怎么写。
+这一节我们专注于 1-5 年经验的职场人士。如果你有 10 年以上经验，简历的写法又会有所不同：你可能需要两页，你需要更强调 Leadership 和 Strategic Impact，你的 Education 基本可以省略为一行。
 
-有了工作经验之后，简历的重点会发生变化。你不再需要用项目来证明自己，你的工作经历本身就是证明。但新的挑战是：怎么展示你在工作中的 Impact？怎么证明你不只是"做了事"，而是"做成了事"？
+但 10 年以上经验是另一个话题了。这个系列课程我们不展开讲——那值得单独开一期。
 
-下一节见。
+---
+
+## 系列总结
+
+到这里，我们这个系列的理论部分就讲完了。
+
+让我们回顾一下我们讲了什么：
+
+**第一节**：理解招聘流程。你的简历给谁看？不同场景下，读者不同，策略不同。
+
+**第二节**：理解 ATS 和 AI 筛选机制。ATS 是数据库，不是裁判。为人写，不是为系统写。
+
+**第三节**：应届生简历怎么写。Projects 是核心，用 Action + Technical Detail + Impact 的公式，避免大词，Impact 数字要经得起追问。
+
+**第四节**：1-5 年经验的简历怎么写。Work Experience 成为核心，写 Impact 不是 Job Duties，用数字说话，主动记录你的成就。
+
+理论讲完了，接下来是工具部分：怎么用 AI 来帮助你管理和迭代你的简历。
+
+但那是另一个话题了。
+
+祝你求职顺利。
