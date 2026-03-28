@@ -5,3 +5,7 @@ Learn to build a competitive resume using AI tools. This series covers the Ameri
 ## 01-Hiring
 
 Understand how American companies hire before writing your resume. This lesson covers three hiring scenarios: big company campus recruiting, small/mid-size direct applications, and experienced hiring. Learn who reads your resume (Hiring Manager, Recruiter, ATS) and how each scenario requires a different strategy. Foundation for all resume decisions ahead.
+
+## 02-ATS
+
+Debunk ATS myths and understand how resume screening actually works. Learn that ATS is a database for tracking—not an AI that rejects you. Expose five common misconceptions (keyword stuffing, white font tricks, fake scores). Understand AI-era changes: application volume explosion, AI-assisted sorting, platform behavior signals. Core principle: write for humans, not systems.
