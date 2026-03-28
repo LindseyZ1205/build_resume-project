@@ -9,3 +9,7 @@ Understand how American companies hire before writing your resume. This lesson c
 ## 02-ATS
 
 Debunk ATS myths and understand how resume screening actually works. Learn that ATS is a database for tracking—not an AI that rejects you. Expose five common misconceptions (keyword stuffing, white font tricks, fake scores). Understand AI-era changes: application volume explosion, AI-assisted sorting, platform behavior signals. Core principle: write for humans, not systems.
+
+## 03-New-Grad
+
+Building on hiring process and ATS knowledge, learn practical new grad resume writing. Master resume structure (Summary, Education, Skills, Projects), understand why you need multiple resume versions for different job directions, and apply the Action + Technical Detail + Impact formula. Avoid common mistakes like tech overload and homework-as-projects. Projects are your proof of capability.
