@@ -1,558 +1,597 @@
-# New Grad Resumes: Landing Interviews When You Have Zero Experience
+# Resumes with 1-5 Years of Experience: Stop Listing Duties, Start Showing Results
 
-> This is lesson three in the "Build Your Resume with AI" series. We've covered how hiring works and how screening actually happens. Now let's get into the weeds: how do you actually write a resume that gets callbacks?
+> Lesson four in the "Build Your Resume with AI" series. Last time we tackled new grad resumes. Now it's time for people who've actually been in the trenches—specifically the 1-5 year crowd.
 
 ## Overview
 
-Welcome to lesson three.
+Welcome to lesson four.
 
-We've done a lot of groundwork in the first two lessons. You know who's reading your resume—Recruiters, Hiring Managers, different people in different situations. You know ATS is just a database, not some AI gatekeeper, and that real humans make the calls.
+If you've got a few years under your belt and you're thinking about jumping ship—new company, new direction, whatever—this one's for you.
 
-Now comes the hard part: actually writing a resume that gets you in the door.
+Here's the thing: once you have experience, the whole resume game flips.
 
-This lesson is for new grads. If you're still in school or just graduated without any full-time experience under your belt, this one's for you.
+New grads are stuck figuring out "I've never had a real job, how do I prove I can do this?" That's not your problem. You've got experience. You've shipped stuff. The real question is: **how do you show you actually moved the needle?**
 
-Here's the catch-22 every new grad faces: resumes are supposed to show what you can do, but you haven't done anything yet. So how do you play this?
+Too many experienced folks still write resumes like they're filling out a job description. "Responsible for development and maintenance of XX system." "Participated in design and implementation of XX project." Snooze. These tell people what you did at work, but not whether you were any good at it.
+
+Let's fix that.
 
 ---
 
 ## Learning Objectives
 
-Let's circle back to lesson one. As a new grad, you're looking at two main paths.
+Quick refresher from lesson one. When you've got experience, you're playing the experienced hire game.
 
-**Path one: Big tech campus recruiting.** Google, Meta, Amazon—these companies have entire teams dedicated to hiring from universities. They hit up Career Fairs, run Info Sessions, collect resumes by the thousands, and process everything like a factory line. Your resume gets thrown into a pile with everyone else's, and hard numbers matter: school name, GPA, major, the right buzzwords.
+Some Hiring Manager has a hole to fill—missing a skill, backfilling a role, solving a headache. Recruiters blast out the job posting and start hunting. Applications pile up—hot roles can hit 1000+ easy. Recruiters whittle it down to 20-30 decent ones and toss them to the Hiring Manager. The Hiring Manager cherry-picks who gets to interview.
 
-**Path two: Startups and mid-size companies.** These places don't have fancy recruiting programs. A manager needs someone, throws up a job posting, and watches the applications roll in. Here's the kicker: your resume lands in the same pile as people who've been working for 2-3 years. Most new grads don't realize this—you're not competing against other fresh faces. You're up against people with real job experience.
+So what's the Hiring Manager actually looking for?
 
-Different games, different rules. But the core problem is the same: how do you convince someone you're worth talking to when you've never had a real job?
+**Someone who can solve their problem.**
 
-By the end of this lesson, you'll know how to structure your resume, whether you need a Summary, how to make your projects actually sound impressive, and what rookie mistakes to avoid.
+Not "you seem smart." Not "you've touched a lot of technologies." But "you can help me fix X."
 
----
+Your resume needs to scream: I've done this before, I can hit the ground running, and I've got the receipts to prove it.
 
-## Reality Check: You Probably Need Multiple Resumes
-
-Before we dive into structure, here's something most new grads miss.
-
-One resume won't cut it.
-
-Why? Because the same job title can mean completely different things at different companies.
-
-Take "AI Developer." At one company, that means writing production code and system integration—basically a software engineer who touches AI. At another, it means training and tuning models. At a third, it's all about data pipelines. Same title, totally different jobs.
-
-If you blast the same resume to all three, you're not a great fit for any of them.
-
-And if you're versatile enough to target multiple job families—Software Engineer, Data Engineer, ML Engineer—you need a separate resume for each one.
-
-What changes? Your Summary. Which skills you lead with. Which projects you highlight. Even how you phrase your bullet points.
-
-We'll get into tailoring later. For now, just remember: the spray-and-pray approach doesn't work anymore.
+By the time you finish this lesson, you'll know how to structure an experienced resume, how to write work experience that actually pops, how to tailor for different gigs, and what landmines to avoid.
 
 ---
 
-## How to Structure a New Grad Resume
+## What Changes Once You've Got Experience?
 
-Let's nail down what goes where.
+Before we get tactical, let's talk about what's different now that you're not fresh out of school.
 
-For new grads, here's the order that works:
+### Work Experience Takes Center Stage
+
+For new grads, Projects carry the resume. No job history? Projects are all you've got.
+
+But now? **Your work history IS the story.** You don't need side projects to fill space anymore. Your 9-to-5 is the most convincing thing on the page.
+
+That doesn't mean Projects are dead weight. Got a sick side project? Open source cred? Something that's dead-on relevant to where you're applying? Sure, throw it in. But it's gravy now, not the main course.
+
+### Education Gets Demoted
+
+New grads put Education at the top because it's their strongest card.
+
+If you've got 3-4 years in the game? **Shove Education to the bottom.** Your work history tells a way better story than your diploma. Hiring Managers care infinitely more about what you built at Google than where you went to school.
+
+Okay, maybe if you went to MIT or Stanford you keep it visible. But even then, Work Experience still wins by a landslide.
+
+### You've Earned the Big Words
+
+In the new grad lesson, I said stay away from words like "Spearheaded" and "Architected." Coming from someone who solo'd a class project, those words sound ridiculous.
+
+But if you've actually been around the block—actually led teams, actually made architecture calls—go ahead and use them.
+
+The rule: **your words have to match your actual experience.**
+
+If you're an IC who mostly executes what other people design, don't claim you "Led a team of 5 engineers." But if you genuinely drove projects, brought up junior devs, or made technical calls that stuck, make that crystal clear.
+
+### Numbers Are Non-Negotiable
+
+New grad project metrics are often fuzzy—personal projects and school assignments don't exactly come with business dashboards.
+
+You've got work experience. You should have real numbers.
+
+"Cut API response time from 500ms to 200ms."
+"Refactor dropped bug reports by 40%."
+"My feature bumped DAU 25% after launch."
+
+These numbers are your heavy artillery. We'll dig into where to find them and how to present them.
+
+---
+
+## How to Structure an Experienced Resume
+
+Let's lock down the format.
+
+Here's the lineup:
 
 1. Contact Info
-2. Summary — only if you're targeting a specific role
-3. Education
-4. Skills
-5. Projects
-6. Work Experience (internships, if you've got them)
+2. Summary — tells them who you are and what you bring
+3. Skills — upfront so they can quickly sniff-test the fit
+4. Work Experience — the meat
+5. Projects — optional, only if they're a slam dunk
+6. Education — at the very bottom
 
-Notice where Summary sits. If you're going after a specific type of role and need to frame yourself upfront, put it right at the top—even above Education. It's your elevator pitch: "Here's who I am and what I bring."
+Biggest shift from new grad resumes: Work Experience is the headliner now, and Education rides the bench.
 
-Let's break each section down.
-
----
-
-## Contact Info
-
-Seems simple, right? You'd be surprised how many people mess this up.
-
-Include your name, email, phone, and city. LinkedIn and GitHub are fair game—but only if they're actually worth showing.
-
-Here's where a lot of people shoot themselves in the foot: linking to a GitHub that's basically a graveyard. A handful of empty repos, commits from two years ago, a Heroku app that's been dead for months. That's not helping you. If your GitHub isn't polished, leave it off.
-
-One more thing: keep everything visually clean. Misaligned URLs, weird spacing, a LinkedIn link that could've fit on one line but wraps to the next—these details matter. If you claim to be "detail-oriented," your resume better prove it.
+Let's break it down.
 
 ---
 
-## Summary: Do You Need One?
+## Summary: Who the Hell Are You?
 
-This comes up a lot: should new grads include a Summary?
+For experienced folks, Summary is basically required.
 
-Here's my take: **write one if you're targeting a specific role and need to position yourself. Skip it if you're just going to copy-paste the same generic blurb everywhere.**
+Why? Because you've got a professional identity now. You're not some new grad who's "dabbled in a bit of everything." You're a professional with a lane. Summary's job is to tell people right off the bat: this is a Backend Engineer, a Data Engineer, an ML Engineer, with X years in, strong at Y and Z.
 
-A weak Summary is worse than no Summary. Like this gem:
+A killer Summary hits three notes:
 
-> *Passionate developer seeking challenging opportunities to grow and contribute to innovative teams.*
+1. Your professional identity and tenure
+2. Your core skills or specialty
+3. A standout win (optional but adds juice)
 
-That says absolutely nothing. Everyone writes that. It's resume white noise.
+### Summary Examples by Role
 
-But a good Summary? It tells the reader exactly who you are in about five seconds.
+**Senior Software Engineer (Backend):**
 
-### Where Does It Go?
+> *Backend Engineer with 4 years building scalable distributed systems. Strong in Java, Go, and AWS. Led the monolith-to-microservices migration that cut deployment time 60% and pushed uptime to 99.9%.*
 
-Right at the top. Above Education.
+What this says: 4 years deep, backend lane, distributed systems, hard numbers that back it up.
 
-Why? Because it frames everything that comes after. Before the Recruiter even starts scanning, your Summary tells them: "I'm a frontend person" or "I'm a data person" or "I'm an ML person." That context shapes how they read the rest.
+**Senior Software Engineer (Full-Stack):**
 
-### Different Targets = Different Summaries = Different Resumes
-
-This brings us back to the multiple resume thing. Different roles need different positioning.
-
-Say you're a CS grad who's dabbled in web dev, data analysis, and ML. You want to apply for SDE, Data Engineer, and ML Engineer roles. Here's how your Summary might look for each:
-
-**For Software Engineer:**
-
-> *CS new grad with hands-on experience building full-stack web apps. Solid with Python, JavaScript, React, and Node.js. Shipped 3 production projects used by 500+ people.*
-
-You're leading with: full-stack chops, web stack, stuff that's actually live.
-
-**For Data Engineer:**
-
-> *CS new grad with a strong foundation in data systems and ETL pipelines. Comfortable with Python, SQL, Spark, and AWS. Built automated pipelines handling 100K+ records daily.*
-
-Now you're all about: data infrastructure, pipeline work, scale.
-
-**For ML Engineer:**
-
-> *CS new grad focused on machine learning and deep learning. Proficient in Python, PyTorch, and TensorFlow. Trained CNN models hitting 94% accuracy on image classification.*
-
-This one's about: ML/DL skills, model training, concrete metrics.
-
-Same person. Three completely different framings.
-
-### More Examples Across Roles
-
-**AI Developer (building apps):**
-
-> *CS new grad building AI-powered applications. Experienced with Python, LangChain, and OpenAI APIs. Built a RAG chatbot handling 1000+ queries in production.*
-
-**AI Engineer (infrastructure):**
-
-> *CS new grad specializing in ML deployment at scale. Proficient in Python, PyTorch, Docker, and Kubernetes. Built end-to-end pipelines from training to serving.*
-
-**Data Analyst:**
-
-> *Stats and CS new grad with strong analytical chops. Comfortable with Python, SQL, Tableau, and Excel. Delivered analysis that drove real business decisions.*
-
-**Data Scientist:**
-
-> *CS new grad focused on statistical modeling and ML. Experienced with Python, R, scikit-learn, and Pandas. Built predictive models with 85%+ accuracy on real datasets.*
-
-**Cloud Engineer:**
-
-> *CS new grad with hands-on cloud infrastructure experience. Proficient in AWS (EC2, S3, Lambda), Terraform, and Docker. Deployed apps running at 99.9% uptime.*
-
-**Solutions Architect (rare for new grads):**
-
-> *CS new grad with broad technical range across cloud, data, and app development. AWS Certified. Designed microservices architectures for 3 capstone projects.*
-
-**Quant Developer:**
-
-> *Math and CS new grad with a strong quant foundation. Proficient in Python, C++, and statistical modeling. Built a backtesting framework processing 1M+ data points.*
-
-Every Summary follows the same formula:
-
-1. Who you are
-2. What you're good at
-3. What you've actually done
-
-But the emphasis shifts completely depending on the role.
-
----
-
-## Education
-
-For new grads, this is one of your strongest cards. If you don't have a Summary, Education goes first. If you do, Education comes right after.
-
-What to include: school, degree, major, graduation date. If your GPA is solid (3.5+), include it. If not, just leave it off—nobody's going to ask why.
-
-Relevant Coursework can help, especially if it ties to your target role. But tailor it:
-
-**Targeting ML Engineer?**
-
-> *Relevant Coursework: Machine Learning, Deep Learning, Statistical Learning, Linear Algebra, Probability & Stats*
-
-**Targeting Software Engineer?**
-
-> *Relevant Coursework: Data Structures & Algorithms, Operating Systems, Databases, Software Engineering, Networks*
-
-**Targeting Data Engineer?**
-
-> *Relevant Coursework: Database Systems, Distributed Systems, Data Mining, Cloud Computing, Big Data Analytics*
-
-Also worth mentioning: any standout achievements. Won a hackathon? Led a coding club? TA'd a tough class? Throw that in. It shows you weren't just warming a seat.
-
----
-
-## Skills
-
-Keep this tight and targeted.
-
-The biggest mistake? Listing every technology you've ever touched. Python, Java, C++, JavaScript, TypeScript, React, Vue, Angular, Node, Django, Flask, Spring, TensorFlow, PyTorch, AWS, GCP, Azure...
-
-When you list 15 languages and 20 frameworks, you're not saying "I know a lot." You're saying "I'm probably mediocre at all of it."
-
-Hiring managers want depth, not breadth.
-
-Tailor your Skills to the role. Same person, different targets:
-
-**For SDE:**
-
-> *Languages: Python, JavaScript, TypeScript, Java*
-> *Frameworks: React, Node.js, Express, Django*
-> *Tools: Git, Docker, PostgreSQL, Redis*
-
-**For Data Engineer:**
-
-> *Languages: Python, SQL, Scala*
-> *Data Tools: Spark, Airflow, dbt, Kafka*
-> *Cloud: AWS (S3, Redshift, Glue), Snowflake*
-
-**For ML Engineer:**
-
-> *Languages: Python, C++*
-> *ML Frameworks: PyTorch, TensorFlow, scikit-learn*
-> *Tools: Docker, MLflow, Weights & Biases, Jupyter*
-
-**For Cloud Engineer:**
-
-> *Cloud Platforms: AWS (EC2, S3, Lambda, RDS), GCP*
-> *Infrastructure: Terraform, Docker, Kubernetes*
-> *Languages: Python, Bash, YAML*
-
-Here's a gut check: only list what you can actually talk about in an interview. If someone asks "What did you build with Kubernetes?" and you blank out, you shouldn't have listed it.
-
----
-
-## Projects: This Is Where You Win or Lose
-
-For new grads, this section carries the most weight.
-
-No work experience? Your projects ARE your experience. This is where you prove you don't just sit in class—you actually build things.
-
-### Personal Projects vs. Homework
-
-Let's be clear: **these are not the same thing.**
-
-If everyone in your class built the same Blackjack game, that's not a personal project. That's an assignment. Listing it doesn't impress anyone—it tells them you don't do anything beyond the minimum.
-
-What do employers actually want to see? People who build stuff on their own time because they're genuinely curious. People who love this enough to keep going when no one's making them.
-
-What's worth listing? Projects that solve real problems. Projects that show technical depth. Projects that explore something interesting.
-
-### How to Describe Projects: Action + Technical Detail + Impact
-
-Most new grads write something like:
-
-> *Built a To-Do List app using React and Node.js.*
-
-Cool, but so what? You listed technologies. You didn't tell me what you actually did or why it matters.
-
-Good project descriptions follow a formula: **Action + Technical Detail + Impact.**
-
-**Action: What did you do?**
-
-Start with a strong verb. But here's the thing: **stay in your lane with word choice.**
-
-Words like "Spearheaded," "Architected," "Pioneered"? Those imply senior leadership. If you're a student who built a class project solo, using those words sounds ridiculous.
-
-Stick with these:
-
-- Built
-- Developed
-- Implemented
-- Designed
-- Created
-- Optimized
-- Automated
-- Integrated
-
-Strong enough to sound capable. Not so strong you sound delusional.
-
-**Technical Detail: How did you build it?**
-
-Don't just list tech—show that you understand how the pieces fit together.
-
-Weak:
-
-> *Used React, Node.js, MongoDB, Express.*
-
-Better:
-
-> *Built a responsive frontend with React and TypeScript, RESTful API with Node.js/Express, and used MongoDB for persistence.*
-
-The second one shows you actually get what each technology does.
-
-**Impact: What was the result?**
-
-This is where most people either skip it entirely or get themselves in trouble.
-
-Here's the rule: **if you can't defend it in an interview, don't write it.**
-
-If you claim "reduced page load time by 50%," be ready for:
-
-- How'd you measure that?
-- What was it before and after?
-- What tool did you use?
-- What specific change caused the improvement?
-
-If you can't answer these, that number becomes a red flag. Now they're wondering what else on your resume is BS.
-
-Before you write any metric, ask yourself:
-
-- Is this number realistic for the industry?
-- Can I explain how I measured it?
-- Can I walk through the details if pressed?
-
-If you're not sure, talk it through with AI first. Something like:
-
-> "I optimized image loading and got page load from 3 seconds to 1.5 seconds. Is that believable? I used Lighthouse in Chrome DevTools—is that legit?"
-
-If you genuinely don't have good numbers, describe what problem you solved instead. Impact without metrics still counts:
-
-> *Chrome extension that matches Spotify songs by BPM for workout playlists—no more manual curation.*
-
-No numbers, but it clearly solves a real problem.
-
-### Project Examples by Role
-
-**SDE / Full-Stack:**
-
-Project: Task Management App
-
-> *Built a full-stack task manager with auth, real-time updates, and team collaboration.*
->
-> *Frontend in React/TypeScript, REST API with Node/Express, PostgreSQL for storage, Redis for sessions.*
->
-> *Deployed on AWS EC2 with Docker, set up CI/CD via GitHub Actions. 200+ registered users.*
+> *Full-Stack Engineer with 3 years shipping user-facing products. Solid with React, Node.js, and PostgreSQL. Built and launched 5 features now serving 500K+ monthly active users.*
 
 **Data Engineer:**
 
-Project: Data Pipeline
+> *Data Engineer with 4 years building and tuning data pipelines at scale. Deep in Python, Spark, and Airflow. Architected a real-time pipeline crunching 10M+ events daily at 99.9% reliability.*
 
-> *Built an automated ETL pipeline for social media sentiment analysis.*
->
-> *Python and Airflow for orchestration, processing 50K+ tweets daily. Results in PostgreSQL, visualized in Grafana.*
->
-> *Cut manual data collection from 4 hours to 15 minutes.*
+**Machine Learning Engineer:**
 
-**ML Engineer:**
-
-Project: Image Classification
-
-> *Built a CNN to identify plant diseases from leaf photos.*
->
-> *Data pipeline with Python/OpenCV, trained on 10K+ images with PyTorch. Hit 92% validation accuracy.*
->
-> *Deployed as a REST API using FastAPI and Docker for real-time inference.*
+> *ML Engineer with 3 years deploying models in production. Strong in Python, PyTorch, and MLOps tooling. Built rec systems serving 1M+ daily predictions at <100ms latency.*
 
 **Data Scientist:**
 
-Project: Churn Prediction
+> *Data Scientist with 4 years in predictive modeling and experimentation. Expert in Python, SQL, and statistical analysis. Ran A/B testing programs that drove $2M+ in incremental annual revenue.*
 
-> *Built a model to predict customer churn on simulated e-commerce data.*
->
-> *EDA and feature engineering in Pandas/scikit-learn. Compared Random Forest, XGBoost, and Logistic Regression.*
->
-> *Final model: 87% AUC-ROC. Identified top 5 churn drivers.*
+**Cloud Engineer / DevOps:**
 
-**AI Developer:**
+> *Cloud Engineer with 3 years running production infrastructure on AWS. Deep in Terraform, Kubernetes, and CI/CD. Slashed infrastructure costs 30% while bumping deployment frequency 5x.*
 
-Project: RAG Chatbot
+**AI Engineer:**
 
-> *Built a RAG chatbot for answering questions about course catalogs.*
->
-> *Document ingestion with LangChain, vector storage in Pinecone, queries via GPT-4 API.*
->
-> *Handles 100+ daily queries with 85% user satisfaction.*
+> *AI Engineer with 3 years building LLM-powered apps. Strong in Python, LangChain, and vector databases. Built a RAG system that cut support ticket volume 35%.*
 
-**Cloud Engineer:**
+**Solutions Architect:**
 
-Project: Cloud Deployment
+> *Solutions Architect with 5 years designing enterprise cloud setups. AWS Certified Solutions Architect Professional. Led cloud migrations totaling $10M+ in infrastructure, delivering 40% cost savings.*
 
-> *Deployed a microservices app on AWS using infrastructure as code.*
->
-> *Terraform for EC2/RDS/S3, Docker for containers, ECS for orchestration.*
->
-> *99.5% uptime over 3 months with auto-scaling and health checks.*
+**Quant Developer:**
 
-**Quant:**
+> *Quant Developer with 4 years in trading systems and risk analytics. Strong in Python, C++, and SQL. Built low-latency trading infra processing 50K+ orders per second.*
 
-Project: Backtesting Framework
+See how each one follows the same skeleton but highlights totally different stuff? That's tailoring doing its job.
 
-> *Built a backtester for momentum strategies on historical stock data.*
->
-> *Pulled 5 years of daily prices from Yahoo Finance. Strategy logic in Python with NumPy/Pandas.*
->
-> *12% annualized return, 1.3 Sharpe ratio on S&P 500 stocks.*
+### Summary Lives at the Top
+
+Same deal as new grads: Summary goes first. Above Skills. Above Work Experience.
+
+Because Summary sets the frame. Before the Recruiter even starts skimming, your Summary tells them: what kind of role you fit, what level you're at, what you bring to the table. That context colors everything they read next.
 
 ---
 
-## Work Experience (Internships)
+## Skills: Keep It Tight
 
-If you've interned, this section is gold.
+Same playbook as new grads: **precise, targeted, only stuff you can actually riff on in an interview.**
 
-Even a summer gig is proof that someone actually paid you to do work. That's fundamentally different from class projects.
+But here's the extra wrinkle for experienced folks: your Skills need backup in your Work Experience.
 
-### Show Ownership
+If Kubernetes shows up in your Skills, readers expect to see you actually wrangling Kubernetes somewhere in your Work Experience. If you just followed a tutorial once and never touched it on the job, leave it out.
 
-Make it clear this was YOUR work, not something you just "participated in."
+### Skills by Role
+
+**Backend Engineer:**
+
+> *Languages: Java, Go, Python*
+> *Frameworks: Spring Boot, gRPC, GraphQL*
+> *Infrastructure: AWS (EC2, RDS, SQS), Docker, Kubernetes*
+> *Databases: PostgreSQL, Redis, DynamoDB*
+
+**Full-Stack Engineer:**
+
+> *Frontend: React, TypeScript, Next.js*
+> *Backend: Node.js, Python, Django*
+> *Databases: PostgreSQL, MongoDB, Redis*
+> *Cloud: AWS, Vercel, Docker*
+
+**Data Engineer:**
+
+> *Languages: Python, SQL, Scala*
+> *Data Tools: Spark, Airflow, dbt, Kafka*
+> *Cloud: AWS (S3, Redshift, Glue, EMR), Snowflake*
+> *Databases: PostgreSQL, BigQuery, Delta Lake*
+
+**Machine Learning Engineer:**
+
+> *Languages: Python, C++*
+> *ML Frameworks: PyTorch, TensorFlow, scikit-learn*
+> *MLOps: MLflow, Kubeflow, Weights & Biases*
+> *Infrastructure: Docker, Kubernetes, AWS SageMaker*
+
+**Cloud Engineer / DevOps:**
+
+> *Cloud Platforms: AWS (certified), GCP*
+> *Infrastructure as Code: Terraform, CloudFormation, Pulumi*
+> *Orchestration: Kubernetes, ECS, Docker*
+> *CI/CD: GitHub Actions, Jenkins, ArgoCD*
+
+Skills slot in after Summary, before Work Experience. Their job is to let readers quickly gut-check: does this person's stack match what we need? If yes, they'll keep reading.
+
+---
+
+## Work Experience: Where You Win or Lose
+
+This is the whole ballgame for experienced people.
+
+Your job history is your strongest proof. The trick is: how do you write it so people actually see your value?
+
+### The Formula: Action + Technical Detail + Measurable Impact
+
+Same formula as new grad project bullets, but you can go deeper.
+
+**Action + Technical Detail + Measurable Impact**
+
+**Action: Claim Your Territory**
+
+You've got experience now. Time to show ownership.
 
 Weak:
 
-> *Participated in the team's data analysis project.*
+> *Worked on the payment system.*
 
-Better:
+Strong:
 
-> *Owned the data cleaning module, processing 100K+ customer records daily.*
+> *Led the payment system redesign, coordinating across 3 cross-functional teams.*
 
-Words like "Owned," "Led," "Responsible for" signal that you had real skin in the game.
+Words like "Led," "Owned," "Drove," "Architected" signal you weren't just along for the ride—you were calling shots and making things happen.
 
-But keep it honest. If you only touched one small piece, don't write it like you ran the show.
+But keep it honest. If you were just one cog on a team and didn't actually lead anything, stick with "Contributed to" or "Collaborated on." Puffing up your role will blow up in your face when you're sitting across from an interviewer.
 
-### Quantify (Carefully)
+**Technical Detail: Flex the Depth**
 
-Internships give you access to real business metrics. Same rule applies though: only include numbers you can back up.
+Technical details should show you actually know what you're doing, not just rattle off buzzwords.
 
-Good examples:
+Weak:
 
-> *Automated report generation, cutting time from 2 hours to 15 minutes.*
->
-> *Improved model inference speed 30% through caching and code optimization.*
->
-> *Contributed to a feature shipped to 10K+ users.*
+> *Used Java, Spring Boot, AWS, Kubernetes, Docker, Redis.*
 
-These are all defensible—you know the before and after, you can explain what you did.
+Strong:
 
-### Watch the Confidentiality
+> *Built a microservices architecture on Spring Boot and gRPC, deployed on Kubernetes with auto-scaling tied to traffic patterns.*
 
-Assume internal data is confidential. Before putting specific numbers on your resume, either get permission or use percentages instead of raw figures.
+The second version shows you get how the pieces fit together—not just that you've heard of them.
 
-Don't say: "DAU grew from 1M to 1.5M."
+**Measurable Impact: Let the Numbers Do the Talking**
 
-Say: "DAU increased 50%."
+This is your unfair advantage as an experienced hire: you've got real business data.
+
+Weak:
+
+> *Improved system performance significantly.*
+
+Strong:
+
+> *Cut API latency from 500ms to 150ms (70% drop), driving a 15% bump in user engagement.*
+
+Hard numbers crush vague "significant improvements" every single time.
+
+### Where to Dig Up Your Impact Numbers
+
+Lots of people say "I don't know what impact my work had." Trust me, the impact exists—you just haven't been keeping score.
+
+Here's how to track it down.
+
+**Inside the company:**
+
+Your day-to-day has way more data than you think. Grab coffee with your Manager and ask about the business impact of stuff you've worked on. Chat up your PM—they usually have post-launch numbers. Check out the team's dashboards—DAU, conversion rates, error rates. Flip through All-Hands or Quarterly Review decks—they often call out project wins. Dig up A/B test results you were part of.
+
+**Outside the company:**
+
+Some stuff is public. Company blog posts and press releases. App Store downloads and ratings. For public companies: earnings calls and 10-K filings. Your coworkers' LinkedIn profiles—see how they frame similar projects.
+
+**Watch the confidentiality:**
+
+Big caveat: assume internal data is confidential.
+
+Before slapping specific numbers on your resume, run it by your Manager. If that's awkward, use percentages or multiples instead of raw figures.
+
+For example:
+
+- Don't: "Bumped DAU from 1M to 1.5M"
+- Do: "Bumped DAU 50%"
+
+- Don't: "Cut infra costs from $100K/month to $70K/month"
+- Do: "Cut infra costs 30%"
+
+**What if you legit don't have numbers?**
+
+Sometimes impact is genuinely hard to pin down—maybe you were on infrastructure, or the project's still in flight.
+
+In those cases, describe the scale and gnarliness of what you built.
+
+> *Architected a new auth system supporting 10M+ accounts and 50+ microservices.*
+
+> *Built the core data pipeline powering the company's main analytics platform, processing 5TB daily.*
+
+No "improved X by Y%" outcome, but it shows the scope and your fingerprints on it.
 
 ---
 
-## Common Mistakes to Avoid
+## Work Experience Examples That Actually Pop
 
-Here's what I see new grads mess up most often.
+Here's the full picture for different roles—real bullet points that show how to land the plane.
 
-### Mistake 1: The Technology Laundry List
+### Backend Engineer
 
-Listing 15 languages and 20 frameworks signals you're probably mediocre at all of them. Pick the 3-5 that matter most for your target role.
+**Company Name | Senior Backend Engineer | Jan 2022 – Present | San Francisco, CA**
 
-### Mistake 2: Passing Off Homework as Personal Projects
+> *Led migration from monolith to microservices, slashing deployment time from 4 hours to 15 minutes and unlocking independent scaling for critical services.*
+>
+> *Designed and shipped a real-time event processing system on Kafka and Go, handling 100K+ events/sec at 99.99% reliability.*
+>
+> *Tuned database queries and layered in caching, dropping average API latency from 500ms to 120ms and P99 by 60%.*
+>
+> *Mentored 2 junior engineers through code reviews and weekly system design deep-dives.*
 
-If everyone in your class built it, it's not a personal project. You need at least one thing you built because you wanted to, not because you had to.
+### Full-Stack Engineer
 
-### Mistake 3: All Tech, No Substance
+**Company Name | Software Engineer | Mar 2021 – Dec 2023 | Remote**
 
-> *Built an app using React, Node.js, MongoDB.*
+> *Built the user dashboard from scratch—now serving 200K+ MAU and driving a 25% engagement lift.*
+>
+> *Shipped real-time collab using WebSockets and React, letting multiple users edit docs with <100ms sync lag.*
+>
+> *Spearheaded the JS-to-TypeScript migration, improving code quality and cutting prod bugs 40%.*
+>
+> *Stood up E2E testing with Cypress—hit 85% coverage and halved QA cycle time.*
 
-That tells me nothing. What did it do? What problem did it solve? What happened when people used it?
+### Data Engineer
 
-### Mistake 4: Unbelievable Numbers
+**Company Name | Data Engineer | Jun 2020 – Present | New York, NY**
 
-> *Improved performance by 500%.*
+> *Architected a real-time data pipeline ingesting 10M+ daily events from 15+ sources via Spark, Airflow, and Kafka.*
+>
+> *Built a data quality monitoring system that auto-detects anomalies and drift—data incidents down 70%.*
+>
+> *Optimized Spark jobs with smarter partitioning, slashing daily ETL from 6 hours to 45 minutes.*
+>
+> *Led the migration from on-prem Hadoop to AWS EMR and S3—40% cheaper and way more scalable.*
 
-If you can't explain how you measured that, what it was before, what it was after, and what you changed—don't write it.
+### Machine Learning Engineer
 
-### Mistake 5: Overblown Language
+**Company Name | Machine Learning Engineer | Aug 2021 – Present | Seattle, WA**
 
-"Spearheaded," "Architected," "Pioneered"—these suggest senior leadership roles. If you're a student who did a solo project, this just sounds fake. "Built," "Developed," "Implemented" work fine.
+> *Built and deployed a rec system serving 5M+ daily predictions at <50ms latency—CTR up 18%.*
+>
+> *Automated model retraining with Kubeflow, compressing deployment cycles from 2 weeks to 2 days.*
+>
+> *Shipped an A/B testing framework for ML models, enabling rapid iteration and data-driven model picks.*
+>
+> *Optimized inference via batching and quantization—serving costs down 45%, accuracy held.*
 
-### Mistake 6: Dead GitHub Links
+### Data Scientist
 
-If your GitHub is empty or hasn't been touched in two years, don't link it. A bad GitHub is worse than no GitHub.
+**Company Name | Data Scientist | Jan 2020 – Present | Boston, MA**
 
-### Mistake 7: Two-Page Resume
+> *Built churn prediction models hitting 85% AUC-ROC, enabling targeted retention plays that cut churn 12%.*
+>
+> *Designed and ran 50+ A/B experiments, surfacing insights that drove $3M+ in incremental annual revenue.*
+>
+> *Automated weekly reporting with Python and Tableau—8 hours down to 30 minutes.*
+>
+> *Partnered with Product and Eng to ship ML-powered features impacting 500K+ users.*
 
-You're a new grad. You don't need two pages. If you think you do, you're not being concise enough. Recruiters spend maybe six seconds per resume. If they have to flip the page, you've already lost.
+### Cloud Engineer / DevOps
 
-### Mistake 8: One Resume for Everything
+**Company Name | Cloud Engineer | Apr 2021 – Present | Austin, TX**
 
-Same resume for SDE, Data Engineer, and ML roles? You'll be mediocre for all of them. Tailored versions actually get callbacks.
+> *Led migration of 50+ services from EC2 to Kubernetes—deployments went from weekly to multiple times daily.*
+>
+> *Implemented IaC with Terraform, managing 200+ AWS resources across 3 envs with full version control.*
+>
+> *Built CI/CD pipelines on GitHub Actions and ArgoCD—deploy time from 2 hours to 15 minutes with auto-rollback.*
+>
+> *Designed monitoring and alerting on Prometheus and Grafana—MTTD down 60%.*
+
+### AI Engineer
+
+**Company Name | AI Engineer | Sep 2022 – Present | San Francisco, CA**
+
+> *Built a RAG-powered support chatbot on LangChain and GPT-4—handles 10K+ queries daily and slashed ticket volume 35%.*
+>
+> *Designed a vector search system with Pinecone—semantic search across 1M+ docs at sub-second latency.*
+>
+> *Developed prompt engineering playbooks and eval frameworks—response quality up 40% per human eval.*
+>
+> *Drove LLM integration across 4 product teams, shipping 3 AI-powered features.*
 
 ---
 
-## Different Strategies for Different Games
+## Showing You've Leveled Up
 
-Remember those two scenarios from the beginning? Here's how to play each one.
+If you got promoted at the same company or your scope visibly grew, that's a story worth telling.
 
-### Big Tech Campus Recruiting
+### Promotions at One Company
 
-This is a numbers game. Your resume is one of thousands getting quick scans.
+Went from mid-level to senior at the same shop? Show it:
 
-Your job: check all the boxes. School, GPA, keyword matches—the hard metrics matter here. Make it easy for Recruiters to give you a thumbs up. Big companies are looking for "qualified," not "unique." Cover the basics: right major, relevant skills, solid projects. If the JD mentions Java and Spring, make sure those show up in your Skills and Projects.
+**Company Name | San Francisco, CA**
 
-### Startups and Mid-Size Companies
+**Senior Software Engineer | Jan 2023 – Present**
+> *Promoted to Senior after demonstrating technical leadership and shipping high-impact work.*
+>
+> *Led the core API layer redesign—throughput up 3x, error rate down 80%.*
+>
+> *Mentored 3 junior engineers, 2 of whom got promoted within 18 months.*
 
-No dedicated recruiting pipeline. Your resume lands next to people with actual work experience.
+**Software Engineer | Jun 2021 – Dec 2022**
+> *Built and shipped the notification system—1M+ daily notifications at 99.9% delivery.*
+>
+> *Stood up automated testing infra, pushing code coverage from 45% to 85%.*
 
-Your job: stand out. "Qualified" isn't enough when you're up against someone with three years in. You need to make the Hiring Manager think "let's give this person a shot."
+This format shows a growth arc—you're not just doing the same job year after year, you're taking on bigger challenges.
 
-Show potential. You don't have experience, but you can demonstrate that you learn fast, take initiative, and solve real problems. Your personal projects matter way more here.
+### Scope Expansion Without a Title Bump
 
-Tell a story. Why should they take a chance on someone with no track record? Your projects, your depth, how you think about problems—that's what makes the case.
+Even without a formal promo, if your plate got bigger, call it out:
 
-Both scenarios care about clarity, impact, and scannability. The difference is where you put the emphasis.
+> *Started as the only engineer on a 3-person team; grew it to 8 while staying technical lead on the core platform.*
+
+> *Expanded from IC to tech lead, owning architecture decisions for a system serving 10M+ users.*
+
+---
+
+## Tailoring: Same Story, Different Angle
+
+Just like new grads, experienced folks need different resume versions for different roles.
+
+But you can slice it finer because you've got more material to play with.
+
+### Same Job, Different Spin
+
+Say you did backend, data work, and some ML at the same gig. For different targets, spotlight different bullets.
+
+**Going for Backend Engineer:**
+
+> *Led monolith-to-microservices migration, cutting deploy time 60%.*
+>
+> *Designed high-throughput API endpoints handling 10K+ RPS.*
+>
+> *Tuned database queries, slashing average response time 70%.*
+
+**Going for Data Engineer:**
+
+> *Built real-time pipelines on Kafka and Spark, processing 5M+ daily events.*
+>
+> *Designed data models and ETL workflows for an analytics platform used by 50+ internal users.*
+>
+> *Implemented data quality monitoring—incidents down 60%.*
+
+**Going for ML Engineer:**
+
+> *Built and deployed ML models for user behavior prediction—1M+ daily inferences.*
+>
+> *Developed feature engineering pipelines processing large-scale user data.*
+>
+> *Shipped an A/B testing framework for model eval and iteration.*
+
+Same job, three totally different framings.
+
+### Summary and Skills Shift Too
+
+Naturally, Summary and Skills need to match. Backend target? Lead with backend positioning. Data target? Swap to data framing.
+
+That's why you need multiple resume versions. One per direction, each dialed in for that target.
+
+---
+
+## Mistakes That'll Tank Your Resume
+
+Here's where experienced folks trip up most often.
+
+### Mistake 1: Listing Duties Instead of Results
+
+> *Responsible for maintaining the payment system.*
+>
+> *Participated in code reviews and team meetings.*
+>
+> *Worked on various bug fixes and feature requests.*
+
+This tells people what you did at work, not whether you were any good. Everyone in that seat does this stuff. The question is: what happened because of you?
+
+### Mistake 2: Zero Quantification
+
+> *Improved system performance significantly.*
+>
+> *Reduced bugs and improved code quality.*
+>
+> *Increased user engagement.*
+
+"Significant," "better," "more"—these mean nothing. Use actual numbers: how much better? From what to what? How'd you measure it?
+
+### Mistake 3: Tech Stack Dump
+
+> *Proficient in Java, Python, Go, JavaScript, TypeScript, C++, Ruby, Scala, Kotlin, Swift, Rust, and 15 other languages.*
+
+If your list is that long, nobody believes you're actually good at any of it. Focus on what you're genuinely strong at that matters for the role.
+
+### Mistake 4: Education Still at the Top
+
+3-4 years in and Education is still leading? That signals your work history isn't strong enough to go first.
+
+Put Education at the bottom. Your work is the headliner now.
+
+### Mistake 5: Resume Spilling Past One Page
+
+Unless you've got 10+ years, one page does the job.
+
+Lots of people feel like they've done so much it can't possibly fit. But Recruiters spend about 6 seconds per resume. The goal isn't to catalog everything—it's to showcase the most relevant, highest-impact stuff.
+
+Tighten it up. Every bullet should answer "why should we interview this person?" If it doesn't, axe it.
+
+### Mistake 6: Same Resume for Every Application
+
+Blasting the same resume for Backend, Data, and ML roles? You'll be mediocre for all of them.
+
+Put in the time for different versions. Tailoring seriously moves the needle on interview rates.
 
 ---
 
 ## Key Takeaways
 
-**One: You need multiple resumes.** Different roles need different versions with different Summaries, Skills, and project ordering.
+**One: Work Experience is the whole ballgame now.** You don't need projects to prove yourself—your job history is the proof.
 
-**Two: Summary goes at the top if you write one.** Its job is to frame who you are before they read anything else.
+**Two: Education gets benched.** Your work speaks louder than your diploma.
 
-**Three: Projects are everything for new grads.** They're the only proof you can actually build things.
+**Three: Show results, not responsibilities.** Don't describe what your job was—describe what happened because you were there.
 
-**Four: Use Action + Technical Detail + Impact for every project.** Real verbs, real details, real results. No fluff.
+**Four: Numbers win arguments.** You've got real data—use it. "Dropped latency 70%" crushes "significantly improved performance" every time.
 
-**Five: Only write numbers you can defend.** If you can't survive the follow-up questions, leave it out.
+**Five: Start keeping score now.** Talk to your Manager and PM, bookmark dashboards, screenshot All-Hands wins. Do this before you need to write a resume.
 
-**Six: Keep Skills tight and targeted.** A focused list beats an everything-bagel list every time.
+**Six: Different roles need different resumes.** Same experience, different framing. Tailoring is a force multiplier.
 
 ---
 
 ## Mentor's Note
 
-I've seen plenty of new grads who are genuinely capable but have resumes that look like they threw them together in 15 minutes.
+I've seen plenty of experienced engineers doing legit valuable work with resumes that read like a snooze-fest.
 
-They dump a wall of technologies but never show what they built. They list every class project but have nothing they made on their own. Their metrics look impressive until someone asks a follow-up question.
+What's the problem? They don't know how to surface their wins.
 
-This isn't a skills problem. It's a communication problem.
+They list duties—"responsible for building XX system," "participated in XX project." That tells people what they did, not whether they were any good.
+
+The more common problem: they never tracked their wins in the first place. Project ships, they're on to the next thing. Years later when they need a resume, the specifics are gone.
+
+Here's the big one: **start keeping score now.**
+
+Every time a project ships, jot down the results. Every optimization, note the before and after. Every All-Hands that mentions your work, screenshot it.
+
+Those notes become your best ammunition when resume time comes.
+
+One more thing: don't sleep on tailoring. Yeah, building multiple resume versions is a pain. But think about it: you might apply to dozens of jobs before landing a handful of interviews. If tailoring bumps your hit rate from 5% to 15%, that's 3x. A few hours building different versions is absolutely worth it.
 
 Your resume answers one question: Why should we talk to this person?
 
-For new grads, the answer isn't "because I've learned a lot of stuff." It's "because I can actually do things."
-
-How do you prove you can do things? By showing things you've done.
-
-That's why personal projects matter so much. They're the only place you can demonstrate "I didn't just learn this—I shipped something with it."
-
-If your current projects aren't strong enough for a solid resume, that's your signal: go build something.
-
-Find a problem you actually care about. Solve it with the skills you've learned. Finish it, deploy it, get people using it. The building is the learning, and you walk away with something real to put on paper.
-
-Before you write any numbers, think through how you'd explain them. Talk it out with AI, run experiments, look up industry benchmarks. Do the homework upfront so every line on your resume can survive scrutiny.
-
-People who genuinely love this stuff build more and get better faster. Let your resume prove you're one of them.
+For experienced folks, the answer is: because I've done this before and I've got the receipts. Let your resume prove it.
 
 ---
 
-## What's Next
+## Quick Note on 10+ Years
 
-That's new grad resumes. Next up: writing resumes when you have 1-5 years of experience.
+This lesson zeroed in on the 1-5 year range. If you've got 10+ years, the playbook shifts again: you'll probably need two pages, you need to lean harder into leadership and strategic impact, and Education can basically shrink to one line.
 
-Once you've got real work under your belt, the game changes. Projects stop carrying the load—your job experience does. The new challenge: how do you show impact from your work? How do you prove you didn't just do stuff, but actually got results?
+But 10+ years is its own beast. We're not tackling it in this series—that's a whole separate deep-dive.
 
-See you in the next one.
+---
+
+## Series Recap
+
+That wraps the theory section of this series.
+
+Here's what we covered:
+
+**Lesson One:** How hiring actually works. Who reads your resume? Different scenarios, different readers, different plays.
+
+**Lesson Two:** ATS and AI screening. ATS is a database, not a gatekeeper. Write for humans, not robots.
+
+**Lesson Three:** New grad resumes. Projects carry the load. Use Action + Technical Detail + Impact. Skip the big words. Make sure your numbers can take a punch.
+
+**Lesson Four:** Resumes with 1-5 years of experience. Work Experience takes over. Show results, not duties. Use numbers. Keep score proactively.
+
+Theory's in the books. Next up would be the tools: using AI to help you build and iterate on your resume.
+
+But that's for another day.
+
+Good luck out there.

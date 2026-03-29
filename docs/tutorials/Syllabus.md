@@ -13,3 +13,7 @@ Debunk ATS myths and understand how resume screening actually works. Learn that 
 ## 03-New-Grad
 
 Building on hiring process and ATS knowledge, learn practical new grad resume writing. Master resume structure (Summary, Education, Skills, Projects), understand why you need multiple resume versions for different job directions, and apply the Action + Technical Detail + Impact formula. Avoid common mistakes like tech overload and homework-as-projects. Projects are your proof of capability.
+
+## 04-Experienced
+
+Transition from new grad to experienced hire resumes (1-5 years). Work Experience becomes the core; Education drops to the bottom. Learn to write Impact, not job duties—quantify achievements with real business data. Master techniques for finding impact numbers from internal and external sources. Tailor same experience differently for Backend vs Data vs ML roles. Series theory complete.
