@@ -40,8 +40,6 @@ After instructor review and confirmation, continue to create 3 Summaries with di
 
 ## Grading Rubric
 
-> **For instructors and /teach-check assistant** — Students may skip this section.
-
 - **Profile quality:** Student has detailed, itemized background information (not just a rough resume dump)
 - **Tool usage:** Student demonstrates correct use of both `/summary-writer` and `/summary-reviewer` commands
 - **Iteration evidence:** Submission shows at least 3 rounds of revision based on reviewer feedback
