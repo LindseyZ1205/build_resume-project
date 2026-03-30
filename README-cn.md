@@ -1,20 +1,25 @@
-# 用 AI 写出你的 Resume Summary
+# 用 AI 写出你的 Experience Bullets
 
-> 这是「用 AI 构建你的简历」系列课程的第五节。我们终于要开始动手了——用 AI 帮你写出 3-4 个针对不同方向的 Summary，然后和你的简历主体内容进行排列组合。
+> 这是「用 AI 构建你的简历」系列课程的第六节。我们要用 AI 帮你把项目经历转化成高质量的 Bullet Points——简历里最核心的部分。
 
 ## 课程导读
 
-恭喜你走到这一步！
+简历的核心是什么？
 
-在前几节课里，我们讲了招聘流程、ATS 机制、应届生简历怎么写、有经验者简历怎么写。你已经理解了 Summary 是什么、为什么重要、好的 Summary 长什么样。
+不是 Summary，不是 Skills，不是 Education——是你的 **Experience Bullets**。
 
-现在，是时候动手了。
+当 Hiring Manager 扫过你的 Summary 决定继续看的时候，他接下来要看的就是 Bullets。他在找答案：
 
-这节课只有一个目标：**用 AI 帮你写出可以直接用在简历上的 Summary**。
+- 这个人做了什么？
+- 做的事情有什么结果？
+- 他的技术能力够用吗？
+- 他能解决我的问题吗？
 
-不是理论，不是概念，而是实打实地产出几个 Summary 版本——针对你可能申请的不同岗位方向（比如 Backend、Full-Stack、Data 等），每个方向一个 Summary。写完之后，你就可以根据具体投递的岗位，选择最合适的那个版本，和你简历的主体内容搭配起来。
+这些问题的答案，全都在你的 Bullets 里。
 
-这就是 Tailoring 的核心思路：简历主体内容不用大改，但 Summary 要针对不同方向做调整。
+**Summary 负责让人想继续看，Bullets 负责让人想面试你。**
+
+这节课，我们用 AI 帮你把每一段经历转化成让 Hiring Manager 想面试你的 Bullet Points。
 
 ---
 
@@ -22,292 +27,363 @@
 
 学完这节课，你会掌握：
 
-1. **使用 `/summary-writer` 命令**——这是一个交互式的 AI 助手，帮你头脑风暴、梳理定位、写出初稿
-2. **使用 `/summary-reviewer` 命令**——这是一个严苛的面试官角色，评估你的 Summary 能不能让人有动力继续看你的简历
-3. **两个窗口协作的工作流**——一个写、一个审，来回迭代，直到产出一个真正好用的 Summary
+1. **使用 `/bullet-writer` 命令**——把项目 Case Study 转化成适用于整个 Job Family 的高质量 Bullets
+2. **使用 `/bullet-reviewer` 命令**——针对特定 JD，让 AI 扮演 Hiring Manager 帮你微调 Bullets
+3. **两个工具协作的工作流**——一个写通用版，一个针对具体岗位微调
+4. **理解「围绕人设写 Bullet」的核心逻辑**——同一个项目，不同人设写出完全不同的 Bullets
 
 ---
 
-## 前置准备：把你的背景信息放进 profile/
+## 为什么 Bullet 写作这么难？
 
-在开始之前，你需要让 AI 能够"读懂"你的背景。
+### 问题一：写得太虚
 
-**这一步非常重要。** 把你的基本信息放到项目的 `profile/` 目录下，而且要**尽可能展开写**。
+> ❌ "Improved system performance significantly."
 
-不要只放一份粗糙的简历草稿。要把你的经历拆开，一条一条写清楚：
+这句话告诉读者什么？什么都没有。改进了多少？从什么到什么？用什么方法？
 
-- 每个项目单独一条，写清楚你做了什么、用了什么技术、结果是什么
-- 每段工作经历展开，不只是职位名称，而是你具体负责的事情
-- 你引以为豪的成就，哪怕只是小的优化，也写下来
-- 你的技术栈，分类列出来
-- 任何你觉得"可能值得一提"的点
+### 问题二：用词不当
 
-为什么要这么详细？
+> ❌ 应届生写 "Spearheaded the entire backend architecture..."
 
-因为 AI 只能基于你给的信息来工作。你写得越详细，AI 就越能帮你挖掘亮点、找到定位。如果你只给一个干巴巴的简历，AI 也只能输出干巴巴的 Summary。
+"Spearheaded"、"Architected"、"Pioneered" 这些词暗示的是 Tech Lead 的工作。应届生用这些词，Hiring Manager 会怀疑你简历上其他内容的真实性。
 
-把 profile/ 当作你的"素材库"。你不需要在这里写得很漂亮，这不是给面试官看的，这是给 AI 看的背景信息。越详细越好，越具体越好。
+### 问题三：技术堆砌
 
-如果 `profile/` 目录是空的，AI 会直接问你要信息——但提前准备好会让整个过程更顺畅，效果也更好。
+> ❌ "Used React, Node.js, MongoDB, Redis, Docker, Kubernetes, AWS."
+
+好，你用了这些技术。所以呢？你用它们做了什么？它们在系统里分别扮演什么角色？
+
+### 问题四：只写职责，不写成就
+
+> ❌ "Responsible for maintaining the payment system."
+
+这是 Job Duty，不是 Achievement。每个在这个岗位的人都要维护支付系统。关键是：**你**维护的结果是什么？
+
+### 问题五：不可验证的数字
+
+> ❌ "Improved performance by 500%."
+
+面试官会追问：从什么到什么？怎么测量的？回答不上来，这个数字就变成 Red Flag。
 
 ---
 
-## 第一步：用 summary-writer 写初稿
+## 核心概念：围绕「人设」写 Bullet
+
+在开始写 Bullet 之前，有一个核心概念必须理解：
+
+**同一个项目，不同的人设会写出完全不同的 Bullets。**
+
+假设你做了一个全栈项目，涉及前端、后端、数据库、部署。
+
+- **如果你的人设是 Frontend Engineer**：Bullets 会强调 UI/UX、React/Vue、性能优化、用户体验
+- **如果你的人设是 Backend Engineer**：Bullets 会强调 API 设计、系统架构、可扩展性、可靠性
+- **如果你的人设是 Data Engineer**：Bullets 会强调数据管道、存储方案、数据处理规模
+
+**同一个项目，三种完全不同的 Bullets。**
+
+这就是为什么 `/bullet-writer` 需要你先有 Summary——Summary 定义了你的人设（Job Family），Bullets 要围绕这个人设来写。
+
+---
+
+## 我们的解决方案：两个 AI Skill 的协作
+
+| Skill | 作用 | 需要 JD？ | 输出 |
+|-------|------|----------|------|
+| **bullet-writer** | 写出高质量、适用于整个 Job Family 的通用 Bullets | 不需要 | "母版" Bullets |
+| **bullet-reviewer** | 针对特定 JD 进行微调优化 | 需要 | 针对 JD 的微调版 |
+
+### 为什么要分成两个？
+
+因为求职是**一对多**的过程：
+
+- 你可能要投 50+ 个岗位
+- 但不可能为每个岗位重写所有 Bullets
+
+策略是：
+
+1. **先用 `bullet-writer` 写出"母版" Bullets**
+   - 适用于整个 Job Family（比如 Backend Engineer 相关的所有岗位）
+   - 质量已经很高，可以直接使用
+
+2. **再用 `bullet-reviewer` 针对特定 JD 微调**
+   - 当你投特别想去的公司时
+   - Reviewer 站在这个岗位的 Hiring Manager 角度
+   - 告诉你可以换哪几个词、强调哪个重点
+
+**80% 的工作由 Writer 完成，20% 的微调由 Reviewer 完成。**
+
+---
+
+## 前置准备
+
+### 1. Summary（人设定位）
+
+你应该已经有了 Summary，保存在 `resume/summary/` 目录下。
+
+如果还没有，先用 `/summary-writer` 创建。**Bullets 必须围绕人设来写**，没有人设就没有方向。
+
+### 2. Resume（基本信息）
+
+`profile/resume.md` 应该有你的基本信息。主要用来判断你是应届生还是有经验者——这影响用词风格。
+
+### 3. Case Study（项目详情）
+
+**这是最重要的输入。**
+
+不要只给 AI 简历上的几行描述。要给它详细的 Case Study：
+
+- **Situation**：项目背景是什么？为什么要做？
+- **Task**：你具体负责什么？角色是什么？
+- **Action**：做了哪些事？用了什么技术？怎么解决的问题？
+- **Result**：产生了什么结果？有没有可量化的数据？
+
+写得越详细，AI 越能帮你提炼亮点。
+
+**Case Study 是给 AI 看的，不是给面试官看的。** 可以写得很啰嗦、很琐碎——AI 会帮你提炼精华。
+
+---
+
+## 第一步：用 bullet-writer 写通用 Bullets
 
 ### 这个工具是什么
 
-`/summary-writer` 是一个交互式的 AI 助手。它的工作流程是这样的：
+`/bullet-writer` 是交互式的 AI 助手。工作流程：
 
-1. **读取你的 profile**——理解你的背景
-2. **分析你的方向**——根据你的经历，提出 2-4 个你可以定位的职业方向（比如 Backend Engineer、ML Engineer、Data Engineer）
-3. **引导你思考**——问你一些关键问题，帮你想清楚：你想怎么定位自己？你最想突出什么？你要投什么类型的公司？
-4. **写出初稿**——根据讨论的结果，写出一个 Summary 初稿
-5. **保存结果**——把 Summary 存到 `resume/summary/` 目录下，文件名对应你的方向（比如 `backend.md`、`fullstack.md`）
+1. **读取 Summary**——确认你的人设（Job Family）
+2. **读取 Resume**——确认经验水平
+3. **接收 Case Study**——理解项目详情
+4. **识别核心能力**——这个项目展示了什么可迁移的能力？
+5. **起草初版 Bullets**——3-5 条，遵循 Action + Technical Detail + Impact 公式
+6. **多轮迭代**——根据反馈调整措辞、数字、强调重点
+7. **保存结果**——存到 `resume/bullets/` 目录
 
 ### 怎么用
 
-打开 Terminal，启动 Claude Code，然后输入：
+虽然直接打 `/bullet-writer` 很简单，但我更推荐**明确提供文件路径**：
 
 ```
-/summary-writer
+/bullet-writer
+
+请帮我写 Bullets，这是我的材料：
+- Summary: resume/summary/backend.md
+- Resume: profile/resume.md
+- Case Study: profile/case-studies/my-project.md
 ```
 
-就这么简单。接下来就是交互式的对话。
+这样 AI 可以直接读取正确的文件，不会搞混或遗漏。
 
-AI 会先读你的 profile，然后开始问你问题。回答这些问题的过程，其实就是帮你理清思路的过程。
+### 关于「核心能力」
 
-比如它可能会问：
-- "我看到你做过后端和数据相关的工作，你想往哪个方向发展？"
-- "你在 XX 项目里的具体贡献是什么？有没有可量化的成果？"
-- "你想投大厂还是创业公司？新人还是资深？"
+这是 Writer 和普通润色工具的关键区别。
 
-回答这些问题之后，它会给你写一个 Summary 初稿。
+在写 Bullet 之前，AI 会问你：这个项目展示了哪些**可迁移的核心能力**？
+
+**为什么这一步重要？**
+
+没有核心能力聚焦的 Bullet，只是在描述你做了什么事。
+有核心能力聚焦的 Bullet，是在证明你具备什么价值。
+
+### 关于用词
+
+Writer 会根据经验水平选择合适的动词：
+
+**应届生适用：**
+- Built, Developed, Implemented, Designed
+- Created, Optimized, Automated, Integrated
+
+**有经验者可以用（如果确实做了）：**
+- Led, Owned, Drove, Architected
+- Mentored, Established, Scaled
+
+如果你是应届生但用了过强的词，AI 会提醒你调整。
+
+### 关于 Impact 数字
+
+Writer 会问：
+
+> "这个数字你能在面试中解释清楚吗？"
+
+如果不能，要么换一个你能解释的数字，要么用规模/复杂度来描述 Impact。
+
+**没有数字也可以有 Impact**——描述项目的规模、复杂度、用户量都可以。
 
 ### 关于长度
 
-对于应届生来说，Summary 一般就是两行。
-
-AI 可能会写得稍微长一点——这没关系。写长了你可以删，删比从零开始写容易多了。
-
-你可以：
-- 把一些形容词删掉
-- 把不那么重要的信息删掉
-- 把一些表达压缩得更紧凑
-
-AI 的作用是帮你理清思路，给你一个"可以马上用、稍微改改就能上"的初稿。最终的长度和措辞，你自己决定。
+Writer 会提醒你把 Bullets 粘贴到简历文档中检查长度。每条应该在 1-2 行内。
 
 ### 输出位置
 
-Summary 会被保存到：
-
 ```
-resume/summary/{方向}.md
+resume/bullets/{项目名称}.md
 ```
-
-比如你写了一个后端方向的 Summary，它会保存为 `resume/summary/backend.md`。
-
-这样你就可以积累多个版本，之后投不同岗位的时候直接调用。
 
 ---
 
-## 第二步：用 summary-reviewer 评估和优化
+## 第二步：用 bullet-reviewer 针对特定 JD 微调
 
 ### 这个工具是什么
 
-`/summary-reviewer` 是一个模拟严苛面试官的 AI 角色。
+`/bullet-reviewer` 模拟 Hiring Manager。
 
-它的设定是：一个有 10 年经验的 Hiring Manager，每个月看几百份简历，见多识广，眼光很毒。它会站在面试官的角度评估你的 Summary：
+它不是来"评判"你的 Bullets——你的 Bullets 通过 Writer 已经很好了。
 
-**如果我是这个岗位的 Hiring Manager，看到这个 Summary，我会不会有兴趣继续看这份简历？还是直接 Pass 掉？**
-
-它会给你打分、指出问题、给出修改建议。
-
-### 需要准备什么
-
-你需要给 AI 三个信息：
-
-1. **Job Description**——你的目标岗位描述。可以放在 `application/job-description.md` 文件里，或者直接在对话中告诉 AI
-2. **你的简历**——让 AI 了解你的整体背景
-3. **你的 Summary**——这是它要评估的对象。如果你的简历里已经包含了 Summary，就不需要重复给
+它的工作是：**针对这个特定的 JD，怎么微调能让 Hiring Manager 更想面试你？**
 
 ### 怎么用
 
-打开 Terminal，启动 Claude Code，然后输入：
+同样推荐**明确提供文件路径**：
 
 ```
-/summary-reviewer
+/bullet-reviewer
+
+请帮我针对这个 JD 微调 Bullets：
+- Summary: resume/summary/backend.md
+- Resume: profile/resume.md
+- Bullets: resume/bullets/my-project.md
+- Job Description: application/job-description.md
 ```
 
-AI 会先检查有没有现成的文件：
-- 检查 `application/job-description.md` 里有没有 JD
-- 检查 `resume/summary/` 目录下有没有你之前写的 Summary
+### 它会做什么
 
-如果都有，它会问你要评估哪个 Summary。如果缺少某些信息，它会让你提供。
+1. **分析 JD**：提取 Must-Have、Nice-to-Have、以及"字里行间"的要求
+2. **6 秒快速扫描**：给出第一印象
+3. **逐条微调建议**：用 Before/After 对比给出具体修改建议
+4. **技能迁移分析**：你的 A 经验如何对应他们要的 B
+5. **Gap 分析**：JD 要求了但 Bullets 没体现的内容
 
-### 评估维度
+### 反馈风格
 
-它会从以下几个维度给你评分：
-
-- **Position Fit**：Summary 和 JD 是否匹配？
-- **Credibility**：说的话可信吗？有没有夸大？
-- **Differentiation**：和其他候选人比，有没有独特之处？
-- **Scannability**：3 秒钟能不能抓住关键信息？
-- **Language Quality**：语言是否专业、流畅？
-
-最后会给出总分、总体评价、以及"如果让我来改，我会怎么写"的示例。
-
-### 它的反馈风格
-
-这个 AI 角色设定得比较严苛。它会直接告诉你哪里写得不好：
-
-- "这个词太大了，你一个应届生用 'Architected'，我会怀疑你其他描述的真实性。"
-- "这句话太空洞了，'Passionate about technology' 跟没说一样。"
-- "JD 要的是 Data Engineer，你 80% 的内容在讲 Web 开发，方向不对。"
-
-不要觉得被打击了——这就是它的价值。它帮你在投简历之前发现问题，比被真正的面试官 Pass 掉要好得多。
+Reviewer 扮演 Hiring Manager，直接给你具体的 Before/After 建议，不是空泛的评价。
 
 ---
 
-## 第三步：两个窗口协作，迭代优化
+## 两个工具的协作流程
 
-现在你学会了两个命令。它们最好的使用方式是**一起用**。
+1. **用 Writer 写完所有项目的 Bullets**
+   - 一个项目一个项目地写
+   - 每个项目 2-4 条 Bullets
+   - 保存到 `resume/bullets/`
 
-### 推荐工作流
+2. **组装通用简历**
+   - Summary + Bullets + Education + Skills
+   - 可以直接用来投大多数岗位
 
-1. **打开两个 Terminal 窗口**，每个窗口启动一个 Claude Code 实例
-2. **左边窗口运行 `/summary-writer`**——用来写和修改 Summary
-3. **右边窗口运行 `/summary-reviewer`**——用来评估和挑战
+3. **遇到特别想去的公司，用 Reviewer 微调**
+   - 把 JD 放进 `application/job-description.md`
+   - 根据 Before/After 建议调整
+   - 得到针对这个岗位的定制版
 
-工作流程是这样的：
-
-1. 在左边窗口写出一个 Summary 初稿
-2. 把这个 Summary 扔给右边窗口评估
-3. 右边窗口会给出反馈和修改建议
-4. 把这些建议复制回左边窗口，让它改进
-5. 改完再扔给右边窗口再评估
-6. 重复，直到右边窗口给出满意的评分
-
-一般来说，经过 2-3 轮迭代，你就能得到一个相当不错的 Summary。
-
-### 为什么要两个窗口
-
-因为这两个 AI 角色的立场不同。
-
-Summary Writer 是你的教练，帮你挖掘亮点、组织语言、写出初稿。它偏向于"帮你写出来"。
-
-Summary Reviewer 是一个挑剔的面试官，专门找问题、挑毛病、提要求。它偏向于"不够好就打回去"。
-
-两个角色之间的张力，会推动你的 Summary 越来越好。
+**建议开两个 Terminal 窗口**：一个跑 Writer，一个跑 Reviewer。Writer 写完的 Bullets 可以直接让 Reviewer 评估。
 
 ---
 
 ## 最终产出
 
-经过这个流程，你会在 `resume/summary/` 目录下积累几个 Summary 文件：
-
 ```
-resume/summary/
-├── backend.md
-├── fullstack.md
-├── ml-engineer.md
-└── data-engineer.md
+project/
+├── profile/
+│   ├── resume.md                 # 背景信息
+│   └── case-studies/             # Case Study 文件
+├── resume/
+│   ├── summary/
+│   │   └── {direction}.md        # 人设定位
+│   └── bullets/
+│       └── {project-name}.md     # 项目 Bullets
+└── application/
+    └── job-description.md        # 当前目标 JD
 ```
 
-每个文件对应一个方向。之后投简历的时候，根据岗位选择合适的 Summary，和你的简历主体拼在一起就行了。
-
-这就是 Tailoring 的最简单形式：主体不用大改，只换 Summary。
+你的简历就是 Summary + Bullets 的排列组合。
 
 ---
 
 ## 课程作业
 
-这节课的作业分两个部分。
+这节课的作业：
 
-### 第一部分：提交一个 Summary 给导师点评
+1. **找一个你最得意的经历**（项目、实习、工作经历都可以）
 
-1. 用 `/summary-writer` 写一个 Summary 初稿
-2. 用 `/summary-reviewer` 评估这个 Summary
-3. 根据反馈修改，然后再评估
-4. **来回至少 3 轮**，直到你觉得差不多了
+2. **用 `/bullet-writer` 写出 Baseline Bullets**
+   - 2-3 条 Bullets
+   - 这是适用于整个 Job Family 的通用版
 
-完成后，在课程卡片的评论区提交以下内容：
+3. **找一个你想投的 Job Description**
 
-- 你的 Summary（最终版本）
-- 你的简历（或 profile 内容）
-- 你参考的 Job Description
-- `/summary-reviewer` 的最后一轮点评
+4. **用 `/bullet-reviewer` 写出 Fine-Tuned Bullet**
+   - 针对这个 JD 微调后的版本
+   - 至少 1 条体现 Before/After 变化的 Bullet
 
-导师会看你的提交，确认你已经掌握了这个工作流，并给你进一步的修改建议。
+5. **提交作业**：在任务卡片下留言，包含以下内容：
+   - 你的 Summary
+   - Baseline Bullets（2-3 条）
+   - Job Description（链接或内容）
+   - Fine-Tuned Bullet（至少 1 条）
 
-### 第二部分：准备 3 个不同侧重点的 Summary
-
-在导师确认你会用了之后，自己回去继续练习。
-
-目标是准备 **3 个不同方向** 的 Summary。人设可以一样，但定位和侧重点不同。比如：
-
-- 一个定位去创业公司，强调 ownership 和 ship fast
-- 一个定位做产品相关的工程师，强调 user-facing 和 impact
-- 一个定位 AI 原生应用方向，强调 LLM、prompt engineering、RAG
-- 一个定位 data-driven 岗位，强调数据处理、分析、pipeline
-
-不需要都是这四个方向，根据你自己的背景和求职目标来定。
-
-关键是：**同一个人，可以有不同的定位方式**。这 3 个 Summary 会成为你之后投简历时的候选项。
+导师会根据你的提交给出反馈。
 
 ---
 
 ## 关键洞察
 
-让我总结一下这节课的核心要点。
+**第一，Bullet 是简历的证据。** Summary 让人想继续看，Bullet 让人想面试你。
 
-**第一，AI 是工具，不是替代品。** 它帮你理清思路、加速写作、提供反馈——但最终的判断和决策还是你自己做。它给的初稿你要改，它给的建议你要筛选。
+**第二，围绕人设写 Bullet。** 同一个项目，不同人设写出不同的 Bullets。先确定人设，再写 Bullet。
 
-**第二，写长了比写短了好处理。** 让 AI 多写一点，你再删减。删比从零开始写容易。
+**第三，两个 Skill 分工明确。** Writer 写通用高质量版（80%），Reviewer 针对特定 JD 微调（20%）。
 
-**第三，迭代是正常的。** 没有人一次就能写出完美的 Summary。写-评-改-再评，这是正常的流程。
+**第四，Impact 数字必须可验证。** 面试官追问答不上来，这个数字会变成 Red Flag。
 
-**第四，准备多个版本。** 不同岗位需要不同的定位。花时间为每个方向准备一个 Summary，投递时就可以灵活组合。
+**第五，用词要匹配经验水平。** 应届生用 Built/Developed，有经验者才能用 Led/Architected。
 
-**第五，最终验证要自己做。** AI 评估完之后，还是把 Summary 贴到你的简历文档里，看看实际长度是不是两行。超了就删，短了就加。
+**第六，效率很重要。** 先写完所有通用版，只对重点公司做微调。
 
 ---
 
 ## 导师寄语
 
-很多人把写 Summary 想得太复杂了——觉得要一次写到完美，觉得 AI 会直接给出终极答案。
+很多人写 Bullet 的时候，只想着"把我做的事情列出来"。
 
-不是这样的。
+但 Hiring Manager 看 Bullet 的时候，他想的是"这个人能帮我解决问题吗"。
 
-Summary 本质上是一个定位问题：你要告诉读者你是谁、你能做什么、为什么值得他们继续看。这个定位不是凭空产生的，是通过不断思考、尝试、反馈、修改而逐渐清晰的。
+这是两个完全不同的视角。
 
-AI 加速了这个过程。以前你可能要自己想、自己改、找朋友帮忙看。现在你可以和 AI 对话，让它问你问题、帮你提炼、给你反馈。
+**好的 Bullet 不是在描述你做了什么，而是在证明你能做什么。**
 
-但最终，Summary 说的是你的故事。你要对它负责。
+AI 可以帮你把"我做了什么"转化成"我能做什么"。但你要给它足够的素材（详细的 Case Study），你要和它多轮迭代（别指望一次完美），你要最终自己判断（AI 只是工具）。
 
-不要期待 AI 给你一个完美的答案——期待它给你一个好的起点，然后你自己打磨到满意为止。
-
-祝你写出一个让人想继续看下去的 Summary。
+祝你写出让 Hiring Manager 想面试你的 Bullets。
 
 ---
 
 ## 快速参考
 
-**写 Summary：**
+**写 Bullets：**
 ```
-/summary-writer
+/bullet-writer
+
+请帮我写 Bullets：
+- Summary: resume/summary/{direction}.md
+- Resume: profile/resume.md
+- Case Study: {你的 case study 路径}
 ```
 
-**评估 Summary：**
+**针对 JD 微调：**
 ```
-/summary-reviewer
+/bullet-reviewer
+
+请帮我微调 Bullets：
+- Summary: resume/summary/{direction}.md
+- Resume: profile/resume.md
+- Bullets: resume/bullets/{project}.md
+- Job Description: application/job-description.md
 ```
 
-**关键文件：**
-- `profile/` - 放你的背景信息
-- `application/job-description.md` - 放目标岗位的 JD
-- `resume/summary/` - Summary 输出目录
+**核心公式：**
+```
+Action + Technical Detail + Measurable Impact
+```
 
-**推荐工作流：**
-1. 两个 Terminal 窗口，一个写一个评
-2. 写初稿 → 评估 → 拿反馈回去改 → 再评
-3. 迭代 2-3 轮，直到满意
+**应届生动词：** Built, Developed, Implemented, Designed, Created, Optimized
+
+**有经验者动词：** Led, Owned, Drove, Architected, Mentored, Scaled
