@@ -21,3 +21,7 @@ Transition from new grad to experienced hire resumes (1-5 years). Work Experienc
 ## 05-Summary
 
 Hands-on practice: use AI to write resume Summaries. Master `/summary-writer` for interactive drafting and `/summary-reviewer` for harsh interviewer feedback. Learn the two-window workflow—one writes, one challenges—iterating 2-3 rounds until polished. Prepare 3 Summaries with different positioning angles (startup, product-focused, AI-native, data-driven). Same person, multiple directions. Theory meets practice.
+
+## 06-Experience-Bullets
+
+Transform project experiences into impactful bullet points—the core of any resume. Master `/bullet-writer` for creating universal Job Family bullets (no JD needed) and `/bullet-reviewer` for fine-tuning to specific positions. Learn the 80/20 strategy: Writer handles quality, Reviewer handles targeting. Key formula: Action + Technical Detail + Measurable Impact. Verbs match experience level. Summary → Bullets workflow complete.

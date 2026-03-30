@@ -1,50 +1,47 @@
-# Writing Your Resume Summary with AI
+# Writing Experience Bullets with AI
 
 ## Objective
 
-Learn to use AI tools to write targeted Resume Summaries. Master the `/summary-writer` and `/summary-reviewer` commands, develop an iterative write-review workflow, and produce multiple Summary versions for different job directions.
+Learn to use AI tools to transform project experiences into high-impact resume bullet points. Master `/bullet-writer` for creating universal Job Family bullets and `/bullet-reviewer` for fine-tuning to specific JDs.
 
-Read the tutorial: [Build Your Resume with AI - Lesson 05](https://github.com/easyscale-academy/learn_build_resume-project/tree/05-Summary)
+Read the tutorial: [Build Your Resume with AI - Lesson 06](https://github.com/easyscale-academy/learn_build_resume-project/tree/06-Experience-Bullets/)
 
 ## Actionable Items
 
-1. Prepare your `profile/` directory with detailed background information (one bullet per project, expanded work experience)
-2. Use `/summary-writer` to draft your first Summary
-3. Use `/summary-reviewer` to evaluate it against a target Job Description
-4. Iterate at least 3 rounds between writing and reviewing
-5. Submit your final Summary with supporting materials for instructor review
-6. After instructor confirmation, create 3 additional Summaries with different positioning
+1. Choose your most impressive experience (project, internship, or job)
+2. Write a detailed case study using the STAR format (Situation, Task, Action, Result)
+3. Use `/bullet-writer` to create 2-3 baseline bullets for your Job Family
+4. Find a real Job Description you'd actually apply to
+5. Use `/bullet-reviewer` to fine-tune at least 1 bullet with Before/After changes
+6. Submit your work for instructor review
 
-**Estimated time:** 45-60 minutes
+**Estimated time:** 30-45 minutes
 
 ## Checklist
 
-- [ ] **Profile prepared** - Background information in `profile/` directory with detailed, itemized content
-- [ ] **First draft complete** - Used `/summary-writer` to generate initial Summary
-- [ ] **JD selected** - Chose a target Job Description and saved to `application/job-description.md`
-- [ ] **Review completed** - Used `/summary-reviewer` to evaluate Summary against JD
-- [ ] **3+ iterations done** - Went through at least 3 write-review cycles
-- [ ] **Submission ready** - Prepared Summary + Resume + JD + Reviewer feedback for instructor
-- [ ] **Multiple versions** - Created 3 Summaries with different positioning (after instructor confirmation)
+- [ ] **Summary ready** - Have a Summary in `resume/summary/` (prerequisite from Lesson 05)
+- [ ] **Case study written** - Detailed project description using STAR format
+- [ ] **Baseline bullets created** - Used `/bullet-writer` to generate 2-3 universal bullets
+- [ ] **JD selected** - Found a real Job Description for a role you're interested in
+- [ ] **Fine-tuned bullet done** - Used `/bullet-reviewer` to create at least 1 Before/After revision
+- [ ] **Submission ready** - Prepared all materials for instructor review
 
 ## Submission & Verification
 
-When you've completed at least 3 iterations, submit the following in the course card comments:
+Submit the following in the course card comments:
 
-1. Your final Summary
-2. Your resume or profile content
-3. The Job Description you targeted
-4. The `/summary-reviewer` evaluation from your final round
+1. **Your Summary** - The positioning you're targeting
+2. **Baseline Bullets (2-3)** - Universal bullets created with `/bullet-writer`
+3. **Job Description** - Link or full content of your target JD
+4. **Fine-Tuned Bullet (at least 1)** - Show the Before/After change from `/bullet-reviewer`
 
-After instructor review and confirmation, continue to create 3 Summaries with different positioning angles. Save them in `resume/summary/` with descriptive filenames.
+Your instructor will review and provide feedback on both your baseline bullets and fine-tuning approach.
 
 ## Grading Rubric
 
-> **For instructors and /teach-check assistant** — Students may skip this section.
-
-- **Profile quality:** Student has detailed, itemized background information (not just a rough resume dump)
-- **Tool usage:** Student demonstrates correct use of both `/summary-writer` and `/summary-reviewer` commands
-- **Iteration evidence:** Submission shows at least 3 rounds of revision based on reviewer feedback
-- **Summary quality:** Final Summary is specific, credible, and aligned with target JD (not generic buzzwords)
-- **Positioning variety:** Student's 3 Summaries show genuinely different angles (not just minor wording changes)
-- **Length appropriateness:** Summaries are concise (2-3 lines) and would fit on an actual resume
+- **Case study quality:** Student provides sufficient detail for AI to extract meaningful highlights (not just resume lines)
+- **Bullet formula:** Bullets follow Action + Technical Detail + Measurable Impact structure
+- **Verb appropriateness:** Verb choices match experience level (new grads don't use "Architected")
+- **Impact defensibility:** Numbers and claims are specific enough to explain in an interview
+- **JD alignment:** Fine-tuned bullet shows clear Before/After changes based on JD requirements
+- **Positioning consistency:** Bullets support the Summary's positioning (same Job Family focus)
