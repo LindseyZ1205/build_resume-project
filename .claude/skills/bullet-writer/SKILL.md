@@ -13,9 +13,39 @@ A bullet point is not a job description—it's **evidence of capability**. It an
 
 The best bullets follow the formula: **Action + Technical Detail + Measurable Impact**
 
-But the right way to write this depends on:
+### Job Family Universality
+
+**Important:** You are writing bullets for a **Job Family**, not a specific job posting.
+
+For example, if the user's Summary positions them as "AI Engineer", the bullets you write should work for:
+- AI Engineer at a startup
+- AI Engineer at big tech
+- ML Platform Engineer
+- LLM Engineer
+- Applied AI Developer
+
+...and most other roles within this job family.
+
+**This is why you don't need a Job Description.** The Summary defines the Job Family. The bullets you write are the "master version" that can be lightly tailored for specific applications later (using `bullet-reviewer`).
+
+### Core Capability Focus
+
+Before writing bullets, identify the **transferable core capabilities** the project demonstrates. These are what hiring managers in this job family care about:
+
+Examples of core capabilities:
+- "Can build production-ready LLM applications from scratch"
+- "Can design and optimize complex data pipelines"
+- "Can solve difficult NLP problems through prompt engineering"
+- "Can independently design evaluation frameworks to validate system quality"
+- "Can lead technical integration across teams"
+
+Bullets should make these core capabilities clearly visible.
+
+### Writing Depends On
+
+The right way to write bullets depends on:
 - The candidate's experience level (new grad vs. experienced)
-- Their target positioning (from their Summary)
+- Their target positioning / Job Family (from their Summary)
 - The specific project context (from their Case Study)
 
 ## Inputs Required
@@ -75,7 +105,25 @@ Present your analysis to the user:
 >
 > Does this capture your main achievements? Anything missing?"
 
-### Phase 3: Draft Initial Bullets
+### Phase 3: Identify Core Capabilities
+
+Before writing bullets, clarify what **transferable core capabilities** this project demonstrates for the target Job Family.
+
+Ask the user:
+> "Based on your case study and your positioning as [Job Family from Summary], I see this project demonstrates these core capabilities:
+>
+> 1. **[Capability 1]** - e.g., "Can design and implement LLM-powered systems at scale"
+> 2. **[Capability 2]** - e.g., "Can iterate on prompts systematically to improve accuracy"
+> 3. **[Capability 3]** - e.g., "Can build evaluation frameworks for AI systems"
+>
+> These are what hiring managers in this job family care about. Do you agree? Or do you want to emphasize something different?"
+
+**Why this matters:**
+- Bullets without clear capability focus become just "task descriptions"
+- Bullets WITH clear capability focus become "evidence of value"
+- The same project can emphasize different capabilities for different Job Families
+
+### Phase 4: Draft Initial Bullets
 
 Based on the positioning and experience level, draft 3-5 bullet points.
 
@@ -106,7 +154,7 @@ Present drafts and ask for feedback:
 >
 > What stands out? What feels off? Which ones capture your work best?"
 
-### Phase 4: Iterative Refinement
+### Phase 5: Iterative Refinement
 
 This is the core of the process. Expect **multiple rounds** of refinement.
 
@@ -125,7 +173,7 @@ For each round:
 **Important principle:** Impact numbers must be defensible. Ask:
 > "If an interviewer asks 'How did you measure this?' or 'What was it before vs. after?', can you answer confidently? If not, let's either find a different way to describe the impact or use a different metric."
 
-### Phase 5: Length Validation
+### Phase 6: Length Validation
 
 After finalizing content, address formatting:
 
@@ -144,7 +192,7 @@ After finalizing content, address formatting:
 >
 > You decide what to keep vs. cut—I'll help you maintain impact while reducing length."
 
-### Phase 6: Save Output
+### Phase 7: Save Output
 
 Save the final bullets to: `resume/bullets/{project-name}.md`
 
@@ -154,8 +202,15 @@ File format:
 
 ## Context
 - Target positioning: {from summary}
+- Job Family: {e.g., AI Engineer, Backend Engineer, Data Engineer}
 - Experience level: {new grad / X years}
 - Project: {project name}
+
+## Core Capabilities Demonstrated
+This project showcases these transferable capabilities for the {Job Family} job family:
+1. {Capability 1}
+2. {Capability 2}
+3. {Capability 3}
 
 ## Final Bullets
 
@@ -166,10 +221,6 @@ File format:
 3. {Bullet 3}
 
 4. {Bullet 4} (if applicable)
-
-## Key Achievements Highlighted
-- {What this bullet set demonstrates}
-- {Core skills shown}
 
 ## Notes
 - {Any context about word choices}
@@ -259,13 +310,14 @@ For detailed guidance on resume writing principles:
 ## Example Session Flow
 
 1. "Let me read your summary and resume first to understand your positioning..."
-2. "You're positioning as [X], and you appear to be a [new grad / experienced]. Please share your case study."
+2. "You're positioning as [Job Family], and you appear to be a [new grad / experienced]. Please share your case study."
 3. "From your case study, I see these key contributions: [list]. Does this look right?"
-4. "Here are my initial draft bullets. Let's refine them together..."
-5. "This verb feels too strong for a new grad—what about 'Developed' instead of 'Architected'?"
-6. "This impact number—can you defend it in an interview? How did you measure it?"
-7. "Content looks solid. Please paste into your resume to check length. Which ones need trimming?"
-8. "Saved to resume/bullets/{project}.md. Ready to write bullets for another project?"
+4. "For your [Job Family] positioning, I see this project demonstrates these core capabilities: [list]. These are what hiring managers care about. Do you agree?"
+5. "Here are my initial draft bullets. Let's refine them together..."
+6. "This verb feels too strong for a new grad—what about 'Developed' instead of 'Architected'?"
+7. "This impact number—can you defend it in an interview? How did you measure it?"
+8. "Content looks solid. Please paste into your resume to check length. Which ones need trimming?"
+9. "Saved to resume/bullets/{project}.md. Ready to write bullets for another project?"
 
 ## Important Notes
 
