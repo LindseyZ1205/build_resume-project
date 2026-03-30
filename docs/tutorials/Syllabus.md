@@ -25,3 +25,7 @@ Hands-on practice: use AI to write resume Summaries. Master `/summary-writer` fo
 ## 06-Experience-Bullets
 
 Transform project experiences into impactful bullet points—the core of any resume. Master `/bullet-writer` for creating universal Job Family bullets (no JD needed) and `/bullet-reviewer` for fine-tuning to specific positions. Learn the 80/20 strategy: Writer handles quality, Reviewer handles targeting. Key formula: Action + Technical Detail + Measurable Impact. Verbs match experience level. Summary → Bullets workflow complete.
+
+## 07-Putting-It-Together
+
+Consolidate everything into a complete modular resume system. Review the full workflow: raw materials → AI tools → modular pieces → assembly. Understand your resume = Summary (positioning) + Bullets (evidence). Set up your project structure (profile/, resume/, application/). Learn to maintain and iterate—add case studies as you grow, write new Summaries when goals change. Not one resume, but a resume engine for your entire career.

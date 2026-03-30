@@ -1,47 +1,41 @@
-# Writing Experience Bullets with AI
+# Putting It All Together
 
 ## Objective
 
-Learn to use AI tools to transform project experiences into high-impact resume bullet points. Master `/bullet-writer` for creating universal Job Family bullets and `/bullet-reviewer` for fine-tuning to specific JDs.
+Review and consolidate everything you've learned in this course. Understand the complete modular resume system—from raw materials to tailored resumes—and how to maintain it going forward.
 
-Read the tutorial: [Build Your Resume with AI - Lesson 06](https://github.com/easyscale-academy/learn_build_resume-project/tree/06-Experience-Bullets/)
+Read the tutorial: [Build Your Resume with AI - Lesson 07](https://github.com/easyscale-academy/learn_build_resume-project/tree/07-Putting-It-Together/)
 
 ## Actionable Items
 
-1. Choose your most impressive experience (project, internship, or job)
-2. Write a detailed case study using the STAR format (Situation, Task, Action, Result)
-3. Use `/bullet-writer` to create 2-3 baseline bullets for your Job Family
-4. Find a real Job Description you'd actually apply to
-5. Use `/bullet-reviewer` to fine-tune at least 1 bullet with Before/After changes
-6. Submit your work for instructor review
+1. Read through the complete workflow summary
+2. Verify you have all the prerequisite materials from previous lessons
+3. Understand how Summary + Bullets combine into tailored resumes
+4. Review the key principles for long-term resume maintenance
 
-**Estimated time:** 30-45 minutes
+**Estimated time:** 15-20 minutes (reading only)
 
 ## Checklist
 
-- [ ] **Summary ready** - Have a Summary in `resume/summary/` (prerequisite from Lesson 05)
-- [ ] **Case study written** - Detailed project description using STAR format
-- [ ] **Baseline bullets created** - Used `/bullet-writer` to generate 2-3 universal bullets
-- [ ] **JD selected** - Found a real Job Description for a role you're interested in
-- [ ] **Fine-tuned bullet done** - Used `/bullet-reviewer` to create at least 1 Before/After revision
-- [ ] **Submission ready** - Prepared all materials for instructor review
+- [ ] **Profile directory exists** - `profile/resume.md` and `profile/case-studies/` set up
+- [ ] **Summaries created** - 2-3 Summaries in `resume/summary/` for different directions
+- [ ] **Bullets created** - Bullets for each key experience in `resume/bullets/`
+- [ ] **Tools familiar** - Comfortable using `/summary-writer`, `/summary-reviewer`, `/bullet-writer`, `/bullet-reviewer`
+- [ ] **Workflow understood** - Know how to assemble a tailored resume in minutes
 
-## Submission & Verification
+## Key Takeaways
 
-Submit the following in the course card comments:
+This lesson is a consolidation—no new tools or assignments. Make sure you understand:
 
-1. **Your Summary** - The positioning you're targeting
-2. **Baseline Bullets (2-3)** - Universal bullets created with `/bullet-writer`
-3. **Job Description** - Link or full content of your target JD
-4. **Fine-Tuned Bullet (at least 1)** - Show the Before/After change from `/bullet-reviewer`
-
-Your instructor will review and provide feedback on both your baseline bullets and fine-tuning approach.
+1. **The modular system**: Your resume = Summary (positioning) + Bullets (evidence)
+2. **The 80/20 rule**: Writers produce universal quality; Reviewers fine-tune for specific JDs
+3. **Input quality matters**: Detailed case studies → better bullets
+4. **Positioning first**: Always write Summary before Bullets
+5. **Living system**: Your resume evolves as you grow—add new case studies and bullets over time
 
 ## Grading Rubric
 
-- **Case study quality:** Student provides sufficient detail for AI to extract meaningful highlights (not just resume lines)
-- **Bullet formula:** Bullets follow Action + Technical Detail + Measurable Impact structure
-- **Verb appropriateness:** Verb choices match experience level (new grads don't use "Architected")
-- **Impact defensibility:** Numbers and claims are specific enough to explain in an interview
-- **JD alignment:** Fine-tuned bullet shows clear Before/After changes based on JD requirements
-- **Positioning consistency:** Bullets support the Summary's positioning (same Job Family focus)
+- **Completion check:** Student has completed Lessons 05 and 06 assignments
+- **System setup:** Student has the correct directory structure with populated files
+- **Conceptual understanding:** Student can explain how to assemble a resume for a new JD
+- **Tool fluency:** Student demonstrates familiarity with all four AI tools
