@@ -17,3 +17,7 @@ Building on hiring process and ATS knowledge, learn practical new grad resume wr
 ## 04-Experienced
 
 Transition from new grad to experienced hire resumes (1-5 years). Work Experience becomes the core; Education drops to the bottom. Learn to write Impact, not job duties—quantify achievements with real business data. Master techniques for finding impact numbers from internal and external sources. Tailor same experience differently for Backend vs Data vs ML roles. Series theory complete.
+
+## 05-Summary
+
+Hands-on practice: use AI to write resume Summaries. Master `/summary-writer` for interactive drafting and `/summary-reviewer` for harsh interviewer feedback. Learn the two-window workflow—one writes, one challenges—iterating 2-3 rounds until polished. Prepare 3 Summaries with different positioning angles (startup, product-focused, AI-native, data-driven). Same person, multiple directions. Theory meets practice.

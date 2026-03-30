@@ -1,603 +1,313 @@
-# 1-5 年经验的简历怎么写：从"我做了什么"到"我做成了什么"
+# 用 AI 写出你的 Resume Summary
 
-> 这是「用 AI 构建你的简历」系列课程的第四节。上一节我们讲了应届生简历，这一节讲有工作经验的职场人士——特别是 1-5 年经验的人——简历怎么写。
+> 这是「用 AI 构建你的简历」系列课程的第五节。我们终于要开始动手了——用 AI 帮你写出 3-4 个针对不同方向的 Summary，然后和你的简历主体内容进行排列组合。
 
 ## 课程导读
 
-欢迎来到第四节。
+恭喜你走到这一步！
 
-如果你已经有了一些工作经验，正在考虑跳槽或者换方向，这节课就是为你准备的。
+在前几节课里，我们讲了招聘流程、ATS 机制、应届生简历怎么写、有经验者简历怎么写。你已经理解了 Summary 是什么、为什么重要、好的 Summary 长什么样。
 
-有工作经验之后，简历的游戏规则发生了根本性变化。
+现在，是时候动手了。
 
-应届生的挑战是"没有经验，怎么证明我能做事"。你的挑战不一样。你有经验，你做过事，问题是：**怎么让人看出你做成了什么？**
+这节课只有一个目标：**用 AI 帮你写出可以直接用在简历上的 Summary**。
 
-很多有经验的人写简历，还是停留在列 Job Duties 的阶段。"负责 XX 系统的开发和维护"、"参与 XX 项目的设计和实现"——这些描述告诉读者你做了什么工作，但没有告诉他们你做得怎么样、产生了什么结果。
+不是理论，不是概念，而是实打实地产出几个 Summary 版本——针对你可能申请的不同岗位方向（比如 Backend、Full-Stack、Data 等），每个方向一个 Summary。写完之后，你就可以根据具体投递的岗位，选择最合适的那个版本，和你简历的主体内容搭配起来。
 
-这一节，我们要解决这个问题。
-
-同样，这是一篇中文教程，但我们教的是如何写**北美求职的英文简历**。所有简历上的描述、Bullet Points、Summary 示例，都会是英文的。
+这就是 Tailoring 的核心思路：简历主体内容不用大改，但 Summary 要针对不同方向做调整。
 
 ---
 
 ## 学习目标
 
-先回顾一下第一节讲过的内容。有经验的人找工作，走的是社招流程。
+学完这节课，你会掌握：
 
-Hiring Manager 有具体的招人需求——缺某个技能、补某个位置、解决某个问题。Recruiter 发布职位、主动 sourcing，简历大量涌入。热门岗位可能收到 1000+ 份申请。Recruiter 筛选到 20-30 份交给 Hiring Manager，Hiring Manager 挑人进面试流程。
-
-在这个流程里，Hiring Manager 想看到的是什么？
-
-**你能解决他的问题。**
-
-不是"你很厉害"，不是"你学过很多技术"，而是"你能帮我解决 X 问题"。
-
-你的简历要展示的是：你有相关经验，你能上手解决问题，你做过类似的事情并且做成了。
-
-学完这节课，你会知道有经验者简历的结构应该是什么样的，怎么写工作经历才能展示 Impact，怎么针对不同岗位做 Tailoring，以及最常见的错误是什么。
+1. **使用 `/summary-writer` 命令**——这是一个交互式的 AI 助手，帮你头脑风暴、梳理定位、写出初稿
+2. **使用 `/summary-reviewer` 命令**——这是一个严苛的面试官角色，评估你的 Summary 能不能让人有动力继续看你的简历
+3. **两个窗口协作的工作流**——一个写、一个审，来回迭代，直到产出一个真正好用的 Summary
 
 ---
 
-## 有经验者简历 vs 应届生简历：什么变了？
+## 前置准备：把你的背景信息放进 profile/
 
-在讲具体怎么写之前，先搞清楚有经验之后，简历的重点发生了什么变化。
+在开始之前，你需要让 AI 能够"读懂"你的背景。
 
-### Work Experience 成为核心
+**这一步非常重要。** 把你的基本信息放到项目的 `profile/` 目录下，而且要**尽可能展开写**。
 
-对于应届生，Projects 是简历的核心——因为没有工作经验，项目是唯一能证明能力的地方。
+不要只放一份粗糙的简历草稿。要把你的经历拆开，一条一条写清楚：
 
-但对于有经验的人，**Work Experience 成为核心**。你的工作经历本身就是证明。你不再需要用 Side Projects 来填充简历——你的全职工作就是最有说服力的内容。
+- 每个项目单独一条，写清楚你做了什么、用了什么技术、结果是什么
+- 每段工作经历展开，不只是职位名称，而是你具体负责的事情
+- 你引以为豪的成就，哪怕只是小的优化，也写下来
+- 你的技术栈，分类列出来
+- 任何你觉得"可能值得一提"的点
 
-这不是说 Projects 完全不重要了。如果你有特别出色的 Side Project、Open Source Contribution、或者和你申请方向高度相关的个人项目，依然可以列出来。但它不再是必需的了。
+为什么要这么详细？
 
-### Education 权重下降
+因为 AI 只能基于你给的信息来工作。你写得越详细，AI 就越能帮你挖掘亮点、找到定位。如果你只给一个干巴巴的简历，AI 也只能输出干巴巴的 Summary。
 
-对于应届生，Education 放在简历最上面，因为那是你最有说服力的资质。
+把 profile/ 当作你的"素材库"。你不需要在这里写得很漂亮，这不是给面试官看的，这是给 AI 看的背景信息。越详细越好，越具体越好。
 
-但对于有 3-4 年工作经验的人，**Education 应该挪到简历底部**。你的工作经历比你的学历更能说明问题。Hiring Manager 更关心你在 Google 做了什么，而不是你从哪个学校毕业。
-
-当然，如果你是 MIT、Stanford 这种顶级学校，Education 可以考虑保持在较高位置。但即使这样，Work Experience 的权重也远超 Education。
-
-### 可以用更高级的动词了
-
-在应届生那一节，我说过要避免使用 "Spearheaded"、"Architected" 这些"大词"，因为应届生独立做课程项目，用这些词会显得不真实。
-
-但如果你真的有 2-3 年工作经验，真的带过团队、真的做过架构设计，你完全可以用这些词。
-
-关键是：**用词要匹配你的实际经历**。
-
-如果你是一个 IC（Individual Contributor），主要是执行别人设计好的任务，就不要写 "Led a team of 5 engineers"。但如果你确实主导过项目、带过人、做过技术决策，就应该清晰地展示出来。
-
-### 更需要量化 Impact
-
-应届生的项目 Impact 有时候难以量化——毕竟很多是个人项目或学校项目，没有真实的业务数据。
-
-但你有工作经验，你应该有真实的业务数据。
-
-"将 API 响应时间从 500ms 降到 200ms。"
-"重构的系统减少了 40% 的 Bug 报告。"
-"负责的功能上线后 DAU 增长了 25%。"
-
-这些数字是你最有力的武器。后面我们会详细讲怎么找到这些数字、怎么在简历上呈现。
+如果 `profile/` 目录是空的，AI 会直接问你要信息——但提前准备好会让整个过程更顺畅，效果也更好。
 
 ---
 
-## 有经验者简历的结构
+## 第一步：用 summary-writer 写初稿
 
-让我们先搞清楚一份有经验者简历应该包含哪些模块，以及它们的顺序。
+### 这个工具是什么
 
-推荐的顺序是这样的：
+`/summary-writer` 是一个交互式的 AI 助手。它的工作流程是这样的：
 
-1. Contact Information（联系方式）
-2. Summary（个人简介）— 定位你是谁、你能做什么
-3. Skills（技能）— 放在前面，让读者快速确认匹配度
-4. Work Experience（工作经历）— 核心部分
-5. Projects（项目经历）— 可选，如果有特别相关的
-6. Education（教育背景）— 放在底部
+1. **读取你的 profile**——理解你的背景
+2. **分析你的方向**——根据你的经历，提出 2-4 个你可以定位的职业方向（比如 Backend Engineer、ML Engineer、Data Engineer）
+3. **引导你思考**——问你一些关键问题，帮你想清楚：你想怎么定位自己？你最想突出什么？你要投什么类型的公司？
+4. **写出初稿**——根据讨论的结果，写出一个 Summary 初稿
+5. **保存结果**——把 Summary 存到 `resume/summary/` 目录下，文件名对应你的方向（比如 `backend.md`、`fullstack.md`）
 
-和应届生简历最大的区别是：Work Experience 成为最重要的部分，Education 退到最后。
+### 怎么用
 
-下面我们一个一个来讲。
+打开 Terminal，启动 Claude Code，然后输入：
 
----
+```
+/summary-writer
+```
 
-## Summary：告诉读者你是谁
+就这么简单。接下来就是交互式的对话。
 
-对于有经验的人，Summary 几乎是必需的。
+AI 会先读你的 profile，然后开始问你问题。回答这些问题的过程，其实就是帮你理清思路的过程。
 
-为什么？因为你有了职业定位。你不再是一个"什么都学过一点"的应届生，你是一个有具体专业方向的职场人士。Summary 的作用是在简历最开头就告诉读者：这个人是 Backend Engineer、是 Data Engineer、是 ML Engineer，有 X 年经验，擅长 Y 和 Z。
+比如它可能会问：
+- "我看到你做过后端和数据相关的工作，你想往哪个方向发展？"
+- "你在 XX 项目里的具体贡献是什么？有没有可量化的成果？"
+- "你想投大厂还是创业公司？新人还是资深？"
 
-一个好的 Summary 应该包含三个要素：
+回答这些问题之后，它会给你写一个 Summary 初稿。
 
-1. 你的职业身份和年限
-2. 你的核心技能或专业方向
-3. 你最突出的成就（可选，但加分）
+### 关于长度
 
-### 不同岗位的 Summary 示例
+对于应届生来说，Summary 一般就是两行。
 
-**Senior Software Engineer（后端方向）：**
+AI 可能会写得稍微长一点——这没关系。写长了你可以删，删比从零开始写容易多了。
 
-> *Backend Engineer with 4 years of experience building scalable distributed systems. Proficient in Java, Go, and AWS. Led the migration of a monolithic application to microservices, reducing deployment time by 60% and improving system reliability to 99.9% uptime.*
+你可以：
+- 把一些形容词删掉
+- 把不那么重要的信息删掉
+- 把一些表达压缩得更紧凑
 
-这个 Summary 传递的信息：4 年经验、后端方向、分布式系统、有具体的成就数字。
+AI 的作用是帮你理清思路，给你一个"可以马上用、稍微改改就能上"的初稿。最终的长度和措辞，你自己决定。
 
-**Senior Software Engineer（全栈方向）：**
+### 输出位置
 
-> *Full-Stack Engineer with 3 years of experience shipping user-facing products. Proficient in React, Node.js, and PostgreSQL. Built and launched 5 features that collectively serve 500K+ monthly active users.*
+Summary 会被保存到：
 
-**Data Engineer：**
+```
+resume/summary/{方向}.md
+```
 
-> *Data Engineer with 4 years of experience building and optimizing data pipelines at scale. Expert in Python, Spark, and Airflow. Architected a real-time data pipeline processing 10M+ events daily with 99.9% reliability.*
+比如你写了一个后端方向的 Summary，它会保存为 `resume/summary/backend.md`。
 
-**Machine Learning Engineer：**
-
-> *Machine Learning Engineer with 3 years of experience deploying ML models in production. Proficient in Python, PyTorch, and MLOps tools. Built recommendation systems serving 1M+ daily predictions with <100ms latency.*
-
-**Data Scientist：**
-
-> *Data Scientist with 4 years of experience in predictive modeling and experimentation. Expert in Python, SQL, and statistical analysis. Led A/B testing initiatives that drove $2M+ in incremental annual revenue.*
-
-**Cloud Engineer / DevOps Engineer：**
-
-> *Cloud Engineer with 3 years of experience managing production infrastructure on AWS. Expert in Terraform, Kubernetes, and CI/CD pipelines. Reduced infrastructure costs by 30% while improving deployment frequency by 5x.*
-
-**AI Engineer：**
-
-> *AI Engineer with 3 years of experience building LLM-powered applications. Proficient in Python, LangChain, and vector databases. Developed a RAG system that reduced customer support ticket volume by 35%.*
-
-**Solutions Architect：**
-
-> *Solutions Architect with 5 years of experience designing enterprise cloud architectures. AWS Certified Solutions Architect Professional. Led cloud migration projects totaling $10M+ in infrastructure, achieving 40% cost reduction.*
-
-**Financial Engineer / Quant Developer：**
-
-> *Quantitative Developer with 4 years of experience in trading systems and risk analytics. Proficient in Python, C++, and SQL. Built low-latency trading infrastructure processing 50K+ orders per second.*
-
-你会注意到，每个 Summary 都有相同的结构，但强调的内容完全不同。这就是 Tailoring 的意义。
-
-### Summary 要放在最上面
-
-和应届生一样，如果你写 Summary，它应该放在简历最上面，比 Skills 和 Work Experience 都高。
-
-因为 Summary 的作用是"定位"。在 Recruiter 开始扫读你的简历之前，Summary 先告诉他们：这个人是什么方向、什么级别、有什么核心能力。这个定位会影响他们如何理解后面所有的内容。
+这样你就可以积累多个版本，之后投不同岗位的时候直接调用。
 
 ---
 
-## Skills：精准、有针对性
+## 第二步：用 summary-reviewer 评估和优化
 
-Skills 部分的原则和应届生一样：**精准、有针对性、只列你能自信谈论的内容**。
+### 这个工具是什么
 
-但有经验者的 Skills 部分有一个额外的考虑：你应该能用工作经历来证明这些技能。
+`/summary-reviewer` 是一个模拟严苛面试官的 AI 角色。
 
-如果你在 Skills 里列了 Kubernetes，读者会期待在你的 Work Experience 里看到你实际使用 Kubernetes 的经历。如果你只是在一个 Tutorial 里跟着做过一遍，从没在真实工作中用过，就不要列。
+它的设定是：一个有 10 年经验的 Hiring Manager，每个月看几百份简历，见多识广，眼光很毒。它会站在面试官的角度评估你的 Summary：
 
-### 针对不同方向的 Skills 示例
+**如果我是这个岗位的 Hiring Manager，看到这个 Summary，我会不会有兴趣继续看这份简历？还是直接 Pass 掉？**
 
-**Backend Engineer：**
+它会给你打分、指出问题、给出修改建议。
 
-> *Languages: Java, Go, Python*
-> *Frameworks: Spring Boot, gRPC, GraphQL*
-> *Infrastructure: AWS (EC2, RDS, SQS), Docker, Kubernetes*
-> *Databases: PostgreSQL, Redis, DynamoDB*
+### 需要准备什么
 
-**Full-Stack Engineer：**
+你需要给 AI 三个信息：
 
-> *Frontend: React, TypeScript, Next.js*
-> *Backend: Node.js, Python, Django*
-> *Databases: PostgreSQL, MongoDB, Redis*
-> *Cloud: AWS, Vercel, Docker*
+1. **Job Description**——你的目标岗位描述。可以放在 `application/job-description.md` 文件里，或者直接在对话中告诉 AI
+2. **你的简历**——让 AI 了解你的整体背景
+3. **你的 Summary**——这是它要评估的对象。如果你的简历里已经包含了 Summary，就不需要重复给
 
-**Data Engineer：**
+### 怎么用
 
-> *Languages: Python, SQL, Scala*
-> *Data Tools: Spark, Airflow, dbt, Kafka*
-> *Cloud: AWS (S3, Redshift, Glue, EMR), Snowflake*
-> *Databases: PostgreSQL, BigQuery, Delta Lake*
+打开 Terminal，启动 Claude Code，然后输入：
 
-**Machine Learning Engineer：**
+```
+/summary-reviewer
+```
 
-> *Languages: Python, C++*
-> *ML Frameworks: PyTorch, TensorFlow, scikit-learn*
-> *MLOps: MLflow, Kubeflow, Weights & Biases*
-> *Infrastructure: Docker, Kubernetes, AWS SageMaker*
+AI 会先检查有没有现成的文件：
+- 检查 `application/job-description.md` 里有没有 JD
+- 检查 `resume/summary/` 目录下有没有你之前写的 Summary
 
-**Cloud Engineer / DevOps：**
+如果都有，它会问你要评估哪个 Summary。如果缺少某些信息，它会让你提供。
 
-> *Cloud Platforms: AWS (certified), GCP*
-> *Infrastructure as Code: Terraform, CloudFormation, Pulumi*
-> *Orchestration: Kubernetes, ECS, Docker*
-> *CI/CD: GitHub Actions, Jenkins, ArgoCD*
+### 评估维度
 
-Skills 部分应该放在 Summary 之后、Work Experience 之前。它的作用是让读者快速确认：这个人的技术栈是否和我们的需求匹配？如果匹配，他们会继续看 Work Experience 的细节。
+它会从以下几个维度给你评分：
+
+- **Position Fit**：Summary 和 JD 是否匹配？
+- **Credibility**：说的话可信吗？有没有夸大？
+- **Differentiation**：和其他候选人比，有没有独特之处？
+- **Scannability**：3 秒钟能不能抓住关键信息？
+- **Language Quality**：语言是否专业、流畅？
+
+最后会给出总分、总体评价、以及"如果让我来改，我会怎么写"的示例。
+
+### 它的反馈风格
+
+这个 AI 角色设定得比较严苛。它会直接告诉你哪里写得不好：
+
+- "这个词太大了，你一个应届生用 'Architected'，我会怀疑你其他描述的真实性。"
+- "这句话太空洞了，'Passionate about technology' 跟没说一样。"
+- "JD 要的是 Data Engineer，你 80% 的内容在讲 Web 开发，方向不对。"
+
+不要觉得被打击了——这就是它的价值。它帮你在投简历之前发现问题，比被真正的面试官 Pass 掉要好得多。
 
 ---
 
-## Work Experience：简历的核心
+## 第三步：两个窗口协作，迭代优化
 
-这是有经验者简历最重要的部分。
+现在你学会了两个命令。它们最好的使用方式是**一起用**。
 
-你的工作经历是你最有力的证明。问题是：怎么写才能让人看出你的价值？
+### 推荐工作流
 
-### 核心公式：Action + Technical Detail + Measurable Impact
+1. **打开两个 Terminal 窗口**，每个窗口启动一个 Claude Code 实例
+2. **左边窗口运行 `/summary-writer`**——用来写和修改 Summary
+3. **右边窗口运行 `/summary-reviewer`**——用来评估和挑战
 
-和应届生项目描述一样，工作经历的 Bullet Points 也应该遵循这个公式：
+工作流程是这样的：
 
-**Action（做了什么）+ Technical Detail（技术细节）+ Measurable Impact（可量化的影响）**
+1. 在左边窗口写出一个 Summary 初稿
+2. 把这个 Summary 扔给右边窗口评估
+3. 右边窗口会给出反馈和修改建议
+4. 把这些建议复制回左边窗口，让它改进
+5. 改完再扔给右边窗口再评估
+6. 重复，直到右边窗口给出满意的评分
 
-但有经验者可以做得更深入。
+一般来说，经过 2-3 轮迭代，你就能得到一个相当不错的 Summary。
 
-**Action：建立 Ownership**
+### 为什么要两个窗口
 
-作为有经验的人，你应该能展示更高级别的 Ownership。
+因为这两个 AI 角色的立场不同。
 
-不好的写法：
+Summary Writer 是你的教练，帮你挖掘亮点、组织语言、写出初稿。它偏向于"帮你写出来"。
 
-> *Worked on the payment system.*
+Summary Reviewer 是一个挑剔的面试官，专门找问题、挑毛病、提要求。它偏向于"不够好就打回去"。
 
-好的写法：
-
-> *Led the redesign of the payment processing system, coordinating with 3 cross-functional teams.*
-
-"Led"、"Owned"、"Drove"、"Architected"——这些词传递的是你不只是执行者，你是决策者、推动者。
-
-但同样的原则：**要真实**。如果你只是团队中的一员，没有主导项目，就用 "Contributed to"、"Collaborated on" 这样的词。夸大你的角色只会在面试中露馅。
-
-**Technical Detail：展示深度**
-
-技术细节要展示你的专业深度，而不是堆砌技术名词。
-
-不好的写法：
-
-> *Used Java, Spring Boot, AWS, Kubernetes, Docker, Redis.*
-
-好的写法：
-
-> *Built a microservices architecture using Spring Boot and gRPC, deployed on Kubernetes with automated scaling based on traffic patterns.*
-
-第二种写法让人看出你理解这些技术是如何配合工作的，而不只是在简历上堆名词。
-
-**Measurable Impact：用数字说话**
-
-这是有经验者最大的优势：你有真实的业务数据。
-
-不好的写法：
-
-> *Improved system performance significantly.*
-
-好的写法：
-
-> *Reduced API latency from 500ms to 150ms (70% improvement), resulting in 15% increase in user engagement.*
-
-具体数字比模糊的"显著改进"有力得多。
-
-### 怎么找到你的 Impact 数字
-
-很多人说"我不知道我的工作有什么 Impact"。其实 Impact 是存在的，只是你没有主动去收集和记录。
-
-这里有一些找 Impact 数字的方法。
-
-**内部来源：**
-
-你的日常工作中其实有很多数据来源。和你的 Manager 聊聊，问问你负责的项目对业务有什么影响。和 Product Manager 聊聊，他们通常有功能上线后的数据。看看团队的 Analytics Dashboard——DAU、转化率、错误率这些指标。回顾 All-Hands Meeting 或 Quarterly Review 的内容，经常会提到各个项目的 Impact。查看你参与的 A/B 测试结果。
-
-**外部来源：**
-
-有些数据可以从公开渠道获取。公司的 Press Release 或 Blog 文章。面向公众的产品数据（App Store 下载量、用户评价等）。上市公司的 Quarterly Earnings Call 和 10-K Filing。同事的 LinkedIn Profile——看看他们怎么描述类似项目的 Impact。
-
-**关于数据保密**
-
-这里有一个重要提醒：始终假设内部数据是机密的。
-
-在简历上使用具体数字之前，最好征求 Manager 的许可。如果不方便，可以用百分比或倍数来模糊化，而不是原始数字。
-
-比如：
-
-- 不能说 "Increased DAU from 1M to 1.5M"
-- 可以说 "Increased DAU by 50%"
-
-- 不能说 "Reduced infrastructure costs from $100K/month to $70K/month"
-- 可以说 "Reduced infrastructure costs by 30%"
-
-**如果真的没有数字怎么办**
-
-有时候确实很难量化 Impact——比如你做的是基础设施工作，或者你参与的项目还没有上线。
-
-在这种情况下，你可以描述项目的规模和复杂度，或者描述你解决的问题的重要性。
-
-> *Architected a new authentication system supporting 10M+ user accounts and 50+ microservices.*
-
-> *Built the core data pipeline powering the company's primary analytics platform, processing 5TB of data daily.*
-
-这些描述虽然没有"提升了 X%"这样的结果数字，但展示了项目的规模和你的贡献。
+两个角色之间的张力，会推动你的 Summary 越来越好。
 
 ---
 
-## 工作经历的完整示例
+## 最终产出
 
-让我给你一些不同岗位的完整工作经历示例，帮你理解怎么写有 Impact 的 Bullet Points。
+经过这个流程，你会在 `resume/summary/` 目录下积累几个 Summary 文件：
 
-### Backend Engineer 示例
+```
+resume/summary/
+├── backend.md
+├── fullstack.md
+├── ml-engineer.md
+└── data-engineer.md
+```
 
-**Company Name | Senior Backend Engineer | Jan 2022 – Present | San Francisco, CA**
+每个文件对应一个方向。之后投简历的时候，根据岗位选择合适的 Summary，和你的简历主体拼在一起就行了。
 
-> *Led the migration of a monolithic Java application to microservices architecture, reducing deployment time from 4 hours to 15 minutes and enabling independent scaling of critical services.*
->
-> *Designed and implemented a real-time event processing system using Kafka and Go, handling 100K+ events per second with 99.99% reliability.*
->
-> *Optimized database queries and implemented caching strategies, reducing average API latency from 500ms to 120ms and improving P99 latency by 60%.*
->
-> *Mentored 2 junior engineers, conducting code reviews and leading weekly technical discussions on system design best practices.*
-
-### Full-Stack Engineer 示例
-
-**Company Name | Software Engineer | Mar 2021 – Dec 2023 | Remote**
-
-> *Built and shipped the user dashboard feature from scratch, serving 200K+ monthly active users and increasing user engagement by 25%.*
->
-> *Developed a real-time collaboration feature using WebSockets and React, enabling multiple users to edit documents simultaneously with <100ms sync latency.*
->
-> *Led the frontend migration from JavaScript to TypeScript, improving code quality and reducing production bugs by 40%.*
->
-> *Implemented comprehensive E2E testing using Cypress, achieving 85% test coverage and reducing QA cycle time by 50%.*
-
-### Data Engineer 示例
-
-**Company Name | Data Engineer | Jun 2020 – Present | New York, NY**
-
-> *Architected and built a real-time data pipeline processing 10M+ events daily from 15+ data sources, using Spark, Airflow, and Kafka.*
->
-> *Designed a data quality monitoring system that automatically detects anomalies and data drift, reducing data incidents by 70%.*
->
-> *Optimized Spark jobs through partitioning strategies and query optimization, reducing daily ETL runtime from 6 hours to 45 minutes.*
->
-> *Led the migration from on-premise Hadoop cluster to AWS EMR and S3, resulting in 40% cost reduction and improved scalability.*
-
-### Machine Learning Engineer 示例
-
-**Company Name | Machine Learning Engineer | Aug 2021 – Present | Seattle, WA**
-
-> *Built and deployed a recommendation system serving 5M+ daily predictions with <50ms latency, increasing click-through rate by 18%.*
->
-> *Developed an automated model retraining pipeline using Kubeflow, reducing model deployment time from 2 weeks to 2 days.*
->
-> *Implemented A/B testing framework for ML models, enabling rapid experimentation and data-driven model selection.*
->
-> *Optimized model inference by implementing batching and quantization, reducing serving costs by 45% while maintaining accuracy.*
-
-### Data Scientist 示例
-
-**Company Name | Data Scientist | Jan 2020 – Present | Boston, MA**
-
-> *Built predictive models for customer churn, achieving 85% AUC-ROC and enabling targeted retention campaigns that reduced churn by 12%.*
->
-> *Designed and analyzed 50+ A/B experiments, providing actionable insights that drove $3M+ in incremental annual revenue.*
->
-> *Developed automated reporting dashboards using Python and Tableau, reducing weekly reporting time from 8 hours to 30 minutes.*
->
-> *Led cross-functional collaboration with Product and Engineering teams to implement ML-driven features, impacting 500K+ users.*
-
-### Cloud Engineer / DevOps 示例
-
-**Company Name | Cloud Engineer | Apr 2021 – Present | Austin, TX**
-
-> *Led the migration of 50+ services from EC2 to Kubernetes, improving deployment frequency from weekly to multiple times per day.*
->
-> *Implemented infrastructure as code using Terraform, managing 200+ AWS resources across 3 environments with version-controlled configurations.*
->
-> *Built CI/CD pipelines using GitHub Actions and ArgoCD, reducing deployment time from 2 hours to 15 minutes with automated rollback capabilities.*
->
-> *Designed and implemented monitoring and alerting system using Prometheus and Grafana, reducing mean time to detection (MTTD) by 60%.*
-
-### AI Engineer 示例
-
-**Company Name | AI Engineer | Sep 2022 – Present | San Francisco, CA**
-
-> *Built a RAG-based customer support chatbot using LangChain and GPT-4, handling 10K+ daily queries and reducing support ticket volume by 35%.*
->
-> *Designed and implemented a vector search system using Pinecone, enabling semantic search across 1M+ documents with sub-second latency.*
->
-> *Developed prompt engineering best practices and evaluation frameworks, improving model response quality by 40% based on human evaluation.*
->
-> *Led the integration of LLM capabilities into existing products, collaborating with 4 product teams to ship 3 AI-powered features.*
+这就是 Tailoring 的最简单形式：主体不用大改，只换 Summary。
 
 ---
 
-## 职业成长轨迹：怎么展示晋升和成长
+## 课程作业
 
-如果你在同一家公司有过晋升，或者你的职责范围明显扩大，这是一个很好的展示机会。
+这节课的作业分两个部分。
 
-### 同一公司的晋升
+### 第一部分：提交一个 Summary 给导师点评
 
-如果你在同一家公司从 Junior 晋升到 Senior，可以这样写：
+1. 用 `/summary-writer` 写一个 Summary 初稿
+2. 用 `/summary-reviewer` 评估这个 Summary
+3. 根据反馈修改，然后再评估
+4. **来回至少 3 轮**，直到你觉得差不多了
 
-**Company Name | San Francisco, CA**
+完成后，在课程卡片的评论区提交以下内容：
 
-**Senior Software Engineer | Jan 2023 – Present**
-> *Promoted to Senior Engineer after demonstrating technical leadership and impact.*
->
-> *Led the redesign of the core API layer, improving throughput by 3x and reducing error rate by 80%.*
->
-> *Mentored 3 junior engineers, helping 2 of them get promoted within 18 months.*
+- 你的 Summary（最终版本）
+- 你的简历（或 profile 内容）
+- 你参考的 Job Description
+- `/summary-reviewer` 的最后一轮点评
 
-**Software Engineer | Jun 2021 – Dec 2022**
-> *Built and shipped the user notification system, serving 1M+ daily notifications with 99.9% delivery rate.*
->
-> *Developed automated testing infrastructure, increasing code coverage from 45% to 85%.*
+导师会看你的提交，确认你已经掌握了这个工作流，并给你进一步的修改建议。
 
-这种写法展示了你的职业成长轨迹——你不只是在同一个级别做同样的事，你在成长、在承担更多责任。
+### 第二部分：准备 3 个不同侧重点的 Summary
 
-### 展示 Scope 的扩大
+在导师确认你会用了之后，自己回去继续练习。
 
-即使没有正式晋升，如果你的职责范围扩大了，也可以展示：
+目标是准备 **3 个不同方向** 的 Summary。人设可以一样，但定位和侧重点不同。比如：
 
-> *Started as the sole engineer on a 3-person team; grew the team to 8 engineers while maintaining technical leadership of the core platform.*
+- 一个定位去创业公司，强调 ownership 和 ship fast
+- 一个定位做产品相关的工程师，强调 user-facing 和 impact
+- 一个定位 AI 原生应用方向，强调 LLM、prompt engineering、RAG
+- 一个定位 data-driven 岗位，强调数据处理、分析、pipeline
 
-> *Expanded scope from individual contributor to technical lead, owning architecture decisions for a system serving 10M+ users.*
+不需要都是这四个方向，根据你自己的背景和求职目标来定。
 
----
-
-## Tailoring：针对不同岗位调整简历
-
-和应届生一样，有经验的人也需要针对不同岗位准备不同版本的简历。
-
-但有经验者的 Tailoring 可以做得更精细，因为你有更多的素材可以选择和重新组织。
-
-### 同一份经历，不同的侧重点
-
-假设你在一家公司同时做过后端开发、数据处理、和一些 ML 相关的工作。针对不同岗位，你可以强调不同的 Bullet Points。
-
-**申请 Backend Engineer 岗位时强调：**
-
-> *Led the migration of a monolithic application to microservices, reducing deployment time by 60%.*
->
-> *Designed and implemented high-throughput API endpoints handling 10K+ requests per second.*
->
-> *Optimized database queries, reducing average response time by 70%.*
-
-**申请 Data Engineer 岗位时强调：**
-
-> *Built real-time data pipelines using Kafka and Spark, processing 5M+ events daily.*
->
-> *Designed data models and ETL workflows for analytics platform used by 50+ internal users.*
->
-> *Implemented data quality monitoring, reducing data incidents by 60%.*
-
-**申请 ML Engineer 岗位时强调：**
-
-> *Built and deployed ML models for user behavior prediction, serving 1M+ daily inferences.*
->
-> *Developed feature engineering pipelines processing large-scale user data.*
->
-> *Implemented A/B testing framework for model evaluation and iteration.*
-
-同一段工作经历，三个完全不同的侧重点。
-
-### Summary 和 Skills 也要调整
-
-当然，Summary 和 Skills 也要相应调整。申请 Backend 岗位就用 Backend 相关的 Summary，突出后端技术栈。申请 Data Engineer 岗位就换成 Data 相关的 Summary，突出数据工具。
-
-这就是为什么我说你可能需要不止一份简历。每个方向一个版本，每个版本针对那个方向优化。
+关键是：**同一个人，可以有不同的定位方式**。这 3 个 Summary 会成为你之后投简历时的候选项。
 
 ---
 
-## 常见错误
-
-让我讲一些有经验者简历最常见的错误。
-
-### 错误一：写 Job Duties 而不是 Impact
-
-> *Responsible for maintaining the payment system.*
->
-> *Participated in code reviews and team meetings.*
->
-> *Worked on various bug fixes and feature requests.*
-
-这些描述告诉读者你做了什么工作，但没有告诉他们你做得怎么样。每个在这个岗位工作的人都会做这些事。关键是：你做了之后，结果是什么？
-
-### 错误二：没有量化 Impact
-
-> *Improved system performance significantly.*
->
-> *Reduced bugs and improved code quality.*
->
-> *Increased user engagement.*
-
-"显著改进"、"提高了质量"、"增加了参与度"——这些模糊的描述没有说服力。用具体数字：改进了多少？从什么到什么？怎么测量的？
-
-### 错误三：技术堆砌
-
-> *Proficient in Java, Python, Go, JavaScript, TypeScript, C++, Ruby, Scala, Kotlin, Swift, Rust, and 15 other programming languages.*
-
-如果你列了这么多语言，读者会怀疑你是否真的精通其中任何一个。聚焦在你真正擅长的、和目标岗位相关的技术上。
-
-### 错误四：Education 放在最上面
-
-如果你有 3-4 年工作经验，还把 Education 放在简历最上面，传递的信号是：你的工作经历不够有说服力，只能靠学历撑场面。
-
-把 Education 放到底部。你的工作经历才是主角。
-
-### 错误五：简历超过一页
-
-除非你有 10 年以上经验，否则一页就够了。
-
-很多人觉得自己做了很多事，一页装不下。但 Recruiter 在一份简历上平均只花 6 秒钟。你的目标不是列出所有做过的事，而是列出最相关、最有 Impact 的事。
-
-精炼你的内容。每一条 Bullet Point 都应该能回答"为什么我们应该面试这个人"。如果不能，就删掉。
-
-### 错误六：一份简历投所有岗位
-
-你用同一份简历投 Backend、Data、ML 三个方向，每个方向都不够聚焦。
-
-花时间准备不同版本。Tailoring 会显著提升你的面试转化率。
-
----
-
-## 核心洞察
+## 关键洞察
 
 让我总结一下这节课的核心要点。
 
-第一，有经验之后，Work Experience 成为简历的核心。你不再需要用 Projects 来证明自己——你的工作经历本身就是证明。
+**第一，AI 是工具，不是替代品。** 它帮你理清思路、加速写作、提供反馈——但最终的判断和决策还是你自己做。它给的初稿你要改，它给的建议你要筛选。
 
-第二，Education 权重下降，应该挪到简历底部。你的工作经历比你的学历更能说明问题。
+**第二，写长了比写短了好处理。** 让 AI 多写一点，你再删减。删比从零开始写容易。
 
-第三，写 Impact，不是 Job Duties。不要描述你的职责是什么，要描述你做了之后产生了什么结果。
+**第三，迭代是正常的。** 没有人一次就能写出完美的 Summary。写-评-改-再评，这是正常的流程。
 
-第四，用数字说话。你有真实的业务数据——用它们。"减少了 70% 的延迟"比"显著改进了性能"有力得多。
+**第四，准备多个版本。** 不同岗位需要不同的定位。花时间为每个方向准备一个 Summary，投递时就可以灵活组合。
 
-第五，主动收集你的 Impact 数字。和 Manager、PM 聊，看 Dashboard，记录你参与的项目的结果。在你需要写简历之前就做这件事。
-
-第六，针对不同岗位准备不同版本的简历。同一段经历可以有不同的侧重点。Tailoring 很重要。
+**第五，最终验证要自己做。** AI 评估完之后，还是把 Summary 贴到你的简历文档里，看看实际长度是不是两行。超了就删，短了就加。
 
 ---
 
 ## 导师寄语
 
-我见过很多有经验的工程师，做的事情其实很有价值，但简历看起来平平无奇。
+很多人把写 Summary 想得太复杂了——觉得要一次写到完美，觉得 AI 会直接给出终极答案。
 
-问题出在哪里？他们不知道怎么把自己的 Impact 展示出来。
+不是这样的。
 
-他们写的是 Job Duties——"负责 XX 系统的开发"、"参与 XX 项目"。这些描述告诉读者他们在做什么工作，但没有告诉读者他们做得怎么样。
+Summary 本质上是一个定位问题：你要告诉读者你是谁、你能做什么、为什么值得他们继续看。这个定位不是凭空产生的，是通过不断思考、尝试、反馈、修改而逐渐清晰的。
 
-更常见的问题是：他们根本没有记录自己的 Impact。项目上线了，他们继续做下一个项目。几年后写简历的时候，已经想不起来当时的具体数字了。
+AI 加速了这个过程。以前你可能要自己想、自己改、找朋友帮忙看。现在你可以和 AI 对话，让它问你问题、帮你提炼、给你反馈。
 
-这是我最想强调的一点：**从现在开始记录你的 Impact**。
+但最终，Summary 说的是你的故事。你要对它负责。
 
-每次项目上线，记录一下结果数字。每次做优化，记录一下之前是多少、之后是多少。每次 All-Hands 提到你参与的项目，截个图。
+不要期待 AI 给你一个完美的答案——期待它给你一个好的起点，然后你自己打磨到满意为止。
 
-这些记录会成为你写简历时最宝贵的素材。
-
-还有一点：不要低估 Tailoring 的重要性。我知道准备多份简历很麻烦。但想想看：你可能要投几十个岗位才能拿到几个面试。如果 Tailoring 能让你的面试率从 5% 提升到 15%，那是 3 倍的差距。花几个小时准备不同版本的简历，绝对值得。
-
-你的简历是在回答一个问题：为什么我们应该面试这个人？
-
-对于有经验的人，答案是：因为我做过类似的事，而且做成了。让你的简历展示这一点。
+祝你写出一个让人想继续看下去的 Summary。
 
 ---
 
-## 关于 10 年以上经验
+## 快速参考
 
-这一节我们专注于 1-5 年经验的职场人士。如果你有 10 年以上经验，简历的写法又会有所不同：你可能需要两页，你需要更强调 Leadership 和 Strategic Impact，你的 Education 基本可以省略为一行。
+**写 Summary：**
+```
+/summary-writer
+```
 
-但 10 年以上经验是另一个话题了。这个系列课程我们不展开讲——那值得单独开一期。
+**评估 Summary：**
+```
+/summary-reviewer
+```
 
----
+**关键文件：**
+- `profile/` - 放你的背景信息
+- `application/job-description.md` - 放目标岗位的 JD
+- `resume/summary/` - Summary 输出目录
 
-## 系列总结
-
-到这里，我们这个系列的理论部分就讲完了。
-
-让我们回顾一下我们讲了什么：
-
-**第一节**：理解招聘流程。你的简历给谁看？不同场景下，读者不同，策略不同。
-
-**第二节**：理解 ATS 和 AI 筛选机制。ATS 是数据库，不是裁判。为人写，不是为系统写。
-
-**第三节**：应届生简历怎么写。Projects 是核心，用 Action + Technical Detail + Impact 的公式，避免大词，Impact 数字要经得起追问。
-
-**第四节**：1-5 年经验的简历怎么写。Work Experience 成为核心，写 Impact 不是 Job Duties，用数字说话，主动记录你的成就。
-
-理论讲完了，接下来是工具部分：怎么用 AI 来帮助你管理和迭代你的简历。
-
-但那是另一个话题了。
-
-祝你求职顺利。
+**推荐工作流：**
+1. 两个 Terminal 窗口，一个写一个评
+2. 写初稿 → 评估 → 拿反馈回去改 → 再评
+3. 迭代 2-3 轮，直到满意
