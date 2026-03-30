@@ -1,388 +1,401 @@
-# Writing Experience Bullets with AI
+# Putting It All Together
 
-> Lesson 6 of the "Build Your Resume with AI" series. Transform your project experiences into high-impact bullet points—the most critical part of any resume.
+> Lesson 7 of the "Build Your Resume with AI" series. You've learned the theory, you've practiced the tools—now it's time to assemble everything into a complete, modular resume system.
 
 ## Introduction
 
-What's the heart of your resume?
+Let's step back and see the full picture.
 
-Not the Summary. Not Skills. Not Education. It's your **Experience Bullets**.
+Over the past six lessons, you've learned:
+- How American hiring actually works (Lesson 1-2)
+- How to write resumes at different career stages (Lesson 3-4)
+- How to use AI tools to craft Summaries and Bullets (Lesson 5-6)
 
-When a Hiring Manager scans past your Summary and decides to keep reading, they're looking at your bullets. They're asking:
+Now it's time to put it all together.
 
-- What did this person actually do?
-- What results did they deliver?
-- Do they have the technical chops?
-- Can they solve my problems?
+**The goal of this course was never to write one resume. It was to build a system.**
 
-Your bullets answer all of these questions.
+A system where:
+- Your experiences are modular building blocks
+- Your positioning can shift based on the role
+- Customizing a resume for any job takes minutes, not hours
 
-**Your Summary gets them to keep reading. Your bullets get you the interview.**
-
-In this lesson, you'll use AI to turn each experience into bullet points that make Hiring Managers want to talk to you.
+This lesson shows you how all the pieces connect—and how to use them going forward.
 
 ---
 
 ## Learning Objectives
 
-By the end of this lesson, you'll be able to:
+By the end of this lesson, you'll understand:
 
-1. **Use `/bullet-writer`** — Transform project case studies into high-quality bullets for your entire Job Family
-2. **Use `/bullet-reviewer`** — Fine-tune bullets for specific job descriptions with a Hiring Manager's perspective
-3. **Master the two-tool workflow** — One creates universal bullets, one tailors for specific roles
-4. **Understand positioning-first bullets** — The same project written completely differently for different career directions
-
----
-
-## Why Bullet Writing Is So Hard
-
-### Problem 1: Too Vague
-
-> ❌ "Improved system performance significantly."
-
-What does this tell the reader? Nothing. By how much? From what to what? Using what method?
-
-### Problem 2: Wrong Verb Choices
-
-> ❌ A new grad writing "Spearheaded the entire backend architecture..."
-
-Words like "Spearheaded," "Architected," and "Pioneered" signal Tech Lead-level work. When a new grad uses them, Hiring Managers start questioning everything else on the resume.
-
-### Problem 3: Technology Dumping
-
-> ❌ "Used React, Node.js, MongoDB, Redis, Docker, Kubernetes, AWS."
-
-Great, you touched these technologies. So what? What did you actually build with them? What role did each one play?
-
-### Problem 4: Duties Instead of Achievements
-
-> ❌ "Responsible for maintaining the payment system."
-
-This is a job duty, not an achievement. Everyone in that role maintains the payment system. The question is: what did **you** accomplish while doing it?
-
-### Problem 5: Unverifiable Numbers
-
-> ❌ "Improved performance by 500%."
-
-An interviewer will ask: from what to what? How did you measure it? If you can't answer confidently, this number becomes a red flag.
+1. **The complete workflow** — From raw materials to tailored resume
+2. **The modular resume system** — How Summary + Bullets combine for any application
+3. **When to use each tool** — Writers for creation, Reviewers for refinement
+4. **How to maintain and iterate** — Your resume evolves as you grow
 
 ---
 
-## Core Concept: Bullets Follow Your Positioning
+## The Big Picture: What You've Built
 
-Before writing any bullets, understand this:
+### The Two Things That Matter
 
-**The same project produces completely different bullets depending on your positioning.**
+A resume has many sections, but only two actually determine whether you get an interview:
 
-Say you built a full-stack project involving frontend, backend, database, and deployment.
+1. **Summary** (2 lines) — Gets them to keep reading
+2. **Bullets** (your experiences) — Gets you the interview
 
-- **Positioning as Frontend Engineer**: Bullets emphasize UI/UX, React/Vue, performance optimization, user experience
-- **Positioning as Backend Engineer**: Bullets emphasize API design, system architecture, scalability, reliability
-- **Positioning as Data Engineer**: Bullets emphasize data pipelines, storage solutions, data processing scale
+Everything else—Education, Skills, formatting—is supporting material. The Summary hooks them; the Bullets prove your value.
 
-**Same project. Three completely different sets of bullets.**
+### The Modular Approach
 
-This is why `/bullet-writer` needs your Summary first—your Summary defines your positioning (Job Family), and your bullets must support that positioning.
+Instead of treating your resume as one monolithic document, you've learned to break it into reusable pieces:
 
----
+```
+Your Resume = Summary (positioning) + Bullets (evidence)
+```
 
-## Our Solution: Two AI Tools Working Together
+- **Multiple Summaries** for different job families (Backend, Data, ML, etc.)
+- **Universal Bullets** for each project/experience
+- **Fine-tuned Bullets** when targeting specific companies
 
-| Tool | Purpose | Needs JD? | Output |
-|------|---------|-----------|--------|
-| **bullet-writer** | Create high-quality bullets for your entire Job Family | No | "Master" bullets |
-| **bullet-reviewer** | Fine-tune for specific job descriptions | Yes | JD-optimized version |
-
-### Why Two Separate Tools?
-
-Because job searching is a **one-to-many** process:
-
-- You might apply to 50+ positions
-- You can't rewrite all your bullets for each one
-
-The strategy:
-
-1. **Use `bullet-writer` to create "master" bullets**
-   - Work for your entire Job Family (e.g., all Backend Engineer roles)
-   - Already high quality—ready to use as-is
-
-2. **Use `bullet-reviewer` to fine-tune for specific JDs**
-   - When you're targeting a company you really want
-   - The Reviewer acts as that role's Hiring Manager
-   - Tells you which words to swap, what to emphasize
-
-**80% of the work happens in Writer. 20% is fine-tuning with Reviewer.**
+Mix and match. Any Summary + any set of Bullets = a tailored resume.
 
 ---
 
-## Prerequisites
+## Setup: Create Your Project Structure
 
-### 1. Summary (Your Positioning)
+Before using any AI tools, set up your workspace. Create these directories in your own GitHub repository:
 
-You should already have a Summary saved in `resume/summary/`.
+```
+your-resume-project/
+├── profile/
+│   ├── resume.md                 # Your background info (detailed, messy is fine)
+│   └── case-studies/             # One file per project (STAR format)
+│       ├── project-a.md
+│       ├── internship-x.md
+│       └── ...
+├── resume/
+│   ├── summary/                  # AI-generated Summaries (by direction)
+│   │   ├── backend.md
+│   │   ├── data-engineer.md
+│   │   └── ...
+│   └── bullets/                  # AI-generated Bullets (by project)
+│       ├── project-a.md
+│       ├── internship-x.md
+│       └── ...
+└── application/
+    └── job-description.md        # Current target JD (for fine-tuning)
+```
 
-If not, create one first with `/summary-writer`. **Bullets must support your positioning**—no positioning means no direction.
-
-### 2. Resume (Background Info)
-
-Your `profile/resume.md` should contain your background info. This helps determine if you're a new grad or experienced—which affects verb choices and tone.
-
-### 3. Case Study (Project Details)
-
-**This is the most important input.**
-
-Don't just give AI a few lines from your existing resume. Give it a detailed case study:
-
-- **Situation**: What was the project about? Why was it needed?
-- **Task**: What were you specifically responsible for? What was your role?
-- **Action**: What did you do? What technologies did you use? How did you solve problems?
-- **Result**: What outcomes did you achieve? Any quantifiable metrics?
-
-The more detail you provide, the better AI can extract highlights.
-
-**Your case study is for AI, not for interviewers.** It can be messy, verbose, detailed—AI will distill the good stuff.
+**You create this structure yourself.** The AI tools expect to find files here.
 
 ---
 
-## Step 1: Create Universal Bullets with bullet-writer
+## Step 0: Prepare Your Raw Materials
 
-### What This Tool Does
+**This is the prerequisite for everything.**
 
-`/bullet-writer` is an interactive AI assistant. The workflow:
+Before any AI tool can help you, it needs information. The quality of your output depends entirely on the quality of your input.
 
-1. **Reads your Summary** — Confirms your positioning (Job Family)
-2. **Reads your Resume** — Determines experience level
-3. **Receives your Case Study** — Understands project details
-4. **Identifies Core Capabilities** — What transferable skills does this project demonstrate?
-5. **Drafts Initial Bullets** — 3-5 bullets following Action + Technical Detail + Impact
-6. **Iterates with You** — Adjusts wording, numbers, emphasis based on your feedback
-7. **Saves Results** — Outputs to `resume/bullets/`
+### Your Resume/Profile
 
-### How to Use
+Put your basic information in `profile/resume.md`:
+- Education (school, graduation date, GPA if good)
+- Work experience (companies, roles, dates)
+- Technical skills
+- Any other relevant background
 
-While just typing `/bullet-writer` works, I recommend **explicitly providing file paths**:
+This doesn't need to be polished. It's context for the AI, not a final document.
+
+### Your Case Studies
+
+For each project, internship, or job experience, write a detailed case study in `profile/case-studies/`.
+
+Use the STAR format, but go deep:
+- **Situation**: What was the context? What problem existed?
+- **Task**: What were you specifically responsible for?
+- **Action**: What did you do? What technologies? What decisions? What challenges?
+- **Result**: What happened? Any metrics? Any impact?
+
+**Key insight**: This is NOT the polished version you'd tell in an interview. This is the raw, detailed version—every technical decision, every challenge, every number you can remember. AI will help you distill it.
+
+### "Fake It Until You Make It"
+
+Have a project that's not finished yet, but you know what it will look like when it's done?
+
+Write the case study anyway. Describe what you're building, the technologies you're using, the expected outcomes. When you actually finish, update the document.
+
+This lets you prepare resume materials for projects still in progress.
+
+---
+
+## Step 1: Write Your Summaries
+
+With your profile and case studies ready, start with Summaries.
+
+### Use `/summary-writer`
+
+```
+/summary-writer
+
+Here are my materials:
+- Resume: profile/resume.md
+- Case Studies: profile/case-studies/
+```
+
+The AI will:
+1. Read your background
+2. Suggest 2-4 possible positioning directions
+3. Ask you questions to clarify your goals
+4. Draft a Summary for your chosen direction
+5. Save it to `resume/summary/{direction}.md`
+
+### Write Multiple Summaries
+
+Don't stop at one. Write 2-3 Summaries for different directions:
+
+- One for startups (ownership, shipping fast, wearing multiple hats)
+- One for product-focused roles (user impact, product thinking)
+- One for technical depth roles (systems, scale, infrastructure)
+
+Same person. Different angles. Each Summary unlocks a different set of opportunities.
+
+### Use `/summary-reviewer` to Sharpen
+
+After writing, test your Summary against a real JD:
+
+```
+/summary-reviewer
+
+- Summary: resume/summary/backend.md
+- Resume: profile/resume.md
+- JD: application/job-description.md
+```
+
+The Reviewer plays a harsh interviewer. It tells you what's weak, what's unbelievable, what doesn't match. Use this feedback to iterate.
+
+**Pro tip**: In the beginning, use the Reviewer heavily. It teaches you what good looks like. Eventually, you'll internalize the judgment and won't need it as often.
+
+---
+
+## Step 2: Write Your Bullets
+
+Once you have Summaries, write Bullets for each experience.
+
+### Use `/bullet-writer`
 
 ```
 /bullet-writer
 
-Please help me write bullets. Here are my materials:
+Here are my materials:
 - Summary: resume/summary/backend.md
 - Resume: profile/resume.md
-- Case Study: profile/case-studies/my-project.md
+- Case Study: profile/case-studies/project-a.md
 ```
 
-This ensures AI reads the right files without confusion.
+The AI will:
+1. Confirm your positioning (from your Summary)
+2. Identify core capabilities this project demonstrates
+3. Draft 2-4 bullets following Action + Technical Detail + Impact
+4. Iterate with you on wording, numbers, emphasis
+5. Save to `resume/bullets/{project-name}.md`
 
-### About Core Capabilities
+### Write Bullets for Every Experience
 
-This is what separates bullet-writer from generic polishing tools.
+Go through each case study:
+- Each internship
+- Each job
+- Each significant project
 
-Before writing bullets, AI asks: what **transferable core capabilities** does this project demonstrate?
+By the end, `resume/bullets/` should have a file for each experience you might put on a resume.
 
-**Why does this matter?**
+### Use `/bullet-reviewer` for Specific JDs
 
-Bullets without capability focus just describe what you did.
-Bullets with capability focus prove what value you bring.
-
-### About Verb Choices
-
-The tool selects appropriate verbs based on experience level:
-
-**Good for New Grads:**
-- Built, Developed, Implemented, Designed
-- Created, Optimized, Automated, Integrated
-
-**Okay for Experienced Professionals (if actually true):**
-- Led, Owned, Drove, Architected
-- Mentored, Established, Scaled
-
-If you're a new grad using overly strong verbs, AI will flag it for adjustment.
-
-### About Impact Numbers
-
-The tool will ask:
-
-> "Can you confidently explain this number in an interview?"
-
-If not, either find a number you can defend, or describe impact through scale/complexity instead.
-
-**No hard numbers? Impact can still exist** — describe project scale, complexity, or user reach.
-
-### About Length
-
-The tool will remind you to paste bullets into your actual resume document to check length. Each bullet should fit on 1-2 lines.
-
-### Output Location
-
-```
-resume/bullets/{project-name}.md
-```
-
----
-
-## Step 2: Fine-Tune with bullet-reviewer
-
-### What This Tool Does
-
-`/bullet-reviewer` simulates a Hiring Manager.
-
-It's not here to judge your bullets—your bullets are already solid from the Writer.
-
-Its job is: **How can we tweak these bullets to make THIS specific Hiring Manager more excited to interview you?**
-
-### How to Use
-
-Same recommendation—**explicitly provide file paths**:
+When you're targeting a specific company:
 
 ```
 /bullet-reviewer
 
-Please help me fine-tune bullets for this JD:
 - Summary: resume/summary/backend.md
 - Resume: profile/resume.md
-- Bullets: resume/bullets/my-project.md
-- Job Description: application/job-description.md
+- Bullets: resume/bullets/project-a.md
+- JD: application/job-description.md
 ```
 
-### What It Does
+The Reviewer gives you Before/After suggestions—which keywords to swap, what to emphasize, what gaps to address.
 
-1. **Analyzes the JD**: Extracts must-haves, nice-to-haves, and "reading between the lines" requirements
-2. **6-Second Scan**: Gives first impression
-3. **Bullet-by-Bullet Suggestions**: Provides specific Before/After recommendations
-4. **Skills Transfer Analysis**: Maps your experience A to their requirement B
-5. **Gap Analysis**: What the JD wants but your bullets don't show
-
-### Feedback Style
-
-The Reviewer acts as a Hiring Manager, giving you concrete Before/After suggestions—not vague feedback.
+**The 80/20 rule**: Writer produces universal, high-quality bullets (80% of the work). Reviewer fine-tunes for specific JDs (20%). Don't over-customize for every application—only for companies you really want.
 
 ---
 
-## Two-Tool Workflow
+## Step 3: Assemble Your Resume
 
-1. **Use Writer to create bullets for all your projects**
-   - One project at a time
-   - 2-4 bullets per project
-   - Save to `resume/bullets/`
+Now you have:
+- 2-3 Summaries in `resume/summary/`
+- Bullets for each experience in `resume/bullets/`
 
-2. **Assemble your universal resume**
-   - Summary + Bullets + Education + Skills
-   - Ready to use for most applications
+Assembling a resume is just copy-paste.
 
-3. **For target companies, use Reviewer to fine-tune**
-   - Drop the JD into `application/job-description.md`
-   - Apply Before/After suggestions
-   - Get a customized version for that specific role
+### For Most Applications
 
-**Pro tip: Open two Terminal windows** — one running Writer, one running Reviewer. Bullets from Writer can go straight to Reviewer for evaluation.
+1. Pick the Summary that matches the role
+2. Pick relevant Bullets from your collection
+3. Add Education and Skills
+4. Paste into your resume template
+
+Done. A targeted resume in minutes.
+
+### For Target Companies
+
+1. Pick the Summary that matches
+2. Run your Bullets through `/bullet-reviewer` with their JD
+3. Apply the Before/After suggestions
+4. Assemble the customized resume
+
+A bit more work, but worth it for companies you really want.
 
 ---
 
-## Final Output Structure
+## The Complete Workflow (Visual Summary)
 
 ```
-project/
-├── profile/
-│   ├── resume.md                 # Background info
-│   └── case-studies/             # Case study files
-├── resume/
-│   ├── summary/
-│   │   └── {direction}.md        # Positioning
-│   └── bullets/
-│       └── {project-name}.md     # Project bullets
-└── application/
-    └── job-description.md        # Target JD
+┌─────────────────────────────────────────────────────────────────┐
+│                     YOUR RESUME SYSTEM                          │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│   RAW MATERIALS                    AI TOOLS                     │
+│   ─────────────                    ────────                     │
+│   profile/resume.md         ──►    /summary-writer              │
+│   profile/case-studies/*    ──►    /bullet-writer               │
+│                                           │                     │
+│                                           ▼                     │
+│                                                                 │
+│   MODULAR PIECES                                                │
+│   ──────────────                                                │
+│   resume/summary/backend.md                                     │
+│   resume/summary/data.md                                        │
+│   resume/bullets/project-a.md                                   │
+│   resume/bullets/internship-x.md                                │
+│                                           │                     │
+│                                           ▼                     │
+│                                                                 │
+│   ASSEMBLY (any combination)                                    │
+│   ──────────────────────────                                    │
+│   Summary (backend) + Bullets (A, X) = Backend Resume           │
+│   Summary (data) + Bullets (A, Y) = Data Resume                 │
+│                                           │                     │
+│                                           ▼                     │
+│                                                                 │
+│   FINE-TUNING (optional)                                        │
+│   ──────────────────────                                        │
+│   application/job-description.md  ──►  /bullet-reviewer         │
+│                                        /summary-reviewer        │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
 ```
 
-Your resume is simply Summary + Bullets, mixed and matched.
+---
+
+## Key Principles to Remember
+
+### 1. Input Quality Determines Output Quality
+
+AI can't invent your experiences. The more detailed your case studies, the better your bullets. Garbage in, garbage out.
+
+### 2. Positioning Comes First
+
+Always write your Summary before your Bullets. Your Summary defines your positioning; your Bullets must support it.
+
+### 3. Universal First, Specific Later
+
+Write universal bullets that work for your entire Job Family. Only fine-tune when targeting specific companies. Don't over-customize.
+
+### 4. Reviewers Are Teachers
+
+Use `/summary-reviewer` and `/bullet-reviewer` heavily at first. They show you what hiring managers care about. Over time, you'll internalize the judgment.
+
+### 5. Your Resume Is Never "Done"
+
+As you gain new experiences, add new case studies and bullets. As your positioning evolves, write new summaries. The system grows with you.
 
 ---
 
-## Assignment
+## What You've Achieved
 
-For this lesson:
+If you've completed all the lessons and assignments, you now have:
 
-1. **Pick your most impressive experience** (project, internship, job—anything works)
+- [ ] A `profile/` directory with your background and case studies
+- [ ] 2-3 Summaries for different positioning angles
+- [ ] Bullets for each of your key experiences
+- [ ] Familiarity with the Writer and Reviewer tools
+- [ ] A repeatable system for producing tailored resumes
 
-2. **Use `/bullet-writer` to create Baseline Bullets**
-   - 2-3 bullets
-   - Universal version for your Job Family
-
-3. **Find a Job Description you'd actually apply to**
-
-4. **Use `/bullet-reviewer` to create Fine-Tuned Bullets**
-   - At least 1 bullet showing clear Before/After changes
-
-5. **Submit**: Leave a comment on the assignment card with:
-   - Your Summary
-   - Baseline Bullets (2-3)
-   - Job Description (link or content)
-   - Fine-Tuned Bullet (at least 1)
-
-Your instructor will review and provide feedback.
+**This is more than a resume. It's a resume engine.**
 
 ---
 
-## Key Takeaways
+## Going Forward
 
-**First, bullets are your evidence.** Summary gets them reading; bullets get you interviewed.
+### When You Apply to Jobs
 
-**Second, bullets follow positioning.** Same project, different positioning = different bullets. Nail your positioning first.
+1. Find a JD you're interested in
+2. Pick the Summary that matches
+3. Select relevant Bullets
+4. (Optional) Fine-tune with Reviewers if it's a target company
+5. Assemble and submit
 
-**Third, two tools, clear division.** Writer handles 80% (universal quality), Reviewer handles 20% (JD-specific tuning).
+### When You Gain New Experiences
 
-**Fourth, numbers must be defensible.** If you can't explain it in an interview, it becomes a red flag.
+1. Write a case study for the new experience
+2. Run it through `/bullet-writer`
+3. Add the new bullets to your collection
 
-**Fifth, verbs match experience level.** New grads use Built/Developed; experienced folks can use Led/Architected.
+### When Your Goals Change
 
-**Sixth, efficiency matters.** Create all universal versions first; only fine-tune for target companies.
+1. Write a new Summary for the new direction
+2. Your existing Bullets may still work—just pair them with the new Summary
+3. Or create new Bullets that better support the new positioning
 
 ---
 
 ## Mentor's Note
 
-Most people write bullets thinking "let me list what I did."
+Most people treat resume writing as a one-time task. They write a resume, use it for months, then panic-update it when they need to apply somewhere.
 
-Hiring Managers read bullets thinking "can this person solve my problems?"
+That's backwards.
 
-These are two completely different perspectives.
+**Your resume is a living system.** It should evolve as you do. Every project you complete is a new case study. Every skill you develop is a potential new angle. Every job search teaches you what resonates with employers.
 
-**Great bullets don't describe what you did. They prove what you can do.**
+The tools and workflow you've learned aren't just for now—they're for your entire career. Six months from now, when you've finished that big project, you'll know exactly how to turn it into compelling bullets. Two years from now, when you're targeting a different kind of role, you'll know how to reposition your same experiences.
 
-AI helps you transform "what I did" into "what I can do." But you need to give it rich material (detailed case studies), iterate with it (don't expect perfection on round one), and make the final call yourself (AI is just a tool).
+That's the real value here. Not one resume. A system that produces resumes.
 
-Go write bullets that make Hiring Managers want to interview you.
+Now go use it.
 
 ---
 
 ## Quick Reference
 
-**Write Bullets:**
+**Project Structure:**
 ```
-/bullet-writer
-
-Please help me write bullets:
-- Summary: resume/summary/{direction}.md
-- Resume: profile/resume.md
-- Case Study: {your case study path}
-```
-
-**Fine-Tune for JD:**
-```
-/bullet-reviewer
-
-Please help me fine-tune bullets:
-- Summary: resume/summary/{direction}.md
-- Resume: profile/resume.md
-- Bullets: resume/bullets/{project}.md
-- Job Description: application/job-description.md
+profile/resume.md              # Your background
+profile/case-studies/*.md      # Detailed project descriptions
+resume/summary/*.md            # Generated Summaries
+resume/bullets/*.md            # Generated Bullets
+application/job-description.md # Current target JD
 ```
 
-**Core Formula:**
+**Tools:**
 ```
-Action + Technical Detail + Measurable Impact
+/summary-writer    # Create Summaries
+/summary-reviewer  # Evaluate Summaries against JD
+/bullet-writer     # Create Bullets
+/bullet-reviewer   # Fine-tune Bullets for specific JD
 ```
 
-**New Grad Verbs:** Built, Developed, Implemented, Designed, Created, Optimized
-
-**Experienced Verbs:** Led, Owned, Drove, Architected, Mentored, Scaled
+**Workflow:**
+1. Prepare raw materials (profile + case studies)
+2. Write Summaries for 2-3 directions
+3. Write Bullets for each experience
+4. Assemble: Summary + Bullets = Tailored Resume
+5. Fine-tune with Reviewers for target companies
