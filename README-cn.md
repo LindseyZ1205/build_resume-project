@@ -2,11 +2,43 @@
 
 > 这是「用 AI 构建你的简历」系列课程的第八节。你已经会写 Bullets 了——但如果你的经历本身不够扎实，Bullets 写得再好也撑不住面试。这节课教你用 AI 复盘和拔高你的项目经历，让每一条 Bullet 都有底气。
 
-<!-- TODO: 课程导读 -->
+## 课程导读
 
-<!-- TODO: 学习目标 -->
+前面的课程教你怎么把经历「写好」——用对动词、量化结果、对齐 JD。
 
-<!-- TODO: 前置准备 -->
+但有一个问题是写作技巧解决不了的：**如果你的经历本身不够扎实，Bullets 写得再漂亮也撑不住面试。**
+
+面试官看到你简历上写「Deployed on Kubernetes with CI/CD pipeline」，他不会觉得「哇好厉害」——他会问：「你们的 CI/CD 里具体跑了什么？为什么选 K8s 而不是 ECS？出了故障怎么排查？」
+
+如果你答不上来，这行 Bullet 在面试官眼里就从「亮点」变成了「Red Flag」。
+
+**这节课要解决的就是这个问题：不是让你重新做一个项目，而是用 AI 帮你把现有的项目经历「做深」——在脑子里把它做到你够得着的高度。**
+
+整个过程分成 4 步，每一步都有对应的 AI 提示词。听起来可能有点抽象，没关系——后面我们会用一个[具体的例子](#具体例子用一个软件开发实习生的经历走一遍完整流程)走一遍完整流程，你会看到每一步实际产出什么。
+
+---
+
+## 学习目标
+
+学完这节课，你会掌握：
+
+1. **诚实审计的方法**——用 STAR Framework 把简历 Bullets 还原成详细的 Case Study，区分哪些是实打实的、哪些有水分
+2. **Gap 诊断 + 增强版项目设计**——对比目标 JD，找到差距，设计一个「增强版」项目（同一个项目，但做得更深更专业）
+3. **思想实验**——跟 AI 一个概念一个概念地学习增强版项目的技术点，在脑子里把项目「做一遍」
+4. **Mock Interview 压力测试**——用 AI 模拟面试检验学习成果，暴露薄弱点，然后循环补课
+
+最终目标：**面试中能自信地谈论这些提升方向，像真的做过一样。**
+
+---
+
+## 前置准备
+
+开始之前，你需要：
+
+1. **学完「Create Your Self Assessment Interview Tool」模块**——这个模块教你怎么用 AI 把项目经历写成 STAR Case Study。如果没学过，请先找老师补上这一课
+2. **一段你想要提升的项目经历**——简历上已有的，不是从零开始编造
+3. **一个目标 Job Description**——你真正想申请的岗位（怎么选后面会讲）
+4. **一个 AI 对话工具**——ChatGPT、Claude 等都可以
 
 ---
 
@@ -281,7 +313,7 @@ Business Context 完全一样，但项目的技术深度和工程规范都提升
 
 > 好消息是：这是 entry-level 岗位，JD 写的是 "proficiency in Java or **similar languages**" 和 "**knowledge of** distributed systems"——要求的是基础能力和知识储备，不是多年实战经验。3-6 个月的有方向性学习完全可以补上。
 
-完整的诊断示例可以参考：[docs/08-Deepen-Bullets/example/05-enhanced-project-cn.md](docs/08-Deepen-Bullets/example/05-enhanced-project-cn.md)
+完整的诊断示例可以参考：[docs/08-Deepen-Bullets/example/04-gap-analysis-report-cn.md](docs/08-Deepen-Bullets/example/04-gap-analysis-report-cn.md)
 
 看到了吗？**增强版 Case Study 给你一个可以「讲述」的故事，学习清单给你一条可以「跟着走」的路径，Bullet 对比让你看到终点在哪。**
 
@@ -335,7 +367,7 @@ Business Context 完全一样，但项目的技术深度和工程规范都提升
 
 打开这个文件：
 
-> **[docs/prompts/step4-thought-experiment-cn.md](docs/prompts/step4-thought-experiment-cn.md)**
+> **[docs/prompts/step3-thought-experiment-cn.md](docs/prompts/step3-thought-experiment-cn.md)**
 
 操作步骤：
 
@@ -431,7 +463,7 @@ AI 会基于报告第四部分（学习提升清单），列出所有要学的�
 - 更重要的是：**你脑子里对增强版项目的深度理解**
 
 **用什么工具：**
-- 提示词模板：[docs/prompts/step4-thought-experiment-cn.md](docs/prompts/step4-thought-experiment-cn.md)
+- 提示词模板：[docs/prompts/step3-thought-experiment-cn.md](docs/prompts/step3-thought-experiment-cn.md)
 - 任何通用 AI 对话工具（ChatGPT、Claude 等）
 
 > **Key Insight:** 这一步是整个流程的核心。Step 1 让你看清自己，Step 2 让你看清差距，但只有 Step 3 让你**真正学到东西**。你不需要真的花 3-6 个月重做项目——通过思想实验，你可以在几个小时内获得「做过」的理解深度。这不是作弊，这是高效学习。
@@ -493,7 +525,7 @@ AI 会扮演这个 JD 公司的面试官，围绕你的增强版项目进行一�
 
 打开这个文件：
 
-> **[docs/prompts/step5-mock-interview-cn.md](docs/prompts/step5-mock-interview-cn.md)**
+> **[docs/prompts/step4-mock-interview-cn.md](docs/prompts/step4-mock-interview-cn.md)**
 
 操作步骤：
 
@@ -557,7 +589,7 @@ AI 会扮演这个 JD 公司的面试官，围绕你的增强版项目进行一�
 - 薄弱点清单可以直接带回 Step 3 作为补课输入
 
 **用什么工具：**
-- 提示词模板：[docs/prompts/step5-mock-interview-cn.md](docs/prompts/step5-mock-interview-cn.md)
+- 提示词模板：[docs/prompts/step4-mock-interview-cn.md](docs/prompts/step4-mock-interview-cn.md)
 - 任何通用 AI 对话工具（ChatGPT、Claude 等）
 - 手机语音转文字功能（强烈推荐）
 
@@ -565,6 +597,69 @@ AI 会扮演这个 JD 公司的面试官，围绕你的增强版项目进行一�
 
 ---
 
-<!-- TODO: 导师寄语 -->
+## 具体例子：用一个软件开发实习生的经历走一遍完整流程
 
-<!-- TODO: 快速参考 -->
+前面讲了四个步骤的流程，可能还是有点抽象。我们来看一个具体的例子——一个 CS 应届生 Alex Chen 在 CloudStep Inc. 做了一段软件开发实习，然后用这四步把这段经历「做深」，对标 IBM Entry-Level Software Developer 的 JD。
+
+这个例子的所有文件都在 [docs/08-Deepen-Bullets/example/](docs/08-Deepen-Bullets/example/) 目录下：
+
+1. **[01-original-bullets.md](docs/08-Deepen-Bullets/example/01-original-bullets.md)** — 原始简历 Bullets（Step 1 的输入）
+2. **[02-case-study-cn.md](docs/08-Deepen-Bullets/example/02-case-study-cn.md)** — 详细的 STAR Case Study + 诚实度标记（Step 1 的输出）
+3. **[03-job-description.md](docs/08-Deepen-Bullets/example/03-job-description.md)** — IBM Entry-Level SDE 的 JD（Step 2 的输入之一）
+4. **[04-gap-analysis-report-cn.md](docs/08-Deepen-Bullets/example/04-gap-analysis-report-cn.md)** — 完整的 Gap 诊断 + 增强版项目设计报告（Step 2 的输出，Step 3/4 的核心输入）
+
+你可以打开这些文件，对照前面讲的四个步骤，看看每一步的输入是什么、输出是什么、AI 实际产出了什么内容。读完你会对整个流程有一个非常具象的理解。
+
+---
+
+## 导师寄语
+
+你可能已经注意到了：我们这节课，**没有让你真的去写代码、搭项目、部署服务。**
+
+我们做的事情，是把「提升一段项目经历」这个原本模糊的、可能需要 3-6 个月的过程，**拆成了 4 个清晰的步骤**——诚实审计、Gap 诊断、思想实验、压力测试。然后在每一步里，用 AI 作为工具来加速执行。
+
+**这才是真正重要的事情。**
+
+AI 的能力是把抽象的问题具象化——你给它一个提示词，它能帮你生成报告、教你概念、模拟面试。但 AI 做不到的事情是：**定义这个过程本身。**
+
+是谁决定了要先做诚实审计？是谁设计了 Gap 诊断的 6 个部分？是谁想到了思想实验和 Mock Interview 要形成循环？不是 AI。是一个**思考者**，把一个复杂的问题拆解成了可操作的步骤。
+
+**学会定义过程，比学会使用工具重要得多。**
+
+在 AI 时代，工具会越来越强、越来越好用。但能够站在更高的层面，看清楚一个问题的本质，然后把它拆解成一系列清晰的步骤——这个能力是你的，是 AI 替代不了的。
+
+而且，因为我们的方法是基于你**已有的**项目经历，不是空中楼阁从头编造——你有根基、有上下文、有真实的体验可以调用。所以学起来自然、快，不费劲。这就是为什么 3-6 个月的提升可以压缩到几个小时的思想实验：不是因为你走了捷径，而是因为你本来就有基础，只是需要一个系统的方法来把它做深。
+
+**去练吧。从你最想提升的那段经历开始。**
+
+---
+
+## 快速参考
+
+### 四步流程一览
+
+| 步骤 | 做什么 | 输入 | 输出 | 提示词 |
+|------|--------|------|------|--------|
+| Step 1 | 诚实审计 | 简历 Bullets | `case-study.md`（STAR + 诚实度标记） | "Create Your Self Assessment Interview Tool" 模块 |
+| Step 2 | Gap 诊断 + 增强版设计 | Bullets + Case Study + JD | `gap-analysis-report.md`（6 部分诊断报告） | [step2-gap-analysis-cn.md](docs/prompts/step2-gap-analysis-cn.md) |
+| Step 3 | 思想实验 | Case Study + JD + 诊断报告 | 学习笔记（每个概念一份 Markdown） | [step3-thought-experiment-cn.md](docs/prompts/step3-thought-experiment-cn.md) |
+| Step 4 | Mock Interview | JD + 诊断报告 | 评估报告（薄弱点清单） | [step4-mock-interview-cn.md](docs/prompts/step4-mock-interview-cn.md) |
+
+### 文件保存建议
+
+```
+your-project/
+  case-study.md              ← Step 1 输出
+  job-description.md         ← 目标 JD
+  gap-analysis-report.md     ← Step 2 输出（最关键的文件）
+  tmp/notes/
+    concept-xxx.md           ← Step 3 的学习笔记
+    mock-interview-1.md      ← Step 4 的评估报告
+    mock-interview-2.md      ← 第二轮评估报告
+```
+
+### Step 3 ↔ Step 4 循环
+
+```
+Step 3（学） → Step 4（考） → 看薄弱点 → 回到 Step 3 补课 → 再来一轮 Step 4 → 重复直到 ✅
+```
