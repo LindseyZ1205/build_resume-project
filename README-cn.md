@@ -119,7 +119,7 @@ May 2025 -- Aug 2025
 - 你简历上的一段 Experience（Bullets）
 
 **输出：**
-- 一份详细的 STAR Case Study 文档，保存在 `profile/case-studies/{project-name}-audit.md`
+- 一份详细的 STAR Case Study 文档，保存为 `case-study.md`
 - 每条 Bullet 的诚实度标记（Solid / Inflated / Unclear）
 
 **用什么工具：**
@@ -163,45 +163,60 @@ JD 的选择直接决定了后面所有分析的方向，所以要认真选：
 
 我们为你准备了一个提示词模板。打开这个文件：
 
-> **[docs/prompts/gap-analysis-cn.md](docs/prompts/gap-analysis-cn.md)**
+> **[docs/prompts/step2-gap-analysis-cn.md](docs/prompts/step2-gap-analysis-cn.md)**
 
-这个提示词会让 AI 帮你做三件事：
+AI 可能会先问你 2-3 个澄清问题（比如你的角色细节、某些技术经验的深度），回答完之后会一次性输出一份完整的诊断报告。
 
-**第一件：相关性诊断**
+这份报告包含 6 个部分：
+
+**第一部分：相关性诊断**
 
 AI 会判断你的这段经历和 JD 的匹配程度——哪些直接相关、哪些间接相关、哪些不相关。你会得到一个总体判断：这段经历放到简历上投这个岗位，到底够不够格。
 
 > 注意：起码要「一般相关」才值得继续。如果 AI 告诉你「基本不相关」，说明你应该换一段经历来匹配这个 JD，或者换一个和你经历更匹配的 JD。
 
-**第二件：Gap 拆解**
+**第二部分：Gap 拆解**
 
-AI 会列出你和 JD 之间的差距：
-- JD 要求了但你完全没做过的
-- JD 要求了但你只是浅尝辄止的
-- JD 字里行间暗示但没有明确写出来的
+AI 会列出你和 JD 之间的每一个差距，按严重程度标记（🔴 核心缺口 / 🟡 重要缺口 / 🟠 Nice-to-have），并解释为什么这个能力对这个岗位重要。
 
-每个 Gap 都会解释为什么这个能力对这个岗位重要。
+**第三部分：增强版 Case Study（最关键）**
 
-**第三件：增强版项目设计**
+这是整份报告最核心的部分。AI 会基于你的 Gap，设计一个「增强版」的项目——**同一个项目的升级版本**。
 
-这是最有价值的部分。AI 会假设一个在这个岗位上工作了 3-5 年的资深工程师来做你的项目：
+关键约束：
+- **Business Context 不变**——公司、时间、地点、你的角色，和原始 Case Study 完全一样
+- **项目主题不变**——还是同一个项目，不是换一个新项目
+- Use Case 可以小幅扩展，上下游协作的人可以小幅变化，数据规模和系统复杂度可以提升
+- **增强版必须是你 3-6 个月内够得着的高度**
 
-- 他会怎么重新设计？
-- 架构上会有什么不同？
-- 会用到哪些你目前不会的技术？
+输出是一份用 STAR Framework 写的增强版 Case Study，读起来像一个真实的项目复盘——不是学习计划，而是「如果你真的做了这些提升，你的项目长什么样」。
 
-但有一个重要的约束：**增强版必须是你 3-6 个月内够得着的高度。** 不是让你做一个完全不现实的东西。
+**第四部分：学习提升清单**
 
-输出会分成三层：
+基于增强版 Case Study，拆解出你需要学习的所有技能点，分层输出：
 - **核心必做**（3-5 项）——覆盖 JD 的 Must-Have
 - **加分项**（2-3 项）——覆盖 JD 的 Nice-to-Have
 - **理想状态**（1-2 项）——时间充裕可以挑战的方向
+- **软技能**（1-2 项）——团队协作、跨组沟通等，结合增强版中的具体场景
+
+这个清单就是你后续 Step 3（思想实验）跟着学的内容。
+
+**第五部分：增强路径的优先级**
+
+把学习清单排成一个 3-6 个月的时间线——每个月该学什么、为什么这个顺序。让你知道如果时间有限，应该优先做哪些。
+
+**第六部分：增强前后对比**
+
+帮你直观看到「提升了什么」：
+- **定位与人设对比**——增强前后你在 Hiring Manager 眼中的形象变化
+- **项目成熟度对比**——架构、工程实践、数据处理、部署运维各维度的升级
+- **简历 Bullet 对比**——增强前后的 Bullet 示例，让你直接看到学完之后简历能变成什么样
 
 ### 具体操作步骤
 
 **Step 2.1：** 找到一个你想申请的 JD，保存到 `application/job-description.md`
 
-**Step 2.2：** 打开 [docs/prompts/gap-analysis-cn.md](docs/prompts/gap-analysis-cn.md)，把提示词复制到一个新的 AI 对话中（ChatGPT、Claude 都可以）
+**Step 2.2：** 打开 [docs/prompts/step2-gap-analysis-cn.md](docs/prompts/step2-gap-analysis-cn.md)，把提示词复制到一个新的 AI 对话中（ChatGPT、Claude 都可以）
 
 **Step 2.3：** 把 `[方括号]` 里的内容替换成你自己的信息：
 - 你的身份
@@ -211,41 +226,64 @@ AI 会列出你和 JD 之间的差距：
 
 **Step 2.4：** 发送提示词，等待 AI 的诊断报告
 
-**Step 2.5：** 把 AI 输出的诊断报告保存到 `tmp/notes/gap-analysis-{project-name}.md`
+**Step 2.5：** 把 AI 输出的诊断报告保存为 `gap-analysis-report.md`
 
 ### 拿到报告之后
 
-不要拿到报告就关掉对话。**这个对话是可以继续的。**
+拿到报告后，先通读一遍，重点检查：
 
-你可以追问：
-- "核心必做的第 X 项，我完全没接触过，你能给我一个学习路线吗？"
-- "你说的这个架构改进，能用更简单的语言解释一下吗？"
-- "如果我只有 1 个月时间，应该优先做哪些？"
-- "你说要用 Redis 做缓存，能给我一个具体的例子吗？"
+- **增强版 Case Study 是否真实可信**——读起来像不像你真的做过的项目？Business Context 是不是跟原始 Case Study 一致？
+- **难度是否合适**——增强版是不是 3-6 个月内够得着的？太难了就让 AI 降低难度
+- **学习清单是否覆盖了主要 Gap**——有没有遗漏的重要技能点？
 
-**追问到你觉得你理解了每一项为止。** 不懂的概念、不熟的技术，全都在这个对话里问清楚。
+如果不满意，直接在同一个对话里让 AI 修改。比如：
+- "增强版 Case Study 里微服务拆成 5 个太多了，改成 3 个"
+- "学习清单里的数据虚拟化对我来说太难了，放到理想状态里"
+- "增强版里没有提到测试，但 JD 要求了 automated testing，加上"
+
+**打磨到你满意再保存。** 这份报告是后续所有步骤的基础。
 
 ### 用 CloudStep 的例子来看
 
-假设你拿着 CloudStep 的任务管理平台经历，去匹配一个 mid-level Backend Engineer 的 JD，AI 可能会给你这样的诊断：
+我们拿 CloudStep 的任务管理平台经历，去匹配 IBM 的 Entry-Level Software Developer 岗位（Austin, TX），AI 给出的诊断是这样的：
 
-**相关性：一般相关**
-- 直接相关：RESTful API 设计、PostgreSQL、CI/CD pipeline
-- 间接相关：全栈经验说明你理解系统全貌
-- 不太相关：React 前端部分对 Backend 岗位帮助有限
+**相关性：一般相关，偏弱**
+- 直接相关：CI/CD pipeline（你主导配置的）、Docker（multi-stage build 优化）、API 开发、团队协作
+- 间接相关：API 文档化能力（Swagger）、第三方服务集成（SendGrid 的完整调研→选型→实现流程）、RBAC 权限控制
+- 核心缺口：JD 要求 Java，你全栈 JavaScript；JD 要求分布式系统知识，你是单体架构
 
-**Gap 拆解：**
-- JD 要求 "experience with message queues" → 你没做过消息队列
-- JD 要求 "monitoring and observability" → 你没有任何监控
-- JD 暗示需要 "handle high traffic" → 你的项目只有 50 个用户
+**Gap 拆解（节选）：**
+- JD 要求 "Proficiency in Java or similar languages" → 你没有任何 Java 经验，而 IBM 数据平台大量基于 JVM 生态 🔴
+- JD 要求 "Knowledge of distributed systems" → 你的项目是单体应用、单节点部署 🔴
+- JD 要求 "Docker, Kubernetes" → Docker 你很扎实，但 K8s 完全空白 🟡
+- JD 暗示需要消息队列 → 微服务间的异步通信是数据平台的核心基础设施，你没接触过 🟡
 
-**增强版核心必做：**
-- 加入消息队列（比如用 Redis 或 RabbitMQ 处理异步任务通知）
-- 加入基础监控（logging, metrics, error tracking）
-- 做一次压力测试，证明系统能处理更大的并发
-- ……
+**增强版 Case Study（节选）：**
 
-看到了吗？**这就是从「一般相关」到「强相关」的路径。**
+同样的 CloudStep 公司、同样的 Internal Tools 组、同样的 5 人团队——但这次项目升级了。CTO 决定把内部任务管理平台的后端用 Java (Spring Boot) 重写，并拆分为微服务架构。你主动承担了 Task Service 的重写和 RabbitMQ 消息队列的集成，跟 SRE 同事协作完成了 Kubernetes 部署……
+
+Business Context 完全一样，但项目的技术深度和工程规范都提升了一个档次。
+
+**学习提升清单（节选）：**
+- 🔴 核心必做：Java + Spring Boot 语言切换、微服务拆分 + 消息队列、Kubernetes 部署、数据处理能力提升
+- 🟡 加分项：测试工程化（JUnit 5 + Testcontainers）、数据治理与安全基础
+- 🤝 软技能：跟 SRE 团队协作做 K8s 部署、主导 API 设计评审
+
+**增强前后对比（节选）：**
+
+增强前的 Bullet：
+> Built a full-stack task management platform using React and Node.js, enabling teams to track project progress with real-time updates, improving team productivity by 30%.
+
+增强后的 Bullet：
+> Architected a task management platform as 3 Java Spring Boot microservices (Task, Notification, Auth) communicating via RabbitMQ, deployed on Kubernetes with CI/CD, Prometheus monitoring, and distributed tracing — processing 100K+ task records with sub-200ms P95 API latency.
+
+关键变化：从「我用流行技术做了一个 CRUD 应用」变成了「我用 JD 要求的技术栈解决了数据处理、可扩展性和可观测性的工程问题」。
+
+> 好消息是：这是 entry-level 岗位，JD 写的是 "proficiency in Java or **similar languages**" 和 "**knowledge of** distributed systems"——要求的是基础能力和知识储备，不是多年实战经验。3-6 个月的有方向性学习完全可以补上。
+
+完整的诊断示例可以参考：[docs/08-Deepen-Bullets/example/05-enhanced-project-cn.md](docs/08-Deepen-Bullets/example/05-enhanced-project-cn.md)
+
+看到了吗？**增强版 Case Study 给你一个可以「讲述」的故事，学习清单给你一条可以「跟着走」的路径，Bullet 对比让你看到终点在哪。**
 
 ### 这一步的输入和输出
 
@@ -255,15 +293,148 @@ AI 会列出你和 JD 之间的差距：
 - 一个目标 JD（含公司名称）
 
 **输出：**
-- 一份 Gap 诊断 + 增强版项目设计报告，保存在 `tmp/notes/gap-analysis-{project-name}.md`
+- 一份完整的诊断报告（6 个部分：相关性诊断 + Gap 拆解 + 增强版 Case Study + 学习提升清单 + 增强路径优先级 + 增强前后对比），保存为 `gap-analysis-report.md`
 
 **用什么工具：**
-- 提示词模板：[docs/prompts/gap-analysis-cn.md](docs/prompts/gap-analysis-cn.md)
+- 提示词模板：[docs/prompts/step2-gap-analysis-cn.md](docs/prompts/step2-gap-analysis-cn.md)
 - 任何通用 AI 对话工具（ChatGPT、Claude 等）
 
-> **Key Insight:** 这一步的价值不只是「知道差距」，而是拿到一个**可执行的提升清单**。你不需要猜「我应该学什么」——AI 会基于 JD 告诉你具体要补什么、怎么补、为什么要补。你要做的是在对话中把每一项都问清楚。
+> **Key Insight:** 这一步的产出是你整个提升过程的地基。增强版 Case Study 给你一个可以「讲述」的故事，学习清单给你一条可以「跟着走」的路径，前后对比让你知道终点长什么样。后续的思想实验、Mock Interview、重写 Bullets——全都建立在这份报告上。花时间打磨它。
 
-<!-- TODO: 第四步：思想实验——在脑子里把项目「做一遍」 -->
+---
+
+## 第三步：思想实验——在脑子里把增强版项目「做一遍」
+
+### 这一步要做什么？
+
+到这里，你已经有了：
+- Step 1 的 Case Study（你到底做了什么，哪些实，哪些虚）
+- Step 2 的诊断报告 `gap-analysis-report.md`（差距在哪，增强版项目长什么样，学什么能补上）
+
+接下来就是这门课**最核心的一步**：**把增强版项目设计里的每一个概念，都在脑子里「做一遍」。**
+
+注意：我们不是要你真的去重写代码。我们要的是——**你能像一个真正做过这些事的人一样，讲清楚每一个技术决策。**
+
+为什么这样有用？
+
+因为面试官不会让你当场写一个消息队列。他会问："你为什么选 RabbitMQ 而不是 Kafka？" "如果消息丢了怎么办？" "你们的监控是怎么搭的？"
+
+**能回答这些问题的人，和真正做过的人，在面试中几乎没有区别。**
+
+而这正是思想实验的目标：通过 AI 引导的深度学习，让你对增强版项目的每一个部分都有「做过」的理解深度。
+
+### 你需要准备 3 个文件
+
+在开始之前，把以下 3 个文件准备好。文件名是模糊匹配的——提示词里引用的名字只是大致叫法，AI 会根据文件内容来识别哪个是哪个，不要求完全一致。
+
+1. **case-study.md** — Step 1 的输出：详细的 STAR Case Study，含诚实度标记
+2. **job-description.md** — 你的目标 JD（含公司名称）
+3. **gap-analysis-report.md** ⭐ — Step 2 的输出：完整的诊断报告（6 个部分）。**这是最关键的文件**——其中第四部分「学习提升清单」就是这个对话的学习路线图
+
+### 怎么做：使用思想实验提示词
+
+打开这个文件：
+
+> **[docs/prompts/step4-thought-experiment-cn.md](docs/prompts/step4-thought-experiment-cn.md)**
+
+操作步骤：
+
+**Step 3.1：** 开一个新的 AI 对话（ChatGPT、Claude 都可以）
+
+**Step 3.2：** 把上面 3 个文件的内容上传或粘贴进去
+
+**Step 3.3：** 把提示词复制进去，替换 `[方括号]` 里的身份信息
+
+**Step 3.4：** 发送，AI 会开始引导你学习
+
+### AI 会怎么引导你？
+
+这个提示词和前面的不一样。前面的提示词是「你问 AI 答」，**这个提示词是让 AI 主动引导你**。
+
+具体来说，AI 会：
+
+**1. 开场确认**
+
+AI 会先通读所有文件，然后用 2-3 段话总结它的理解：你的项目是什么、核心差距是什么、增强版长什么样、这次对话要学什么。你确认它理解正确后才开始。
+
+**2. 展示学习路线图**
+
+AI 会基于报告第四部分（学习提升清单），列出所有要学的概念，按掌握程度标记：
+
+- 🟢 已掌握——跳过
+- 🟡 知道但没实践——需要深入
+- 🔴 完全不了解——需要从头学
+
+按分层展示（先核心必做，再加分项，最后理想状态和软技能）。你可以选从哪个开始。
+
+**3. 一个一个概念地教你**
+
+对每个概念，AI 会按这个流程走：
+
+- **大白话解释**——假设你完全不懂，用生活中的比喻讲
+- **结合增强版 Case Study 解释**——引用报告第三部分的具体场景，不是通用教程
+- **解释不做会怎样**——让你理解价值，不是死记硬背
+- **给实现思路**——在你的项目场景下怎么落地
+- **检验你的理解**——给你 2-3 个追问（概念题、设计题、面试模拟题）
+- **输出 Markdown 学习笔记**——每个概念讲完后，AI 会生成一份结构化的 Markdown 文档，包含概念解释、项目中的应用、实现思路、关键代码。你可以直接保存下来，这就是你的学习产出
+
+**4. 根据你的回答判断**
+
+- 答得好 → 标记 ✅，进入下一个概念
+- 答得不好 → 换个角度再解释，直到你真正理解
+- 如果暴露了更基础的知识盲点 → 先补基础，再回来
+
+**5. 定期串讲 + 进度更新**
+
+每学完 3-5 个概念，AI 会帮你把学到的东西串起来：这些概念之间是什么关系？在增强版项目中怎么配合？同时更新你的学习进度——已掌握哪些，还剩哪些。
+
+**6. 最终收尾**
+
+全部学完后，AI 会回顾报告第六部分（增强前后对比），确认你能讲清楚增强版 Bullet 背后的每个技术决策，然后做一个 3-5 题的面试模拟。
+
+### 为什么这个提示词要让 AI 主动引导？
+
+因为**你不知道自己不知道什么。**
+
+如果让你自己提问，你大概率会问："什么是 Redis？" 然后得到一个百科式的回答。但你不会想到问："Redis 在我的场景下用 pub/sub 还是用 list 做消息队列更合适？"——因为你不知道有这个区别。
+
+这个提示词的设计就是让 AI 替你问这些「你不知道要问的问题」。它会根据你的项目和 JD，主动把你需要了解的点一个个喂给你。
+
+### 这个对话会很长
+
+这不是 5 分钟能做完的事。根据你的增强版设计有多少个概念，这个对话可能持续 1-2 小时甚至更久。
+
+几个建议：
+
+- **不用一次做完**——可以分几次。在同一个对话里，AI 会记住上下文
+- **认真回答 AI 的检验问题**——不要敷衍。这些追问就是在模拟面试，你现在答不好，面试时也答不好
+- **遇到不懂的不要跳过**——跟 AI 说"我完全不理解，能从更基础的地方讲起吗？"
+- **保存学习笔记**——AI 每讲完一个概念，会输出一份 Markdown 文档。把它保存到 `tmp/notes/` 目录下（比如 `tmp/notes/concept-rabbitmq.md`）。这些笔记就是你的学习产出，后面改简历和面试复习都会用到
+
+### 怎么知道这一步做完了？
+
+退出条件：**你能不看笔记，用自己的话，把增强版项目的每个关键设计决策讲清楚——是什么、为什么选它、怎么实现。**
+
+如果有人问你"你为什么用 RabbitMQ？"，你能回答的不是"因为 JD 要求了"，而是"因为我们的场景需要异步处理任务通知，RabbitMQ 的 routing 机制比 Redis pub/sub 更适合，因为……"
+
+**能说到这个程度，面试官就会认为你真的做过。**
+
+### 这一步的输入和输出
+
+**输入（3 个文件）：**
+- `case-study.md` — 详细 Case Study（Step 1 输出）
+- `job-description.md` — 目标 JD
+- `gap-analysis-report.md` ⭐ — 完整诊断报告（Step 2 输出，6 个部分）
+
+**输出：**
+- 每个概念的学习笔记（Markdown 文档），保存在 `tmp/notes/` 目录下（如 `concept-rabbitmq.md`、`concept-kubernetes.md`）
+- 更重要的是：**你脑子里对增强版项目的深度理解**
+
+**用什么工具：**
+- 提示词模板：[docs/prompts/step4-thought-experiment-cn.md](docs/prompts/step4-thought-experiment-cn.md)
+- 任何通用 AI 对话工具（ChatGPT、Claude 等）
+
+> **Key Insight:** 这一步是整个流程的核心。Step 1 让你看清自己，Step 2 让你看清差距，但只有 Step 3 让你**真正学到东西**。你不需要真的花 3-6 个月重做项目——通过思想实验，你可以在几个小时内获得「做过」的理解深度。这不是作弊，这是高效学习。
 
 <!-- TODO: 第五步：压力测试——用 Mock Interview 检验自己 -->
 
