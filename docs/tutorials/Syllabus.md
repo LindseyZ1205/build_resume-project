@@ -29,3 +29,7 @@ Transform project experiences into impactful bullet points—the core of any res
 ## 07-Putting-It-Together
 
 Consolidate everything into a complete modular resume system. Review the full workflow: raw materials → AI tools → modular pieces → assembly. Understand your resume = Summary (positioning) + Bullets (evidence). Set up your project structure (profile/, resume/, application/). Learn to maintain and iterate—add case studies as you grow, write new Summaries when goals change. Not one resume, but a resume engine for your entire career.
+
+## 08-Deepen-Bullets
+
+Building on the bullet-writing skills from Lessons 06-07, tackle the deeper problem: bullets that can't survive interview follow-ups. Use a 4-step AI process — honest audit, gap diagnosis with enhanced project design, thought experiments, and mock interviews — to deepen existing project experience without rebuilding. The learn-test loop (Steps 3↔4) turns surface-level knowledge into interview-ready depth.
